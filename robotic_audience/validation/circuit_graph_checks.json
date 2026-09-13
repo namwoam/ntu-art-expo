@@ -1,0 +1,10 @@
+{
+  "native_symbols": 30,
+  "nets": 26,
+  "servo_channels": 6,
+  "separate_logic_and_servo_positive_rails": true,
+  "unique_pwm_per_servo": true,
+  "per_servo_fuse": true,
+  "state": "Generated connectivity verified; native KiCad ERC subsequently passed with zero violations.",
+  "native_erc_report": "harness_erc.json"
+}

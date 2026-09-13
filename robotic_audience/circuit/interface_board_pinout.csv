@@ -1,0 +1,32 @@
+connector,pin,net,connection
+JCTRL,1,MCU_PWM_00,Arduino Mega D2
+JCTRL,2,GND,Logic ground / dry-contact return
+JCTRL,3,MCU_PWM_01,Arduino Mega D3
+JCTRL,4,GND,Logic ground / dry-contact return
+JCTRL,5,MCU_PWM_02,Arduino Mega D4
+JCTRL,6,LOGIC_5V,USB-derived logic 5 V only
+JCTRL,7,MCU_PWM_03,Arduino Mega D5
+JCTRL,8,STOP_NC,Mega D22 / RUN-closed auxiliary contact
+JCTRL,9,MCU_PWM_04,Arduino Mega D6
+JCTRL,10,ARM_N,Mega D23 / normally open ARM button
+JCTRL,11,MCU_PWM_05,Arduino Mega D7
+JCTRL,12,MIC_OUT,Mega A0 / microphone output
+JCTRL,13,MCU_PWM_06,Arduino Mega D8
+JCTRL,14,NC,Leave unconnected
+JCTRL,15,MCU_PWM_07,Arduino Mega D9
+JCTRL,16,NC,Leave unconnected
+JOUT,1,PWM_00,"Servo J1 pin 3, PWM only"
+JOUT,2,PWM_01,"Servo J2 pin 3, PWM only"
+JOUT,3,PWM_02,"Servo J3 pin 3, PWM only"
+JOUT,4,PWM_03,"Servo J4 pin 3, PWM only"
+JOUT,5,PWM_04,"Servo J5 pin 3, PWM only"
+JOUT,6,PWM_05,"Servo J6 pin 3, PWM only"
+JOUT,7,PWM_06,Spare PWM; unused in the three-robot harness
+JOUT,8,PWM_07,Spare PWM; unused in the three-robot harness
+JMIC,1,GND,Logic ground / dry-contact return
+JMIC,2,LOGIC_5V,USB-derived logic 5 V only
+JMIC,3,MIC_OUT,Mega A0 / microphone output
+JSTOP,1,STOP_NC,Mega D22 / RUN-closed auxiliary contact
+JSTOP,2,GND,Logic ground / dry-contact return
+JARM,1,ARM_N,Mega D23 / normally open ARM button
+JARM,2,GND,Logic ground / dry-contact return

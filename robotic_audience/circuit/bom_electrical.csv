@@ -1,0 +1,15 @@
+references,quantity,description,selection_note
+PS1,1,Enclosed regulated 6.0 V 25 A DC supply,Set and measure 6.0 V before connecting servos
+U1,1,Arduino Mega 2560 Rev3,USB logic power
+M1-M6,6,DS3218-class 270-degree positional servo,Manufacturer class envelope 40 x 20 x 40.5 mm; verify purchased item
+F0,1,25 A DC fuse + covered holder,"Match holder, wire, PSU fault behavior"
+F1-F6,6,3 A time-delay DC fuse + insulated holder,Minimum voltage rating 12 V DC
+S1,1,"Maintained DC load-break disconnect, >=30 A DC, RUN auxiliary contact",Exact purchased assembly must meet DC rating; not a small switch contact
+S2,1,Momentary normally open ARM pushbutton,Dry contact to ground
+R1-R6,6,1k ohm 0.25 W resistor,Signal series protection
+C1-C6,6,1000 uF 10 V electrolytic capacitor,Observe polarity; place near servo connectors
+C7-C12,6,100 nF 16 V ceramic capacitor,Parallel local bypass
+U2,1,MAX4466 microphone module,"2.4-5 V supply, output to A0"
+J1-J6,6,3-pin servo connector/harness rated >=3 A,Verify order 1 GND / 2 +6 V / 3 PWM at adapter
+TB1,1,Covered positive/negative distribution terminals >=30 A,"Star wiring, crimped ferrules, strain relief"
+USB,1,USB A-B data cable,Host sends commands and heartbeat

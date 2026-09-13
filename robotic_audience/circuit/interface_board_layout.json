@@ -1,0 +1,1580 @@
+{
+  "board_mm": [
+    100,
+    66,
+    1.6
+  ],
+  "purpose": "Low-current signal interface only. 6 V servo supply and all servo current returns are external fused wiring. JOUT has eight PWM signals and no power or ground pins.",
+  "nets": {
+    "GND": 1,
+    "LOGIC_5V": 2,
+    "STOP_NC": 3,
+    "ARM_N": 4,
+    "MIC_OUT": 5,
+    "MCU_PWM_00": 6,
+    "MCU_PWM_01": 7,
+    "MCU_PWM_02": 8,
+    "MCU_PWM_03": 9,
+    "MCU_PWM_04": 10,
+    "MCU_PWM_05": 11,
+    "MCU_PWM_06": 12,
+    "MCU_PWM_07": 13,
+    "PWM_00": 14,
+    "PWM_01": 15,
+    "PWM_02": 16,
+    "PWM_03": 17,
+    "PWM_04": 18,
+    "PWM_05": 19,
+    "PWM_06": 20,
+    "PWM_07": 21
+  },
+  "components": [
+    {
+      "ref": "JCTRL",
+      "value": "MEGA HARNESS 2x8",
+      "x": 36,
+      "y": 17,
+      "kind": "Header_2x08",
+      "body": [
+        8.89,
+        -1.27,
+        20.6,
+        5.2
+      ],
+      "pads": [
+        {
+          "ref": "JCTRL",
+          "pin": "1",
+          "x": 36.0,
+          "y": 17,
+          "net": "MCU_PWM_00",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "2",
+          "x": 36.0,
+          "y": 14.46,
+          "net": "GND",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "3",
+          "x": 38.54,
+          "y": 17,
+          "net": "MCU_PWM_01",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "4",
+          "x": 38.54,
+          "y": 14.46,
+          "net": "GND",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "5",
+          "x": 41.08,
+          "y": 17,
+          "net": "MCU_PWM_02",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "6",
+          "x": 41.08,
+          "y": 14.46,
+          "net": "LOGIC_5V",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "7",
+          "x": 43.62,
+          "y": 17,
+          "net": "MCU_PWM_03",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "8",
+          "x": 43.62,
+          "y": 14.46,
+          "net": "STOP_NC",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "9",
+          "x": 46.16,
+          "y": 17,
+          "net": "MCU_PWM_04",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "10",
+          "x": 46.16,
+          "y": 14.46,
+          "net": "ARM_N",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "11",
+          "x": 48.7,
+          "y": 17,
+          "net": "MCU_PWM_05",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "12",
+          "x": 48.7,
+          "y": 14.46,
+          "net": "MIC_OUT",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "13",
+          "x": 51.24,
+          "y": 17,
+          "net": "MCU_PWM_06",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "14",
+          "x": 51.24,
+          "y": 14.46,
+          "net": null,
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "15",
+          "x": 53.78,
+          "y": 17,
+          "net": "MCU_PWM_07",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JCTRL",
+          "pin": "16",
+          "x": 53.78,
+          "y": 14.46,
+          "net": null,
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        }
+      ],
+      "model": "PinHeader_2x08_P2.54mm_Vertical.step"
+    },
+    {
+      "ref": "JOUT",
+      "value": "PWM ONLY 1x8",
+      "x": 36,
+      "y": 57,
+      "kind": "Header_1x08",
+      "body": [
+        8.89,
+        0,
+        20.6,
+        2.7
+      ],
+      "pads": [
+        {
+          "ref": "JOUT",
+          "pin": "1",
+          "x": 36.0,
+          "y": 57,
+          "net": "PWM_00",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JOUT",
+          "pin": "2",
+          "x": 38.54,
+          "y": 57,
+          "net": "PWM_01",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JOUT",
+          "pin": "3",
+          "x": 41.08,
+          "y": 57,
+          "net": "PWM_02",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JOUT",
+          "pin": "4",
+          "x": 43.62,
+          "y": 57,
+          "net": "PWM_03",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JOUT",
+          "pin": "5",
+          "x": 46.16,
+          "y": 57,
+          "net": "PWM_04",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JOUT",
+          "pin": "6",
+          "x": 48.7,
+          "y": 57,
+          "net": "PWM_05",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JOUT",
+          "pin": "7",
+          "x": 51.24,
+          "y": 57,
+          "net": "PWM_06",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JOUT",
+          "pin": "8",
+          "x": 53.78,
+          "y": 57,
+          "net": "PWM_07",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        }
+      ],
+      "model": "PinHeader_1x08_P2.54mm_Vertical.step"
+    },
+    {
+      "ref": "R1",
+      "value": "1k 0.25W",
+      "x": 10,
+      "y": 36,
+      "kind": "Resistor_Axial_P7_62",
+      "body": [
+        0,
+        3.81,
+        2.5,
+        5.0
+      ],
+      "pads": [
+        {
+          "ref": "R1",
+          "pin": "1",
+          "x": 10,
+          "y": 36,
+          "net": "MCU_PWM_00",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        },
+        {
+          "ref": "R1",
+          "pin": "2",
+          "x": 10,
+          "y": 43.62,
+          "net": "PWM_00",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        }
+      ],
+      "model": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+    },
+    {
+      "ref": "R2",
+      "value": "1k 0.25W",
+      "x": 21,
+      "y": 36,
+      "kind": "Resistor_Axial_P7_62",
+      "body": [
+        0,
+        3.81,
+        2.5,
+        5.0
+      ],
+      "pads": [
+        {
+          "ref": "R2",
+          "pin": "1",
+          "x": 21,
+          "y": 36,
+          "net": "MCU_PWM_01",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        },
+        {
+          "ref": "R2",
+          "pin": "2",
+          "x": 21,
+          "y": 43.62,
+          "net": "PWM_01",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        }
+      ],
+      "model": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+    },
+    {
+      "ref": "R3",
+      "value": "1k 0.25W",
+      "x": 32,
+      "y": 36,
+      "kind": "Resistor_Axial_P7_62",
+      "body": [
+        0,
+        3.81,
+        2.5,
+        5.0
+      ],
+      "pads": [
+        {
+          "ref": "R3",
+          "pin": "1",
+          "x": 32,
+          "y": 36,
+          "net": "MCU_PWM_02",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        },
+        {
+          "ref": "R3",
+          "pin": "2",
+          "x": 32,
+          "y": 43.62,
+          "net": "PWM_02",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        }
+      ],
+      "model": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+    },
+    {
+      "ref": "R4",
+      "value": "1k 0.25W",
+      "x": 43,
+      "y": 36,
+      "kind": "Resistor_Axial_P7_62",
+      "body": [
+        0,
+        3.81,
+        2.5,
+        5.0
+      ],
+      "pads": [
+        {
+          "ref": "R4",
+          "pin": "1",
+          "x": 43,
+          "y": 36,
+          "net": "MCU_PWM_03",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        },
+        {
+          "ref": "R4",
+          "pin": "2",
+          "x": 43,
+          "y": 43.62,
+          "net": "PWM_03",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        }
+      ],
+      "model": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+    },
+    {
+      "ref": "R5",
+      "value": "1k 0.25W",
+      "x": 54,
+      "y": 36,
+      "kind": "Resistor_Axial_P7_62",
+      "body": [
+        0,
+        3.81,
+        2.5,
+        5.0
+      ],
+      "pads": [
+        {
+          "ref": "R5",
+          "pin": "1",
+          "x": 54,
+          "y": 36,
+          "net": "MCU_PWM_04",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        },
+        {
+          "ref": "R5",
+          "pin": "2",
+          "x": 54,
+          "y": 43.62,
+          "net": "PWM_04",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        }
+      ],
+      "model": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+    },
+    {
+      "ref": "R6",
+      "value": "1k 0.25W",
+      "x": 65,
+      "y": 36,
+      "kind": "Resistor_Axial_P7_62",
+      "body": [
+        0,
+        3.81,
+        2.5,
+        5.0
+      ],
+      "pads": [
+        {
+          "ref": "R6",
+          "pin": "1",
+          "x": 65,
+          "y": 36,
+          "net": "MCU_PWM_05",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        },
+        {
+          "ref": "R6",
+          "pin": "2",
+          "x": 65,
+          "y": 43.62,
+          "net": "PWM_05",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        }
+      ],
+      "model": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+    },
+    {
+      "ref": "R7",
+      "value": "1k 0.25W",
+      "x": 76,
+      "y": 36,
+      "kind": "Resistor_Axial_P7_62",
+      "body": [
+        0,
+        3.81,
+        2.5,
+        5.0
+      ],
+      "pads": [
+        {
+          "ref": "R7",
+          "pin": "1",
+          "x": 76,
+          "y": 36,
+          "net": "MCU_PWM_06",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        },
+        {
+          "ref": "R7",
+          "pin": "2",
+          "x": 76,
+          "y": 43.62,
+          "net": "PWM_06",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        }
+      ],
+      "model": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+    },
+    {
+      "ref": "R8",
+      "value": "1k 0.25W",
+      "x": 87,
+      "y": 36,
+      "kind": "Resistor_Axial_P7_62",
+      "body": [
+        0,
+        3.81,
+        2.5,
+        5.0
+      ],
+      "pads": [
+        {
+          "ref": "R8",
+          "pin": "1",
+          "x": 87,
+          "y": 36,
+          "net": "MCU_PWM_07",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        },
+        {
+          "ref": "R8",
+          "pin": "2",
+          "x": 87,
+          "y": 43.62,
+          "net": "PWM_07",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.9
+        }
+      ],
+      "model": "R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal.step"
+    },
+    {
+      "ref": "JMIC",
+      "value": "MIC GND 5V OUT",
+      "x": 7,
+      "y": 10,
+      "kind": "Header_1x03",
+      "body": [
+        2.54,
+        0,
+        7.7,
+        2.7
+      ],
+      "pads": [
+        {
+          "ref": "JMIC",
+          "pin": "1",
+          "x": 7,
+          "y": 10,
+          "net": "GND",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JMIC",
+          "pin": "2",
+          "x": 9.54,
+          "y": 10,
+          "net": "LOGIC_5V",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JMIC",
+          "pin": "3",
+          "x": 12.08,
+          "y": 10,
+          "net": "MIC_OUT",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        }
+      ],
+      "model": "PinHeader_1x03_P2.54mm_Vertical.step"
+    },
+    {
+      "ref": "JSTOP",
+      "value": "RUN AUX NC",
+      "x": 76,
+      "y": 10,
+      "kind": "Header_1x02",
+      "body": [
+        1.27,
+        0,
+        5.2,
+        2.7
+      ],
+      "pads": [
+        {
+          "ref": "JSTOP",
+          "pin": "1",
+          "x": 76,
+          "y": 10,
+          "net": "STOP_NC",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JSTOP",
+          "pin": "2",
+          "x": 78.54,
+          "y": 10,
+          "net": "GND",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        }
+      ],
+      "model": "PinHeader_1x02_P2.54mm_Vertical.step"
+    },
+    {
+      "ref": "JARM",
+      "value": "ARM BUTTON",
+      "x": 88,
+      "y": 10,
+      "kind": "Header_1x02",
+      "body": [
+        1.27,
+        0,
+        5.2,
+        2.7
+      ],
+      "pads": [
+        {
+          "ref": "JARM",
+          "pin": "1",
+          "x": 88,
+          "y": 10,
+          "net": "ARM_N",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        },
+        {
+          "ref": "JARM",
+          "pin": "2",
+          "x": 90.54,
+          "y": 10,
+          "net": "GND",
+          "drill_mm": 1,
+          "diameter_mm": 1.8
+        }
+      ],
+      "model": "PinHeader_1x02_P2.54mm_Vertical.step"
+    },
+    {
+      "ref": "CLOG1",
+      "value": "100nF",
+      "x": 8,
+      "y": 24,
+      "kind": "Capacitor_Ceramic_P2_50",
+      "body": [
+        1.25,
+        0,
+        5,
+        2.5
+      ],
+      "pads": [
+        {
+          "ref": "CLOG1",
+          "pin": "1",
+          "x": 8,
+          "y": 24,
+          "net": "LOGIC_5V",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.7
+        },
+        {
+          "ref": "CLOG1",
+          "pin": "2",
+          "x": 10.5,
+          "y": 24,
+          "net": "GND",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.7
+        }
+      ],
+      "model": "C_Disc_D5.0mm_W2.5mm_P2.50mm.step"
+    },
+    {
+      "ref": "CLOG2",
+      "value": "10uF 10V",
+      "x": 8,
+      "y": 29.5,
+      "kind": "Capacitor_Radial_P2_50",
+      "body": [
+        1.25,
+        0,
+        6.3,
+        6.3
+      ],
+      "pads": [
+        {
+          "ref": "CLOG2",
+          "pin": "1",
+          "x": 8,
+          "y": 29.5,
+          "net": "LOGIC_5V",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.7
+        },
+        {
+          "ref": "CLOG2",
+          "pin": "2",
+          "x": 10.5,
+          "y": 29.5,
+          "net": "GND",
+          "drill_mm": 0.8,
+          "diameter_mm": 1.7
+        }
+      ],
+      "model": "CP_Radial_D6.3mm_P2.50mm.step"
+    },
+    {
+      "ref": "H1",
+      "value": "M3",
+      "x": 5,
+      "y": 5,
+      "kind": "Mounting_Hole",
+      "body": [
+        0,
+        0,
+        3.2,
+        3.2
+      ],
+      "pads": []
+    },
+    {
+      "ref": "H2",
+      "value": "M3",
+      "x": 95,
+      "y": 5,
+      "kind": "Mounting_Hole",
+      "body": [
+        0,
+        0,
+        3.2,
+        3.2
+      ],
+      "pads": []
+    },
+    {
+      "ref": "H3",
+      "value": "M3",
+      "x": 5,
+      "y": 61,
+      "kind": "Mounting_Hole",
+      "body": [
+        0,
+        0,
+        3.2,
+        3.2
+      ],
+      "pads": []
+    },
+    {
+      "ref": "H4",
+      "value": "M3",
+      "x": 95,
+      "y": 61,
+      "kind": "Mounting_Hole",
+      "body": [
+        0,
+        0,
+        3.2,
+        3.2
+      ],
+      "pads": []
+    }
+  ],
+  "segments": [
+    {
+      "net": "MCU_PWM_00",
+      "start": [
+        36.0,
+        17
+      ],
+      "end": [
+        10,
+        36
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_00",
+      "start": [
+        10,
+        43.62
+      ],
+      "end": [
+        36.0,
+        54
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_00",
+      "start": [
+        36.0,
+        54
+      ],
+      "end": [
+        36.0,
+        57
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "MCU_PWM_01",
+      "start": [
+        38.54,
+        17
+      ],
+      "end": [
+        21,
+        36
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_01",
+      "start": [
+        21,
+        43.62
+      ],
+      "end": [
+        38.54,
+        54
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_01",
+      "start": [
+        38.54,
+        54
+      ],
+      "end": [
+        38.54,
+        57
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "MCU_PWM_02",
+      "start": [
+        41.08,
+        17
+      ],
+      "end": [
+        32,
+        36
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_02",
+      "start": [
+        32,
+        43.62
+      ],
+      "end": [
+        41.08,
+        54
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_02",
+      "start": [
+        41.08,
+        54
+      ],
+      "end": [
+        41.08,
+        57
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "MCU_PWM_03",
+      "start": [
+        43.62,
+        17
+      ],
+      "end": [
+        43,
+        36
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_03",
+      "start": [
+        43,
+        43.62
+      ],
+      "end": [
+        43.62,
+        54
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_03",
+      "start": [
+        43.62,
+        54
+      ],
+      "end": [
+        43.62,
+        57
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "MCU_PWM_04",
+      "start": [
+        46.16,
+        17
+      ],
+      "end": [
+        54,
+        36
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_04",
+      "start": [
+        54,
+        43.62
+      ],
+      "end": [
+        46.16,
+        54
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_04",
+      "start": [
+        46.16,
+        54
+      ],
+      "end": [
+        46.16,
+        57
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "MCU_PWM_05",
+      "start": [
+        48.7,
+        17
+      ],
+      "end": [
+        65,
+        36
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_05",
+      "start": [
+        65,
+        43.62
+      ],
+      "end": [
+        48.7,
+        54
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_05",
+      "start": [
+        48.7,
+        54
+      ],
+      "end": [
+        48.7,
+        57
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "MCU_PWM_06",
+      "start": [
+        51.24,
+        17
+      ],
+      "end": [
+        76,
+        36
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_06",
+      "start": [
+        76,
+        43.62
+      ],
+      "end": [
+        51.24,
+        54
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_06",
+      "start": [
+        51.24,
+        54
+      ],
+      "end": [
+        51.24,
+        57
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "MCU_PWM_07",
+      "start": [
+        53.78,
+        17
+      ],
+      "end": [
+        87,
+        36
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_07",
+      "start": [
+        87,
+        43.62
+      ],
+      "end": [
+        53.78,
+        54
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "PWM_07",
+      "start": [
+        53.78,
+        54
+      ],
+      "end": [
+        53.78,
+        57
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "LOGIC_5V",
+      "start": [
+        41.08,
+        14.46
+      ],
+      "end": [
+        41.08,
+        6
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.5
+    },
+    {
+      "net": "LOGIC_5V",
+      "start": [
+        41.08,
+        6
+      ],
+      "end": [
+        9.54,
+        6
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.5
+    },
+    {
+      "net": "LOGIC_5V",
+      "start": [
+        9.54,
+        6
+      ],
+      "end": [
+        9.54,
+        10
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.5
+    },
+    {
+      "net": "LOGIC_5V",
+      "start": [
+        9.54,
+        10
+      ],
+      "end": [
+        9.54,
+        17
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.5
+    },
+    {
+      "net": "LOGIC_5V",
+      "start": [
+        9.54,
+        17
+      ],
+      "end": [
+        3,
+        17
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.5
+    },
+    {
+      "net": "LOGIC_5V",
+      "start": [
+        3,
+        17
+      ],
+      "end": [
+        3,
+        24
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.5
+    },
+    {
+      "net": "LOGIC_5V",
+      "start": [
+        3,
+        24
+      ],
+      "end": [
+        8,
+        24
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.5
+    },
+    {
+      "net": "LOGIC_5V",
+      "start": [
+        3,
+        24
+      ],
+      "end": [
+        3,
+        29.5
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.5
+    },
+    {
+      "net": "LOGIC_5V",
+      "start": [
+        3,
+        29.5
+      ],
+      "end": [
+        8,
+        29.5
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.5
+    },
+    {
+      "net": "MIC_OUT",
+      "start": [
+        48.7,
+        14.46
+      ],
+      "end": [
+        48.7,
+        8
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "MIC_OUT",
+      "start": [
+        48.7,
+        8
+      ],
+      "end": [
+        12.08,
+        8
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "MIC_OUT",
+      "start": [
+        12.08,
+        8
+      ],
+      "end": [
+        12.08,
+        10
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "STOP_NC",
+      "start": [
+        43.62,
+        14.46
+      ],
+      "end": [
+        43.62,
+        10.5
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "STOP_NC",
+      "start": [
+        43.62,
+        10.5
+      ],
+      "end": [
+        76,
+        10.5
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "STOP_NC",
+      "start": [
+        76,
+        10.5
+      ],
+      "end": [
+        76,
+        10
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "ARM_N",
+      "start": [
+        46.16,
+        14.46
+      ],
+      "end": [
+        46.16,
+        12
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "ARM_N",
+      "start": [
+        46.16,
+        12
+      ],
+      "end": [
+        88,
+        12
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "ARM_N",
+      "start": [
+        88,
+        12
+      ],
+      "end": [
+        88,
+        10
+      ],
+      "layer": "F.Cu",
+      "width_mm": 0.3
+    },
+    {
+      "net": "GND",
+      "start": [
+        38.54,
+        14.46
+      ],
+      "end": [
+        36,
+        14.46
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.6
+    },
+    {
+      "net": "GND",
+      "start": [
+        36,
+        14.46
+      ],
+      "end": [
+        34,
+        14.46
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.6
+    },
+    {
+      "net": "GND",
+      "start": [
+        34,
+        14.46
+      ],
+      "end": [
+        34,
+        20
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.6
+    },
+    {
+      "net": "GND",
+      "start": [
+        34,
+        20
+      ],
+      "end": [
+        90.54,
+        20
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.6
+    },
+    {
+      "net": "GND",
+      "start": [
+        34,
+        20
+      ],
+      "end": [
+        7,
+        20
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.6
+    },
+    {
+      "net": "GND",
+      "start": [
+        7,
+        20
+      ],
+      "end": [
+        7,
+        10
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.6
+    },
+    {
+      "net": "GND",
+      "start": [
+        78.54,
+        20
+      ],
+      "end": [
+        78.54,
+        10
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.6
+    },
+    {
+      "net": "GND",
+      "start": [
+        90.54,
+        20
+      ],
+      "end": [
+        90.54,
+        10
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.6
+    },
+    {
+      "net": "GND",
+      "start": [
+        14,
+        20
+      ],
+      "end": [
+        14,
+        29.5
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.6
+    },
+    {
+      "net": "GND",
+      "start": [
+        14,
+        29.5
+      ],
+      "end": [
+        10.5,
+        29.5
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.6
+    },
+    {
+      "net": "GND",
+      "start": [
+        14,
+        24
+      ],
+      "end": [
+        10.5,
+        24
+      ],
+      "layer": "B.Cu",
+      "width_mm": 0.6
+    }
+  ],
+  "silkscreen": [
+    {
+      "text": "00",
+      "x": 10,
+      "y": 47,
+      "size_mm": 1.1
+    },
+    {
+      "text": "01",
+      "x": 21,
+      "y": 47,
+      "size_mm": 1.1
+    },
+    {
+      "text": "02",
+      "x": 32,
+      "y": 47,
+      "size_mm": 1.1
+    },
+    {
+      "text": "03",
+      "x": 43,
+      "y": 47,
+      "size_mm": 1.1
+    },
+    {
+      "text": "04",
+      "x": 54,
+      "y": 47,
+      "size_mm": 1.1
+    },
+    {
+      "text": "05",
+      "x": 65,
+      "y": 47,
+      "size_mm": 1.1
+    },
+    {
+      "text": "06",
+      "x": 76,
+      "y": 47,
+      "size_mm": 1.1
+    },
+    {
+      "text": "07",
+      "x": 87,
+      "y": 47,
+      "size_mm": 1.1
+    },
+    {
+      "text": "FUTURE ALUMNI  /  INTERFACE 03",
+      "x": 51,
+      "y": 62,
+      "size_mm": 1.4
+    },
+    {
+      "text": "6 ACTIVE + 2 SPARE  -  MOTOR POWER OFF BOARD",
+      "x": 53,
+      "y": 65,
+      "size_mm": 0.8
+    },
+    {
+      "text": "1",
+      "x": 34,
+      "y": 17,
+      "size_mm": 0.8
+    },
+    {
+      "text": "1",
+      "x": 34,
+      "y": 57,
+      "size_mm": 0.8
+    },
+    {
+      "text": "USB LOGIC 5V ONLY",
+      "x": 67,
+      "y": 27,
+      "size_mm": 1
+    },
+    {
+      "text": "G  +  A",
+      "x": 9.6,
+      "y": 13.5,
+      "size_mm": 0.8
+    },
+    {
+      "text": "S  G",
+      "x": 77.3,
+      "y": 13.5,
+      "size_mm": 0.8
+    },
+    {
+      "text": "S  G",
+      "x": 89.3,
+      "y": 13.5,
+      "size_mm": 0.8
+    }
+  ],
+  "stackup": "2 layers, FR-4, 1.6 mm, 1 oz copper, green solder mask, white silk",
+  "status": "Native KiCad 10.0.6 DRC passed: zero violations, zero unconnected items. Physical connector and fabrication checks pending.",
+  "pcb_sha256": "29e50af959b3260623bbfd16214a257dd7fbc27091be6c61361ecc8d9015b866"
+}

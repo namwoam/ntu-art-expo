@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Preserve generated and vendor files byte-for-byte for recorded checksums.
+robotic_audience/arduino/compiled/* -text
+robotic_audience/circuit/models/* -text
+robotic_audience/circuit/*.csv -text

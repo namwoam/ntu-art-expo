@@ -1,0 +1,22 @@
+{
+  "target": "arduino:avr:mega",
+  "servo_library": "1.3.0",
+  "compile_passed": true,
+  "flash_bytes": 15594,
+  "static_ram_bytes": 851,
+  "uploaded_to_hardware": false,
+  "host_tests": "PASS: Q&A, keyword offsets, group stagger, tremble bounds, quiet delay, physical clap contact, 140 interruption points, millis wrap, disarm",
+  "host_test_exit_code": 0,
+  "source_sha256": {
+    "robotic_audience.ino": "6800f7e518b4abf58e459a4f9bb7b82eddeb579a11116680868170657832474b",
+    "MotionCore.h": "04657e688a8472c0ec4316f1a514e5ca1de0509e30ba385ca9cb6c96d8f2defe"
+  },
+  "compiled_sha256": {
+    "robotic_audience.ino.eep": "788e5ffc44ae4ee912fe01f495951f96b0accd5705e184dcaea197d8b64856a6",
+    "robotic_audience.ino.with_bootloader.hex": "6e23d15a82dd6f9fcf0940780840186c6c002efa46c4be34e20a5e45af95a449",
+    "robotic_audience.ino.with_bootloader.bin": "dcfc27320497f83909d0bff264d208b53c9d50d432d467f674473959a16b8708",
+    "robotic_audience.ino.hex": "c5850d5cce668931b9e2d0523d5e8a16ab1cca4928d151a6676b7baf233e8a0a",
+    "robotic_audience.ino.elf": "9e7fa02038622b1f1971d89cf6dcfca36672fe9de7d4c327637a0a9f4fd7c289"
+  },
+  "host_console_dry_run": "STATUS and exit tested; DISARM sent on exit; no serial hardware opened"
+}

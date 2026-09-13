@@ -1,0 +1,7 @@
+channel,robot,arm,arduino_pin,connector,fuse,fuse_a,resistor,supply_v,pulse_at_control_5_nominal_us,pulse_at_control_85_nominal_us,power_wire,signal_wire,maximum_one_way_length_m
+0,A01,R,2,J1,F1,3,R1,6,907,2093,"18 AWG, dedicated paired supply and return","24 AWG, paired with ground",4.5
+1,A01,L,3,J2,F2,3,R2,6,2093,907,"18 AWG, dedicated paired supply and return","24 AWG, paired with ground",4.5
+2,A02,R,4,J3,F3,3,R3,6,907,2093,"18 AWG, dedicated paired supply and return","24 AWG, paired with ground",4.5
+3,A02,L,5,J4,F4,3,R4,6,2093,907,"18 AWG, dedicated paired supply and return","24 AWG, paired with ground",4.5
+4,B01,R,6,J5,F5,3,R5,6,907,2093,"18 AWG, dedicated paired supply and return","24 AWG, paired with ground",4.5
+5,B01,L,7,J6,F6,3,R6,6,2093,907,"18 AWG, dedicated paired supply and return","24 AWG, paired with ground",4.5

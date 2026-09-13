@@ -1,0 +1,959 @@
+{
+  "primary_robot_count": 3,
+  "servo_count": 6,
+  "controller": "Arduino Mega 2560",
+  "source_brief_sha256": "39327b8c5fb71df2b298ed32e00a738b7f2746f7ddc27503841b3566bb7c861e",
+  "channels": [
+    {
+      "channel": 0,
+      "robot": "A01",
+      "arm": "R",
+      "arduino_pin": 2,
+      "connector": "J1",
+      "fuse": "F1",
+      "fuse_a": 3,
+      "resistor": "R1",
+      "supply_v": 6,
+      "pulse_at_control_5_nominal_us": 907,
+      "pulse_at_control_85_nominal_us": 2093,
+      "power_wire": "18 AWG, dedicated paired supply and return",
+      "signal_wire": "24 AWG, paired with ground",
+      "maximum_one_way_length_m": 4.5
+    },
+    {
+      "channel": 1,
+      "robot": "A01",
+      "arm": "L",
+      "arduino_pin": 3,
+      "connector": "J2",
+      "fuse": "F2",
+      "fuse_a": 3,
+      "resistor": "R2",
+      "supply_v": 6,
+      "pulse_at_control_5_nominal_us": 2093,
+      "pulse_at_control_85_nominal_us": 907,
+      "power_wire": "18 AWG, dedicated paired supply and return",
+      "signal_wire": "24 AWG, paired with ground",
+      "maximum_one_way_length_m": 4.5
+    },
+    {
+      "channel": 2,
+      "robot": "A02",
+      "arm": "R",
+      "arduino_pin": 4,
+      "connector": "J3",
+      "fuse": "F3",
+      "fuse_a": 3,
+      "resistor": "R3",
+      "supply_v": 6,
+      "pulse_at_control_5_nominal_us": 907,
+      "pulse_at_control_85_nominal_us": 2093,
+      "power_wire": "18 AWG, dedicated paired supply and return",
+      "signal_wire": "24 AWG, paired with ground",
+      "maximum_one_way_length_m": 4.5
+    },
+    {
+      "channel": 3,
+      "robot": "A02",
+      "arm": "L",
+      "arduino_pin": 5,
+      "connector": "J4",
+      "fuse": "F4",
+      "fuse_a": 3,
+      "resistor": "R4",
+      "supply_v": 6,
+      "pulse_at_control_5_nominal_us": 2093,
+      "pulse_at_control_85_nominal_us": 907,
+      "power_wire": "18 AWG, dedicated paired supply and return",
+      "signal_wire": "24 AWG, paired with ground",
+      "maximum_one_way_length_m": 4.5
+    },
+    {
+      "channel": 4,
+      "robot": "B01",
+      "arm": "R",
+      "arduino_pin": 6,
+      "connector": "J5",
+      "fuse": "F5",
+      "fuse_a": 3,
+      "resistor": "R5",
+      "supply_v": 6,
+      "pulse_at_control_5_nominal_us": 907,
+      "pulse_at_control_85_nominal_us": 2093,
+      "power_wire": "18 AWG, dedicated paired supply and return",
+      "signal_wire": "24 AWG, paired with ground",
+      "maximum_one_way_length_m": 4.5
+    },
+    {
+      "channel": 5,
+      "robot": "B01",
+      "arm": "L",
+      "arduino_pin": 7,
+      "connector": "J6",
+      "fuse": "F6",
+      "fuse_a": 3,
+      "resistor": "R6",
+      "supply_v": 6,
+      "pulse_at_control_5_nominal_us": 2093,
+      "pulse_at_control_85_nominal_us": 907,
+      "power_wire": "18 AWG, dedicated paired supply and return",
+      "signal_wire": "24 AWG, paired with ground",
+      "maximum_one_way_length_m": 4.5
+    }
+  ],
+  "components": [
+    {
+      "ref": "PS1",
+      "value": "REGULATED 6.0 V / 25 A",
+      "symbol": "Audience:Enclosed_6V_Supply",
+      "x_mm": 35.56,
+      "y_mm": 49.53,
+      "description": "Purchased enclosed regulated supply; its mains inlet is outside this low-voltage harness design.",
+      "pins": {
+        "+": "6V_RAW",
+        "-": "GND"
+      }
+    },
+    {
+      "ref": "F0",
+      "value": "25 A DC main fuse",
+      "symbol": "Audience:Fuse",
+      "x_mm": 85.09,
+      "y_mm": 46.99,
+      "description": "",
+      "pins": {
+        "1": "6V_RAW",
+        "2": "6V_MAIN_FUSED"
+      }
+    },
+    {
+      "ref": "S1",
+      "value": "30 A DC DISCONNECT + AUX",
+      "symbol": "Audience:DC_Disconnect_With_Aux",
+      "x_mm": 151.13,
+      "y_mm": 52.07,
+      "description": "Select a maintained DC load-break device rated >=30 A at >=6 V DC with a mechanically linked dry auxiliary contact. AUX closed only in RUN. A low-current mushroom contact alone cannot switch this bus.",
+      "pins": {
+        "IN": "6V_MAIN_FUSED",
+        "OUT": "6V_ACT",
+        "AUX1": "STOP_NC",
+        "AUX2": "GND"
+      }
+    },
+    {
+      "ref": "U1",
+      "value": "MEGA 2560 / USB LOGIC POWER",
+      "symbol": "Audience:Mega_2560_Interface",
+      "x_mm": 49.53,
+      "y_mm": 144.78,
+      "description": "USB provides board logic power; never connect the 6 V servo rail to 5V or VIN.",
+      "pins": {
+        "D2": "MCU_PWM_00",
+        "D3": "MCU_PWM_01",
+        "D4": "MCU_PWM_02",
+        "D5": "MCU_PWM_03",
+        "D6": "MCU_PWM_04",
+        "D7": "MCU_PWM_05",
+        "5V": "LOGIC_5V",
+        "GND": "GND",
+        "A0": "MIC_OUT",
+        "D22": "STOP_NC",
+        "D23": "ARM_N"
+      }
+    },
+    {
+      "ref": "S2",
+      "value": "HOLD TO ARM",
+      "symbol": "Audience:Arm_Button_NO",
+      "x_mm": 45.72,
+      "y_mm": 207.01,
+      "description": "",
+      "pins": {
+        "1": "ARM_N",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "U2",
+      "value": "MAX4466 MIC MODULE",
+      "symbol": "Audience:MAX4466_Module",
+      "x_mm": 44.45,
+      "y_mm": 240.03,
+      "description": "",
+      "pins": {
+        "VCC": "LOGIC_5V",
+        "GND": "GND",
+        "OUT": "MIC_OUT"
+      }
+    },
+    {
+      "ref": "F1",
+      "value": "T3 A / >=12 V DC",
+      "symbol": "Audience:Fuse",
+      "x_mm": 119.38,
+      "y_mm": 99.06,
+      "description": "",
+      "pins": {
+        "1": "6V_ACT",
+        "2": "6V_A01_R"
+      }
+    },
+    {
+      "ref": "R1",
+      "value": "1k / 0.25 W",
+      "symbol": "Audience:Resistor",
+      "x_mm": 119.38,
+      "y_mm": 119.38,
+      "description": "",
+      "pins": {
+        "1": "MCU_PWM_00",
+        "2": "PWM_A01_R"
+      }
+    },
+    {
+      "ref": "J1",
+      "value": "A01_R SERVO",
+      "symbol": "Audience:Servo_3_Pin",
+      "x_mm": 147.32,
+      "y_mm": 111.76,
+      "description": "3-pin servo connector: 1=ground, 2=+6 V fused, 3=PWM. Verify the actual purchased connector orientation.",
+      "pins": {
+        "1": "GND",
+        "2": "6V_A01_R",
+        "3": "PWM_A01_R"
+      }
+    },
+    {
+      "ref": "C1",
+      "value": "1000uF / 10 V (+ at 1)",
+      "symbol": "Audience:Capacitor",
+      "x_mm": 119.38,
+      "y_mm": 140.97,
+      "description": "",
+      "pins": {
+        "1": "6V_A01_R",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "F2",
+      "value": "T3 A / >=12 V DC",
+      "symbol": "Audience:Fuse",
+      "x_mm": 198.12,
+      "y_mm": 99.06,
+      "description": "",
+      "pins": {
+        "1": "6V_ACT",
+        "2": "6V_A01_L"
+      }
+    },
+    {
+      "ref": "R2",
+      "value": "1k / 0.25 W",
+      "symbol": "Audience:Resistor",
+      "x_mm": 198.12,
+      "y_mm": 119.38,
+      "description": "",
+      "pins": {
+        "1": "MCU_PWM_01",
+        "2": "PWM_A01_L"
+      }
+    },
+    {
+      "ref": "J2",
+      "value": "A01_L SERVO",
+      "symbol": "Audience:Servo_3_Pin",
+      "x_mm": 224.79,
+      "y_mm": 111.76,
+      "description": "3-pin servo connector: 1=ground, 2=+6 V fused, 3=PWM. Verify the actual purchased connector orientation.",
+      "pins": {
+        "1": "GND",
+        "2": "6V_A01_L",
+        "3": "PWM_A01_L"
+      }
+    },
+    {
+      "ref": "C2",
+      "value": "1000uF / 10 V (+ at 1)",
+      "symbol": "Audience:Capacitor",
+      "x_mm": 198.12,
+      "y_mm": 140.97,
+      "description": "",
+      "pins": {
+        "1": "6V_A01_L",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "F3",
+      "value": "T3 A / >=12 V DC",
+      "symbol": "Audience:Fuse",
+      "x_mm": 275.59000000000003,
+      "y_mm": 99.06,
+      "description": "",
+      "pins": {
+        "1": "6V_ACT",
+        "2": "6V_A02_R"
+      }
+    },
+    {
+      "ref": "R3",
+      "value": "1k / 0.25 W",
+      "symbol": "Audience:Resistor",
+      "x_mm": 275.59000000000003,
+      "y_mm": 119.38,
+      "description": "",
+      "pins": {
+        "1": "MCU_PWM_02",
+        "2": "PWM_A02_R"
+      }
+    },
+    {
+      "ref": "J3",
+      "value": "A02_R SERVO",
+      "symbol": "Audience:Servo_3_Pin",
+      "x_mm": 303.53000000000003,
+      "y_mm": 111.76,
+      "description": "3-pin servo connector: 1=ground, 2=+6 V fused, 3=PWM. Verify the actual purchased connector orientation.",
+      "pins": {
+        "1": "GND",
+        "2": "6V_A02_R",
+        "3": "PWM_A02_R"
+      }
+    },
+    {
+      "ref": "C3",
+      "value": "1000uF / 10 V (+ at 1)",
+      "symbol": "Audience:Capacitor",
+      "x_mm": 275.59000000000003,
+      "y_mm": 140.97,
+      "description": "",
+      "pins": {
+        "1": "6V_A02_R",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "F4",
+      "value": "T3 A / >=12 V DC",
+      "symbol": "Audience:Fuse",
+      "x_mm": 354.33,
+      "y_mm": 99.06,
+      "description": "",
+      "pins": {
+        "1": "6V_ACT",
+        "2": "6V_A02_L"
+      }
+    },
+    {
+      "ref": "R4",
+      "value": "1k / 0.25 W",
+      "symbol": "Audience:Resistor",
+      "x_mm": 354.33,
+      "y_mm": 119.38,
+      "description": "",
+      "pins": {
+        "1": "MCU_PWM_03",
+        "2": "PWM_A02_L"
+      }
+    },
+    {
+      "ref": "J4",
+      "value": "A02_L SERVO",
+      "symbol": "Audience:Servo_3_Pin",
+      "x_mm": 381.0,
+      "y_mm": 111.76,
+      "description": "3-pin servo connector: 1=ground, 2=+6 V fused, 3=PWM. Verify the actual purchased connector orientation.",
+      "pins": {
+        "1": "GND",
+        "2": "6V_A02_L",
+        "3": "PWM_A02_L"
+      }
+    },
+    {
+      "ref": "C4",
+      "value": "1000uF / 10 V (+ at 1)",
+      "symbol": "Audience:Capacitor",
+      "x_mm": 354.33,
+      "y_mm": 140.97,
+      "description": "",
+      "pins": {
+        "1": "6V_A02_L",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "F5",
+      "value": "T3 A / >=12 V DC",
+      "symbol": "Audience:Fuse",
+      "x_mm": 119.38,
+      "y_mm": 186.69,
+      "description": "",
+      "pins": {
+        "1": "6V_ACT",
+        "2": "6V_B01_R"
+      }
+    },
+    {
+      "ref": "R5",
+      "value": "1k / 0.25 W",
+      "symbol": "Audience:Resistor",
+      "x_mm": 119.38,
+      "y_mm": 208.28,
+      "description": "",
+      "pins": {
+        "1": "MCU_PWM_04",
+        "2": "PWM_B01_R"
+      }
+    },
+    {
+      "ref": "J5",
+      "value": "B01_R SERVO",
+      "symbol": "Audience:Servo_3_Pin",
+      "x_mm": 147.32,
+      "y_mm": 199.39000000000001,
+      "description": "3-pin servo connector: 1=ground, 2=+6 V fused, 3=PWM. Verify the actual purchased connector orientation.",
+      "pins": {
+        "1": "GND",
+        "2": "6V_B01_R",
+        "3": "PWM_B01_R"
+      }
+    },
+    {
+      "ref": "C5",
+      "value": "1000uF / 10 V (+ at 1)",
+      "symbol": "Audience:Capacitor",
+      "x_mm": 119.38,
+      "y_mm": 228.6,
+      "description": "",
+      "pins": {
+        "1": "6V_B01_R",
+        "2": "GND"
+      }
+    },
+    {
+      "ref": "F6",
+      "value": "T3 A / >=12 V DC",
+      "symbol": "Audience:Fuse",
+      "x_mm": 198.12,
+      "y_mm": 186.69,
+      "description": "",
+      "pins": {
+        "1": "6V_ACT",
+        "2": "6V_B01_L"
+      }
+    },
+    {
+      "ref": "R6",
+      "value": "1k / 0.25 W",
+      "symbol": "Audience:Resistor",
+      "x_mm": 198.12,
+      "y_mm": 208.28,
+      "description": "",
+      "pins": {
+        "1": "MCU_PWM_05",
+        "2": "PWM_B01_L"
+      }
+    },
+    {
+      "ref": "J6",
+      "value": "B01_L SERVO",
+      "symbol": "Audience:Servo_3_Pin",
+      "x_mm": 224.79,
+      "y_mm": 199.39000000000001,
+      "description": "3-pin servo connector: 1=ground, 2=+6 V fused, 3=PWM. Verify the actual purchased connector orientation.",
+      "pins": {
+        "1": "GND",
+        "2": "6V_B01_L",
+        "3": "PWM_B01_L"
+      }
+    },
+    {
+      "ref": "C6",
+      "value": "1000uF / 10 V (+ at 1)",
+      "symbol": "Audience:Capacitor",
+      "x_mm": 198.12,
+      "y_mm": 228.6,
+      "description": "",
+      "pins": {
+        "1": "6V_B01_L",
+        "2": "GND"
+      }
+    }
+  ],
+  "nets": {
+    "6V_RAW": [
+      {
+        "ref": "PS1",
+        "pin": "+",
+        "pin_name": "6V"
+      },
+      {
+        "ref": "F0",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "GND": [
+      {
+        "ref": "PS1",
+        "pin": "-",
+        "pin_name": "GND"
+      },
+      {
+        "ref": "S1",
+        "pin": "AUX2",
+        "pin_name": "GND"
+      },
+      {
+        "ref": "U1",
+        "pin": "GND",
+        "pin_name": "GND"
+      },
+      {
+        "ref": "S2",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "U2",
+        "pin": "GND",
+        "pin_name": "GND"
+      },
+      {
+        "ref": "J1",
+        "pin": "1",
+        "pin_name": "GND"
+      },
+      {
+        "ref": "C1",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J2",
+        "pin": "1",
+        "pin_name": "GND"
+      },
+      {
+        "ref": "C2",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J3",
+        "pin": "1",
+        "pin_name": "GND"
+      },
+      {
+        "ref": "C3",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J4",
+        "pin": "1",
+        "pin_name": "GND"
+      },
+      {
+        "ref": "C4",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J5",
+        "pin": "1",
+        "pin_name": "GND"
+      },
+      {
+        "ref": "C5",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J6",
+        "pin": "1",
+        "pin_name": "GND"
+      },
+      {
+        "ref": "C6",
+        "pin": "2",
+        "pin_name": "2"
+      }
+    ],
+    "6V_MAIN_FUSED": [
+      {
+        "ref": "F0",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "S1",
+        "pin": "IN",
+        "pin_name": "6V_IN"
+      }
+    ],
+    "6V_ACT": [
+      {
+        "ref": "S1",
+        "pin": "OUT",
+        "pin_name": "6V_OUT"
+      },
+      {
+        "ref": "F1",
+        "pin": "1",
+        "pin_name": "1"
+      },
+      {
+        "ref": "F2",
+        "pin": "1",
+        "pin_name": "1"
+      },
+      {
+        "ref": "F3",
+        "pin": "1",
+        "pin_name": "1"
+      },
+      {
+        "ref": "F4",
+        "pin": "1",
+        "pin_name": "1"
+      },
+      {
+        "ref": "F5",
+        "pin": "1",
+        "pin_name": "1"
+      },
+      {
+        "ref": "F6",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "STOP_NC": [
+      {
+        "ref": "S1",
+        "pin": "AUX1",
+        "pin_name": "RUN_NC"
+      },
+      {
+        "ref": "U1",
+        "pin": "D22",
+        "pin_name": "D22"
+      }
+    ],
+    "LOGIC_5V": [
+      {
+        "ref": "U1",
+        "pin": "5V",
+        "pin_name": "5V"
+      },
+      {
+        "ref": "U2",
+        "pin": "VCC",
+        "pin_name": "VCC"
+      }
+    ],
+    "MIC_OUT": [
+      {
+        "ref": "U1",
+        "pin": "A0",
+        "pin_name": "A0"
+      },
+      {
+        "ref": "U2",
+        "pin": "OUT",
+        "pin_name": "OUT"
+      }
+    ],
+    "ARM_N": [
+      {
+        "ref": "U1",
+        "pin": "D23",
+        "pin_name": "D23"
+      },
+      {
+        "ref": "S2",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "MCU_PWM_00": [
+      {
+        "ref": "U1",
+        "pin": "D2",
+        "pin_name": "D2"
+      },
+      {
+        "ref": "R1",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "MCU_PWM_01": [
+      {
+        "ref": "U1",
+        "pin": "D3",
+        "pin_name": "D3"
+      },
+      {
+        "ref": "R2",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "MCU_PWM_02": [
+      {
+        "ref": "U1",
+        "pin": "D4",
+        "pin_name": "D4"
+      },
+      {
+        "ref": "R3",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "MCU_PWM_03": [
+      {
+        "ref": "U1",
+        "pin": "D5",
+        "pin_name": "D5"
+      },
+      {
+        "ref": "R4",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "MCU_PWM_04": [
+      {
+        "ref": "U1",
+        "pin": "D6",
+        "pin_name": "D6"
+      },
+      {
+        "ref": "R5",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "MCU_PWM_05": [
+      {
+        "ref": "U1",
+        "pin": "D7",
+        "pin_name": "D7"
+      },
+      {
+        "ref": "R6",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "6V_A01_R": [
+      {
+        "ref": "F1",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J1",
+        "pin": "2",
+        "pin_name": "6V"
+      },
+      {
+        "ref": "C1",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "PWM_A01_R": [
+      {
+        "ref": "R1",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J1",
+        "pin": "3",
+        "pin_name": "PWM"
+      }
+    ],
+    "6V_A01_L": [
+      {
+        "ref": "F2",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J2",
+        "pin": "2",
+        "pin_name": "6V"
+      },
+      {
+        "ref": "C2",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "PWM_A01_L": [
+      {
+        "ref": "R2",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J2",
+        "pin": "3",
+        "pin_name": "PWM"
+      }
+    ],
+    "6V_A02_R": [
+      {
+        "ref": "F3",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J3",
+        "pin": "2",
+        "pin_name": "6V"
+      },
+      {
+        "ref": "C3",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "PWM_A02_R": [
+      {
+        "ref": "R3",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J3",
+        "pin": "3",
+        "pin_name": "PWM"
+      }
+    ],
+    "6V_A02_L": [
+      {
+        "ref": "F4",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J4",
+        "pin": "2",
+        "pin_name": "6V"
+      },
+      {
+        "ref": "C4",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "PWM_A02_L": [
+      {
+        "ref": "R4",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J4",
+        "pin": "3",
+        "pin_name": "PWM"
+      }
+    ],
+    "6V_B01_R": [
+      {
+        "ref": "F5",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J5",
+        "pin": "2",
+        "pin_name": "6V"
+      },
+      {
+        "ref": "C5",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "PWM_B01_R": [
+      {
+        "ref": "R5",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J5",
+        "pin": "3",
+        "pin_name": "PWM"
+      }
+    ],
+    "6V_B01_L": [
+      {
+        "ref": "F6",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J6",
+        "pin": "2",
+        "pin_name": "6V"
+      },
+      {
+        "ref": "C6",
+        "pin": "1",
+        "pin_name": "1"
+      }
+    ],
+    "PWM_B01_L": [
+      {
+        "ref": "R6",
+        "pin": "2",
+        "pin_name": "2"
+      },
+      {
+        "ref": "J6",
+        "pin": "3",
+        "pin_name": "PWM"
+      }
+    ]
+  },
+  "power": {
+    "voltage_v": 6,
+    "supply_a": 25,
+    "servo_stall_design_a": 2.2,
+    "all_servo_stall_a": 13.2,
+    "main_fuse_a": 25,
+    "main_wire": "12 AWG, <=0.5 m one way",
+    "grounding": "Individual servo returns to PSU negative/star terminal; single logic ground bond",
+    "signal_series_ohms": 1000,
+    "interlock": "Maintained 30 A DC disconnect with RUN auxiliary dry contact; firmware D22 INPUT_PULLUP; D23 held ARM button"
+  },
+  "sources": [
+    {
+      "title": "DS3218 manufacturer datasheet",
+      "url": "https://www.dsservo.com/d_file/DS3218%20datasheet.pdf"
+    },
+    {
+      "title": "Arduino Mega 2560 documentation",
+      "url": "https://docs.arduino.cc/hardware/mega-2560"
+    },
+    {
+      "title": "Arduino external servo supply guidance",
+      "url": "https://support.arduino.cc/hc/en-us/articles/360017053760-Troubleshoot-servo-motors"
+    },
+    {
+      "title": "Adafruit MAX4466",
+      "url": "https://www.adafruit.com/product/1063"
+    }
+  ],
+  "reviewed_against_final_brief_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17",
+  "review_note": "Final enclosure/lighting revisions do not change the six-servo electrical design."
+}

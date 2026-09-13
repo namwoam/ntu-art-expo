@@ -1,0 +1,55 @@
+wire_id,from,to,net,wire_size,color,length_m,note
+W001,PS1.+,F0.1,6V_RAW,12 AWG,red,0.2,DC output only
+W002,F0.2,S1.IN,6V_MAIN_FUSED,12 AWG,red,0.3,Insulated fused main
+W003,S1.OUT,TB1.POS,6V_ACT,12 AWG,red,0.3,>=30 A covered terminal bus
+W004,PS1.-,TB1.GND,GND,12 AWG,black,0.3,Star return
+W005,TB1.GND,U1.GND,GND,22 AWG,black,0.3,Logic reference only; no servo current
+W006,U1.D22,S1.AUX1,STOP_NC,24 AWG,yellow,1.2,"NC loop, open=stop"
+W007,S1.AUX2,TB1.GND,GND,24 AWG,black,1.2,Dry auxiliary only
+W008,U1.D23,S2.1,ARM_N,24 AWG,white,1.2,Hold to enable ARM command
+W009,S2.2,TB1.GND,GND,24 AWG,black,1.2,Momentary NO
+W010,U1.5V,U2.VCC,LOGIC_5V,24 AWG,red,0.5,Microphone logic supply
+W011,U1.GND,U2.GND,GND,24 AWG,black,0.5,Microphone reference
+W012,U2.OUT,U1.A0,MIC_OUT,24 AWG shielded,white,0.5,0..5 V ADC signal
+W013,TB1.POS,F1.1,6V_ACT,18 AWG,red,0.15,Dedicated branch fuse
+W014,F1.2,J1.2,6V_A01_R,18 AWG,red,4.5 max,Fused servo +
+W015,TB1.GND,J1.1,GND,18 AWG,black,4.5 max,Dedicated servo return
+W016,U1.D2,R1.1,MCU_PWM_00,24 AWG,orange,0.15,Resistor near controller
+W017,R1.2,J1.3,PWM_A01_R,24 AWG,orange,4.5 max,Route with return
+W018,J1.2,C1.1,6V_A01_R,22 AWG,red,0.15,Capacitor +
+W019,J1.1,C1.2,GND,22 AWG,black,0.15,Capacitor -
+W020,TB1.POS,F2.1,6V_ACT,18 AWG,red,0.15,Dedicated branch fuse
+W021,F2.2,J2.2,6V_A01_L,18 AWG,red,4.5 max,Fused servo +
+W022,TB1.GND,J2.1,GND,18 AWG,black,4.5 max,Dedicated servo return
+W023,U1.D3,R2.1,MCU_PWM_01,24 AWG,orange,0.15,Resistor near controller
+W024,R2.2,J2.3,PWM_A01_L,24 AWG,orange,4.5 max,Route with return
+W025,J2.2,C2.1,6V_A01_L,22 AWG,red,0.15,Capacitor +
+W026,J2.1,C2.2,GND,22 AWG,black,0.15,Capacitor -
+W027,TB1.POS,F3.1,6V_ACT,18 AWG,red,0.15,Dedicated branch fuse
+W028,F3.2,J3.2,6V_A02_R,18 AWG,red,4.5 max,Fused servo +
+W029,TB1.GND,J3.1,GND,18 AWG,black,4.5 max,Dedicated servo return
+W030,U1.D4,R3.1,MCU_PWM_02,24 AWG,orange,0.15,Resistor near controller
+W031,R3.2,J3.3,PWM_A02_R,24 AWG,orange,4.5 max,Route with return
+W032,J3.2,C3.1,6V_A02_R,22 AWG,red,0.15,Capacitor +
+W033,J3.1,C3.2,GND,22 AWG,black,0.15,Capacitor -
+W034,TB1.POS,F4.1,6V_ACT,18 AWG,red,0.15,Dedicated branch fuse
+W035,F4.2,J4.2,6V_A02_L,18 AWG,red,4.5 max,Fused servo +
+W036,TB1.GND,J4.1,GND,18 AWG,black,4.5 max,Dedicated servo return
+W037,U1.D5,R4.1,MCU_PWM_03,24 AWG,orange,0.15,Resistor near controller
+W038,R4.2,J4.3,PWM_A02_L,24 AWG,orange,4.5 max,Route with return
+W039,J4.2,C4.1,6V_A02_L,22 AWG,red,0.15,Capacitor +
+W040,J4.1,C4.2,GND,22 AWG,black,0.15,Capacitor -
+W041,TB1.POS,F5.1,6V_ACT,18 AWG,red,0.15,Dedicated branch fuse
+W042,F5.2,J5.2,6V_B01_R,18 AWG,red,4.5 max,Fused servo +
+W043,TB1.GND,J5.1,GND,18 AWG,black,4.5 max,Dedicated servo return
+W044,U1.D6,R5.1,MCU_PWM_04,24 AWG,orange,0.15,Resistor near controller
+W045,R5.2,J5.3,PWM_B01_R,24 AWG,orange,4.5 max,Route with return
+W046,J5.2,C5.1,6V_B01_R,22 AWG,red,0.15,Capacitor +
+W047,J5.1,C5.2,GND,22 AWG,black,0.15,Capacitor -
+W048,TB1.POS,F6.1,6V_ACT,18 AWG,red,0.15,Dedicated branch fuse
+W049,F6.2,J6.2,6V_B01_L,18 AWG,red,4.5 max,Fused servo +
+W050,TB1.GND,J6.1,GND,18 AWG,black,4.5 max,Dedicated servo return
+W051,U1.D7,R6.1,MCU_PWM_05,24 AWG,orange,0.15,Resistor near controller
+W052,R6.2,J6.3,PWM_B01_L,24 AWG,orange,4.5 max,Route with return
+W053,J6.2,C6.1,6V_B01_L,22 AWG,red,0.15,Capacitor +
+W054,J6.1,C6.2,GND,22 AWG,black,0.15,Capacitor -
