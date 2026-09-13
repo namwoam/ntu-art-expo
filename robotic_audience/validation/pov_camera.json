@@ -1,0 +1,177 @@
+{
+  "created_utc": "2026-09-13T09:23:58.425Z",
+  "source_blend_sha256": "0482008199ce6a8dd2278a666f7a8246cab63b3109bdd5f669d00697c2867d6d",
+  "pov_blend_sha256": "3d2d2e1e2f62116d729d3e4bc3bcf51b5e9a27e5625276e63bdbfc46ea1be7ac",
+  "scope": "Read-only native-scene audit and existing preview review; encoding validation is separate.",
+  "camera": {
+    "name": "CAM_PARTICIPANT_POV",
+    "position_m": [
+      -0.17000000178813934,
+      1.2999999523162842,
+      1.600000023841858
+    ],
+    "lens_mm": 22,
+    "sensor_width_mm": 36,
+    "static_all_360_frames": true,
+    "no_constraints": true,
+    "no_parent": true,
+    "no_camera_animation": true,
+    "dof_enabled": false
+  },
+  "render_settings": {
+    "frames": [
+      1,
+      360
+    ],
+    "fps": 30,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "resolution_percent": 100,
+    "engine": "BLENDER_EEVEE",
+    "samples": 32
+  },
+  "animation_preservation": {
+    "action_count": 24,
+    "all_action_keyframes_and_handles_match_source": true,
+    "animation_binding_count": 21,
+    "all_action_and_nla_bindings_match_source": true
+  },
+  "participant_head_hidden_render": true,
+  "framing": {
+    "125": {
+      "ROBOT_PRIMARY_A01_R": {
+        "mesh_parts": 7,
+        "normalized_image_min": [
+          0.51502925157547,
+          0.7950766682624817
+        ],
+        "normalized_image_max": [
+          0.5483330488204956,
+          0.9037756323814392
+        ],
+        "min_depth_m": 2.016322135925293,
+        "fully_in_frame": true
+      },
+      "ROBOT_PRIMARY_A02_R": {
+        "mesh_parts": 7,
+        "normalized_image_min": [
+          0.723601222038269,
+          0.549567461013794
+        ],
+        "normalized_image_max": [
+          0.7749155759811401,
+          0.6999012231826782
+        ],
+        "min_depth_m": 1.372502326965332,
+        "fully_in_frame": true
+      },
+      "ROBOT_PRIMARY_B01_R": {
+        "mesh_parts": 7,
+        "normalized_image_min": [
+          0.2499581277370453,
+          0.5759101510047913
+        ],
+        "normalized_image_max": [
+          0.2975093126296997,
+          0.7118317484855652
+        ],
+        "min_depth_m": 1.5736459493637085,
+        "fully_in_frame": true
+      }
+    },
+    "290": {
+      "ROBOT_PRIMARY_A01_R": {
+        "mesh_parts": 7,
+        "normalized_image_min": [
+          0.5275449752807617,
+          0.5947371125221252
+        ],
+        "normalized_image_max": [
+          0.5648649334907532,
+          0.6158538460731506
+        ],
+        "min_depth_m": 1.7816518545150757,
+        "fully_in_frame": true
+      },
+      "ROBOT_PRIMARY_A01_L": {
+        "mesh_parts": 10,
+        "normalized_image_min": [
+          0.5193246006965637,
+          0.5701547861099243
+        ],
+        "normalized_image_max": [
+          0.5617900490760803,
+          0.6000962257385254
+        ],
+        "min_depth_m": 1.7898297309875488,
+        "fully_in_frame": true
+      },
+      "ROBOT_PRIMARY_A02_R": {
+        "mesh_parts": 7,
+        "normalized_image_min": [
+          0.720475435256958,
+          0.13051842153072357
+        ],
+        "normalized_image_max": [
+          0.7820428609848022,
+          0.22838327288627625
+        ],
+        "min_depth_m": 1.0769166946411133,
+        "fully_in_frame": true
+      },
+      "ROBOT_PRIMARY_A02_L": {
+        "mesh_parts": 10,
+        "normalized_image_min": [
+          0.7045271396636963,
+          0.04947780817747116
+        ],
+        "normalized_image_max": [
+          0.7665684223175049,
+          0.18026578426361084
+        ],
+        "min_depth_m": 1.0848195552825928,
+        "fully_in_frame": true
+      },
+      "ROBOT_PRIMARY_B01_R": {
+        "mesh_parts": 7,
+        "normalized_image_min": [
+          0.1729639619588852,
+          0.19658201932907104
+        ],
+        "normalized_image_max": [
+          0.24706728756427765,
+          0.2722209393978119
+        ],
+        "min_depth_m": 1.1764003038406372,
+        "fully_in_frame": true
+      },
+      "ROBOT_PRIMARY_B01_L": {
+        "mesh_parts": 10,
+        "normalized_image_min": [
+          0.17790168523788452,
+          0.08641134202480316
+        ],
+        "normalized_image_max": [
+          0.24944643676280975,
+          0.2044304758310318
+        ],
+        "min_depth_m": 1.1943652629852295,
+        "fully_in_frame": true
+      }
+    }
+  },
+  "visual_review": [
+    {
+      "file": "previews/pov/0125.png",
+      "frame": 125,
+      "observation": "All three raised right hands and all three distinct heads are fully visible."
+    },
+    {
+      "file": "previews/pov/0290.png",
+      "frame": 290,
+      "observation": "Both clapping hands are visible for all three robots, including the lower seated hands."
+    }
+  ]
+}

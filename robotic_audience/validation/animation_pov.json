@@ -1,0 +1,57 @@
+{
+  "source_blend_sha256": "0482008199ce6a8dd2278a666f7a8246cab63b3109bdd5f669d00697c2867d6d",
+  "camera": {
+    "name": "CAM_PARTICIPANT_POV",
+    "position_m": [
+      -0.17000000178813934,
+      1.2999999523162842,
+      1.600000023841858
+    ],
+    "target_m": [
+      0.0,
+      -0.3499999940395355,
+      1.340000033378601
+    ],
+    "eye_height_m": 1.6,
+    "lens_mm": 22.0,
+    "sensor_width_mm": 36.0,
+    "motion": "Static participant eye point",
+    "hidden_proxy": "PARTICIPANT_HEAD"
+  },
+  "scene": "SCENE_CINEMATIC",
+  "engine": "BLENDER_EEVEE",
+  "render_samples": 32,
+  "shadow_pool_mb": 1024,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "pov_blend_sha256": "3d2d2e1e2f62116d729d3e4bc3bcf51b5e9a27e5625276e63bdbfc46ea1be7ac",
+  "file": "animation_group_raise_pov.mp4",
+  "frame_range": [
+    1,
+    360
+  ],
+  "duration_s": 12.0,
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "bytes": 2989015,
+  "sha256": "cacbff8dec1bf6e5ca042b544dc3d2685fea8482472dde18b77f4cf6d533f042",
+  "source_brief_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17",
+  "render_elapsed_s": 1002.7996408939362,
+  "audio": "No audio track; motion demonstration.",
+  "full_video_decode_passed": true,
+  "visual_checks": [
+    {
+      "source_frame": 126,
+      "observation": "All three raised hands visible in decoded MP4."
+    },
+    {
+      "source_frame": 291,
+      "observation": "Both hands visible on each robot during clapping in decoded MP4."
+    }
+  ],
+  "camera_validation": "validation/pov_camera.json",
+  "original_animation_unchanged": true
+}
