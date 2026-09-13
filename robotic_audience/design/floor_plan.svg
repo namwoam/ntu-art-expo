@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="930" viewBox="0 0 1150 930">
+<rect width="100%" height="100%" fill="#f6f4ee"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M8,4 L0,0 L0,8Z" fill="#a7491a"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#282822} .small{font-size:15px} .dim{stroke:#a7491a;stroke-width:1.5;marker-start:url(#a);marker-end:url(#a)}</style>
+<text x="55" y="60" font-size="29" font-weight="bold">ROBOTIC AUDIENCE / FLOOR PLAN</text>
+<text x="55" y="91" font-size="16">Primary three-robot arrangement · metres · revision 1.7 · 12 September 2026</text>
+<rect x="120" y="180" width="600" height="600" rx="0" fill="#e9e4d8" stroke="#b9b3a6" stroke-width="2"/>
+<line x1="420" y1="180" x2="720" y2="180" stroke="#282822" stroke-width="11" />
+<line x1="720" y1="180" x2="720" y2="780" stroke="#282822" stroke-width="11" />
+<line x1="120" y1="480" x2="120" y2="780" stroke="#282822" stroke-width="11" />
+<line x1="117" y1="180" x2="117" y2="480" stroke="#b57947" stroke-width="2" />
+<line x1="120" y1="177" x2="420" y2="177" stroke="#b57947" stroke-width="2" />
+<line x1="123" y1="180" x2="123" y2="480" stroke="#b57947" stroke-width="2" />
+<line x1="120" y1="183" x2="420" y2="183" stroke="#b57947" stroke-width="2" />
+<line x1="120" y1="140" x2="420" y2="140" stroke="#282822" stroke-width="2" class="dim"/>
+<text x="270" y="129" font-size="17" text-anchor="middle">1.50 m clear</text>
+<line x1="80" y1="180" x2="80" y2="480" stroke="#282822" stroke-width="2" class="dim"/>
+<text x="65" y="340" font-size="16" text-anchor="end">1.50 m</text>
+<line x1="120" y1="830" x2="720" y2="830" stroke="#282822" stroke-width="2" class="dim"/>
+<text x="420" y="859" font-size="17" text-anchor="middle">3.00 m internal</text>
+<line x1="758" y1="180" x2="758" y2="780" stroke="#282822" stroke-width="2" class="dim"/>
+<text transform="translate(785,480) rotate(-90)" font-size="17" text-anchor="middle">3.00 m internal</text>
+<text x="410" y="810" font-size="17" text-anchor="middle">OPEN ENTRANCE / −Y</text>
+<line x1="616.0" y1="720.0" x2="616.0" y2="270.0" stroke="#8f806b" stroke-width="3" />
+<line x1="616.0" y1="270.0" x2="386.0" y2="270.0" stroke="#8f806b" stroke-width="3" />
+<g transform="translate(420,688.0) rotate(-14)">
+<rect x="-48" y="-38" width="96" height="104" rx="5" fill="#d4cabb" stroke="#6e675b" stroke-width="2"/>
+<rect x="-30" y="-20" width="60" height="52" rx="8" fill="#3c3832" stroke="#26241f" stroke-width="2"/>
+<circle cx="0" cy="2" r="15" fill="#c5926a" stroke="#282822" stroke-width="2"/>
+<line x1="0" y1="-26" x2="0" y2="-57" stroke="#a7491a" stroke-width="2" marker-end="url(#a)"/>
+</g>
+<text x="420" y="781.0" font-size="15" text-anchor="middle">A01 / standing</text>
+<g transform="translate(298.0,540.0) rotate(11)">
+<rect x="-48" y="-38" width="96" height="104" rx="5" fill="#d4cabb" stroke="#6e675b" stroke-width="2"/>
+<rect x="-44" y="25" width="88" height="14" rx="2" fill="#817866" stroke="#38362f" stroke-width="2"/>
+<rect x="-30" y="-20" width="60" height="52" rx="8" fill="#3c3832" stroke="#26241f" stroke-width="2"/>
+<circle cx="0" cy="2" r="15" fill="#c5926a" stroke="#282822" stroke-width="2"/>
+<line x1="0" y1="-26" x2="0" y2="-57" stroke="#a7491a" stroke-width="2" marker-end="url(#a)"/>
+</g>
+<text x="298.0" y="633.0" font-size="15" text-anchor="middle">A02 / seated</text>
+<g transform="translate(542.0,540.0) rotate(-7)">
+<rect x="-48" y="-38" width="96" height="104" rx="5" fill="#d4cabb" stroke="#6e675b" stroke-width="2"/>
+<rect x="-44" y="25" width="88" height="14" rx="2" fill="#817866" stroke="#38362f" stroke-width="2"/>
+<rect x="-30" y="-20" width="60" height="52" rx="8" fill="#3c3832" stroke="#26241f" stroke-width="2"/>
+<circle cx="0" cy="2" r="15" fill="#c5926a" stroke="#282822" stroke-width="2"/>
+<line x1="0" y1="-26" x2="0" y2="-57" stroke="#a7491a" stroke-width="2" marker-end="url(#a)"/>
+</g>
+<text x="542.0" y="633.0" font-size="15" text-anchor="middle">B01 / seated</text>
+<rect x="321.0" y="241.0" width="130" height="60" rx="3" fill="#b9ab98" stroke="#282822" stroke-width="2"/>
+<text x="386.0" y="276.0" font-size="14" text-anchor="middle">PODIUM</text>
+<circle cx="386.0" cy="210.0" r="23" fill="#bdac93" stroke="#282822" stroke-width="2"/>
+<text x="386.0" y="178.0" font-size="15" text-anchor="middle">Participant</text>
+<text x="420" y="393" font-size="16" text-anchor="middle">OPEN PARTICIPANT AREA</text>
+<text x="830" y="185" font-size="16" text-anchor="start">ROOM / MATERIALS</text>
+<text x="830" y="214" font-size="15" text-anchor="start">3.00 m ceiling height</text>
+<text x="830" y="243" font-size="15" text-anchor="start">Clear L: 1.50 + 1.50 m</text>
+<text x="830" y="272" font-size="15" text-anchor="start">Nominal 6 mm clear infill</text>
+<text x="830" y="301" font-size="15" text-anchor="start">Other exterior faces: white</text>
+<text x="830" y="330" font-size="15" text-anchor="start">Interior: charcoal / orange</text>
+<text x="830" y="359" font-size="15" text-anchor="start"></text>
+<text x="830" y="388" font-size="16" text-anchor="start">RETAINED ELEMENTS</text>
+<text x="830" y="417" font-size="15" text-anchor="start">Overhead segmented light</text>
+<text x="830" y="446" font-size="15" text-anchor="start">Bowed ribs at right wall</text>
+<text x="830" y="475" font-size="15" text-anchor="start">Operator podium + microphone</text>
+<text x="830" y="504" font-size="15" text-anchor="start"></text>
+<text x="830" y="533" font-size="16" text-anchor="start">REMOVED</text>
+<text x="830" y="562" font-size="15" text-anchor="start">Curtains and side light bar</text>
+<text x="830" y="591" font-size="15" text-anchor="start">Floor and background rings</text>
+<text x="830" y="620" font-size="15" text-anchor="start">Freestanding floor control box</text>
+<text x="830" y="649" font-size="15" text-anchor="start"></text>
+<text x="830" y="678" font-size="15" text-anchor="start">Drawing shows static footprints.</text>
+<text x="830" y="707" font-size="15" text-anchor="start">Motion bounds: validation JSON.</text>
+<text x="830" y="736" font-size="15" text-anchor="start">Check actual site access and</text>
+<text x="830" y="765" font-size="15" text-anchor="start">fabricated assemblies separately.</text>
+<text x="55" y="906" font-size="14" text-anchor="start">Top view · floor footprints are schematic · do not scale for manufacturing; use the dimensioned native scene.</text>
+</svg>

@@ -1,0 +1,1809 @@
+{
+  "blender_version": "5.2.1 LTS",
+  "installation_units": "metres",
+  "unit_scale": 1.0,
+  "source_brief": "../robotic_audience_blender_design_brief.md",
+  "source_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17",
+  "default_scene": "SCENE_CINEMATIC",
+  "room_internal_dimensions_m": [
+    3,
+    3,
+    3
+  ],
+  "transparent_L_lengths_m": [
+    1.5,
+    1.5
+  ],
+  "scenes": {
+    "SCENE_CINEMATIC": {
+      "units": "METRIC",
+      "unit_scale": 1.0,
+      "camera": "CAM_CINEMATIC_35MM",
+      "visible_object_count": 848,
+      "visible_triangles": 201058,
+      "audience_instances": [
+        {
+          "name": "ROBOT_PRIMARY_A01",
+          "location_m": [
+            0.0,
+            -1.0399999618530273,
+            0.0
+          ],
+          "posture": "STANDING"
+        },
+        {
+          "name": "ROBOT_PRIMARY_A02",
+          "location_m": [
+            -0.6100000143051147,
+            -0.30000001192092896,
+            0.0
+          ],
+          "posture": "SEATED"
+        },
+        {
+          "name": "ROBOT_PRIMARY_B01",
+          "location_m": [
+            0.6100000143051147,
+            -0.30000001192092896,
+            0.0
+          ],
+          "posture": "SEATED"
+        }
+      ],
+      "collections": {
+        "name": "Scene Collection",
+        "objects": 0,
+        "children": [
+          {
+            "name": "COLL_ENVIRONMENT",
+            "objects": 344,
+            "children": [
+              {
+                "name": "COLL_CUTAWAY_REMOVABLE_SHELL",
+                "objects": 68,
+                "children": []
+              },
+              {
+                "name": "COLL_INDUSTRIAL_SET",
+                "objects": 425,
+                "children": []
+              },
+              {
+                "name": "COLL_ABSTRACT_INSTALLATION",
+                "objects": 20,
+                "children": []
+              },
+              {
+                "name": "COLL_ENCLOSURE_MATERIALS",
+                "objects": 9,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_STAGE",
+            "objects": 33,
+            "children": []
+          },
+          {
+            "name": "COLL_ROBOT_MASTER",
+            "objects": 341,
+            "children": []
+          },
+          {
+            "name": "COLL_ROBOT_INSTANCES",
+            "objects": 0,
+            "children": [
+              {
+                "name": "LAYOUT_INSTALLATION_6",
+                "objects": 1340,
+                "children": []
+              },
+              {
+                "name": "LAYOUT_ACCESSIBLE_4",
+                "objects": 925,
+                "children": []
+              },
+              {
+                "name": "LAYOUT_PRIMARY_3",
+                "objects": 688,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_CABLES",
+            "objects": 0,
+            "children": [
+              {
+                "name": "CABLES_INSTALLATION_6",
+                "objects": 20,
+                "children": []
+              },
+              {
+                "name": "CABLES_ACCESSIBLE_4",
+                "objects": 14,
+                "children": []
+              },
+              {
+                "name": "CABLES_PRIMARY_3",
+                "objects": 11,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_LIGHTS",
+            "objects": 15,
+            "children": []
+          },
+          {
+            "name": "COLL_CAMERAS",
+            "objects": 6,
+            "children": []
+          },
+          {
+            "name": "COLL_GUIDES_NONRENDER",
+            "objects": 10,
+            "children": []
+          },
+          {
+            "name": "COLL_CINEMATIC_ATMOSPHERE",
+            "objects": 2,
+            "children": []
+          }
+        ]
+      },
+      "removed_elements_visible": [],
+      "frame_range": [
+        1,
+        360
+      ],
+      "fps": 30
+    },
+    "SCENE_RESISTANCE_RED": {
+      "units": "METRIC",
+      "unit_scale": 1.0,
+      "camera": "RED_CAM_CINEMATIC_35MM",
+      "visible_object_count": 848,
+      "visible_triangles": 201058,
+      "audience_instances": [
+        {
+          "name": "RED_ROBOT_PRIMARY_A01",
+          "location_m": [
+            0.0,
+            -1.0399999618530273,
+            0.0
+          ],
+          "posture": "STANDING"
+        },
+        {
+          "name": "RED_ROBOT_PRIMARY_A02",
+          "location_m": [
+            -0.6100000143051147,
+            -0.30000001192092896,
+            0.0
+          ],
+          "posture": "SEATED"
+        },
+        {
+          "name": "RED_ROBOT_PRIMARY_B01",
+          "location_m": [
+            0.6100000143051147,
+            -0.30000001192092896,
+            0.0
+          ],
+          "posture": "SEATED"
+        }
+      ],
+      "collections": {
+        "name": "Scene Collection",
+        "objects": 0,
+        "children": [
+          {
+            "name": "COLL_RESISTANCE_RED",
+            "objects": 848,
+            "children": []
+          }
+        ]
+      },
+      "removed_elements_visible": [],
+      "frame_range": [
+        1,
+        360
+      ],
+      "fps": 30
+    },
+    "SCENE_PRESENTATION_CUTAWAY": {
+      "units": "METRIC",
+      "unit_scale": 1.0,
+      "camera": "CAM_ARCHITECTURAL_CUTAWAY",
+      "visible_object_count": 802,
+      "visible_triangles": 189686,
+      "audience_instances": [
+        {
+          "name": "ROBOT_PRIMARY_A01",
+          "location_m": [
+            0.0,
+            -1.0399999618530273,
+            0.0
+          ],
+          "posture": "STANDING"
+        },
+        {
+          "name": "ROBOT_PRIMARY_A02",
+          "location_m": [
+            -0.6100000143051147,
+            -0.30000001192092896,
+            0.0
+          ],
+          "posture": "SEATED"
+        },
+        {
+          "name": "ROBOT_PRIMARY_B01",
+          "location_m": [
+            0.6100000143051147,
+            -0.30000001192092896,
+            0.0
+          ],
+          "posture": "SEATED"
+        }
+      ],
+      "collections": {
+        "name": "Scene Collection",
+        "objects": 0,
+        "children": [
+          {
+            "name": "COLL_ENVIRONMENT",
+            "objects": 344,
+            "children": [
+              {
+                "name": "COLL_CUTAWAY_REMOVABLE_SHELL",
+                "objects": 68,
+                "children": []
+              },
+              {
+                "name": "COLL_INDUSTRIAL_SET",
+                "objects": 425,
+                "children": []
+              },
+              {
+                "name": "COLL_ABSTRACT_INSTALLATION",
+                "objects": 20,
+                "children": []
+              },
+              {
+                "name": "COLL_ENCLOSURE_MATERIALS",
+                "objects": 9,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_STAGE",
+            "objects": 33,
+            "children": []
+          },
+          {
+            "name": "COLL_ROBOT_MASTER",
+            "objects": 341,
+            "children": []
+          },
+          {
+            "name": "COLL_ROBOT_INSTANCES",
+            "objects": 0,
+            "children": [
+              {
+                "name": "LAYOUT_INSTALLATION_6",
+                "objects": 1340,
+                "children": []
+              },
+              {
+                "name": "LAYOUT_ACCESSIBLE_4",
+                "objects": 925,
+                "children": []
+              },
+              {
+                "name": "LAYOUT_PRIMARY_3",
+                "objects": 688,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_CABLES",
+            "objects": 0,
+            "children": [
+              {
+                "name": "CABLES_INSTALLATION_6",
+                "objects": 20,
+                "children": []
+              },
+              {
+                "name": "CABLES_ACCESSIBLE_4",
+                "objects": 14,
+                "children": []
+              },
+              {
+                "name": "CABLES_PRIMARY_3",
+                "objects": 11,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_LIGHTS",
+            "objects": 15,
+            "children": []
+          },
+          {
+            "name": "COLL_CAMERAS",
+            "objects": 6,
+            "children": []
+          },
+          {
+            "name": "COLL_GUIDES_NONRENDER",
+            "objects": 10,
+            "children": []
+          }
+        ]
+      },
+      "removed_elements_visible": [],
+      "frame_range": [
+        1,
+        360
+      ],
+      "fps": 30
+    },
+    "SCENE_INSTALLATION_3": {
+      "units": "METRIC",
+      "unit_scale": 1.0,
+      "camera": "CAM_CINEMATIC_35MM",
+      "visible_object_count": 846,
+      "visible_triangles": 201046,
+      "audience_instances": [
+        {
+          "name": "ROBOT_PRIMARY_A01",
+          "location_m": [
+            0.0,
+            -1.0399999618530273,
+            0.0
+          ],
+          "posture": "STANDING"
+        },
+        {
+          "name": "ROBOT_PRIMARY_A02",
+          "location_m": [
+            -0.6100000143051147,
+            -0.30000001192092896,
+            0.0
+          ],
+          "posture": "SEATED"
+        },
+        {
+          "name": "ROBOT_PRIMARY_B01",
+          "location_m": [
+            0.6100000143051147,
+            -0.30000001192092896,
+            0.0
+          ],
+          "posture": "SEATED"
+        }
+      ],
+      "collections": {
+        "name": "Scene Collection",
+        "objects": 0,
+        "children": [
+          {
+            "name": "COLL_ENVIRONMENT",
+            "objects": 344,
+            "children": [
+              {
+                "name": "COLL_CUTAWAY_REMOVABLE_SHELL",
+                "objects": 68,
+                "children": []
+              },
+              {
+                "name": "COLL_INDUSTRIAL_SET",
+                "objects": 425,
+                "children": []
+              },
+              {
+                "name": "COLL_ABSTRACT_INSTALLATION",
+                "objects": 20,
+                "children": []
+              },
+              {
+                "name": "COLL_ENCLOSURE_MATERIALS",
+                "objects": 9,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_STAGE",
+            "objects": 33,
+            "children": []
+          },
+          {
+            "name": "COLL_ROBOT_MASTER",
+            "objects": 341,
+            "children": []
+          },
+          {
+            "name": "COLL_ROBOT_INSTANCES",
+            "objects": 0,
+            "children": [
+              {
+                "name": "LAYOUT_INSTALLATION_6",
+                "objects": 1340,
+                "children": []
+              },
+              {
+                "name": "LAYOUT_ACCESSIBLE_4",
+                "objects": 925,
+                "children": []
+              },
+              {
+                "name": "LAYOUT_PRIMARY_3",
+                "objects": 688,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_CABLES",
+            "objects": 0,
+            "children": [
+              {
+                "name": "CABLES_INSTALLATION_6",
+                "objects": 20,
+                "children": []
+              },
+              {
+                "name": "CABLES_ACCESSIBLE_4",
+                "objects": 14,
+                "children": []
+              },
+              {
+                "name": "CABLES_PRIMARY_3",
+                "objects": 11,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_LIGHTS",
+            "objects": 15,
+            "children": []
+          },
+          {
+            "name": "COLL_CAMERAS",
+            "objects": 6,
+            "children": []
+          },
+          {
+            "name": "COLL_GUIDES_NONRENDER",
+            "objects": 10,
+            "children": []
+          }
+        ]
+      },
+      "removed_elements_visible": [],
+      "frame_range": [
+        1,
+        360
+      ],
+      "fps": 30
+    },
+    "SCENE_ACCESSIBLE_4": {
+      "units": "METRIC",
+      "unit_scale": 1.0,
+      "camera": "CAM_WIDE_INSTALLATION",
+      "visible_object_count": 1056,
+      "visible_triangles": 240234,
+      "audience_instances": [
+        {
+          "name": "ROBOT_ACCESS_A01",
+          "location_m": [
+            -0.6200000047683716,
+            0.4399999976158142,
+            0.0
+          ],
+          "posture": "STANDING"
+        },
+        {
+          "name": "ROBOT_ACCESS_A02",
+          "location_m": [
+            0.2199999988079071,
+            0.12999999523162842,
+            0.0
+          ],
+          "posture": "SEATED"
+        },
+        {
+          "name": "ROBOT_ACCESS_B01",
+          "location_m": [
+            -0.41999998688697815,
+            -0.7300000190734863,
+            0.0
+          ],
+          "posture": "SEATED"
+        },
+        {
+          "name": "ROBOT_ACCESS_B02",
+          "location_m": [
+            0.6200000047683716,
+            -0.6399999856948853,
+            0.0
+          ],
+          "posture": "STANDING"
+        }
+      ],
+      "collections": {
+        "name": "Scene Collection",
+        "objects": 0,
+        "children": [
+          {
+            "name": "COLL_ENVIRONMENT",
+            "objects": 344,
+            "children": [
+              {
+                "name": "COLL_CUTAWAY_REMOVABLE_SHELL",
+                "objects": 68,
+                "children": []
+              },
+              {
+                "name": "COLL_INDUSTRIAL_SET",
+                "objects": 425,
+                "children": []
+              },
+              {
+                "name": "COLL_ABSTRACT_INSTALLATION",
+                "objects": 20,
+                "children": []
+              },
+              {
+                "name": "COLL_ENCLOSURE_MATERIALS",
+                "objects": 9,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_STAGE",
+            "objects": 33,
+            "children": []
+          },
+          {
+            "name": "COLL_ROBOT_MASTER",
+            "objects": 341,
+            "children": []
+          },
+          {
+            "name": "COLL_ROBOT_INSTANCES",
+            "objects": 0,
+            "children": [
+              {
+                "name": "LAYOUT_INSTALLATION_6",
+                "objects": 1340,
+                "children": []
+              },
+              {
+                "name": "LAYOUT_ACCESSIBLE_4",
+                "objects": 925,
+                "children": []
+              },
+              {
+                "name": "LAYOUT_PRIMARY_3",
+                "objects": 688,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_CABLES",
+            "objects": 0,
+            "children": [
+              {
+                "name": "CABLES_INSTALLATION_6",
+                "objects": 20,
+                "children": []
+              },
+              {
+                "name": "CABLES_ACCESSIBLE_4",
+                "objects": 14,
+                "children": []
+              },
+              {
+                "name": "CABLES_PRIMARY_3",
+                "objects": 11,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_LIGHTS",
+            "objects": 15,
+            "children": []
+          },
+          {
+            "name": "COLL_CAMERAS",
+            "objects": 6,
+            "children": []
+          },
+          {
+            "name": "COLL_GUIDES_NONRENDER",
+            "objects": 10,
+            "children": []
+          }
+        ]
+      },
+      "removed_elements_visible": [],
+      "frame_range": [
+        1,
+        360
+      ],
+      "fps": 30
+    },
+    "SCENE_INSTALLATION_6": {
+      "units": "METRIC",
+      "unit_scale": 1.0,
+      "camera": "CAM_WIDE_INSTALLATION",
+      "visible_object_count": 1537,
+      "visible_triangles": 328174,
+      "audience_instances": [
+        {
+          "name": "ROBOT_A01",
+          "location_m": [
+            -0.6499999761581421,
+            0.18000000715255737,
+            0.0
+          ],
+          "posture": "SEATED"
+        },
+        {
+          "name": "ROBOT_A02",
+          "location_m": [
+            0.0,
+            0.18000000715255737,
+            0.0
+          ],
+          "posture": "SEATED"
+        },
+        {
+          "name": "ROBOT_A03",
+          "location_m": [
+            0.6499999761581421,
+            0.18000000715255737,
+            0.0
+          ],
+          "posture": "SEATED"
+        },
+        {
+          "name": "ROBOT_B01",
+          "location_m": [
+            -0.6499999761581421,
+            -0.6200000047683716,
+            0.0
+          ],
+          "posture": "SEATED"
+        },
+        {
+          "name": "ROBOT_B02",
+          "location_m": [
+            0.0,
+            -0.6200000047683716,
+            0.0
+          ],
+          "posture": "SEATED"
+        },
+        {
+          "name": "ROBOT_B03",
+          "location_m": [
+            0.6499999761581421,
+            -0.6200000047683716,
+            0.0
+          ],
+          "posture": "SEATED"
+        }
+      ],
+      "collections": {
+        "name": "Scene Collection",
+        "objects": 0,
+        "children": [
+          {
+            "name": "COLL_ENVIRONMENT",
+            "objects": 344,
+            "children": [
+              {
+                "name": "COLL_CUTAWAY_REMOVABLE_SHELL",
+                "objects": 68,
+                "children": []
+              },
+              {
+                "name": "COLL_INDUSTRIAL_SET",
+                "objects": 425,
+                "children": []
+              },
+              {
+                "name": "COLL_ABSTRACT_INSTALLATION",
+                "objects": 20,
+                "children": []
+              },
+              {
+                "name": "COLL_ENCLOSURE_MATERIALS",
+                "objects": 9,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_STAGE",
+            "objects": 33,
+            "children": []
+          },
+          {
+            "name": "COLL_ROBOT_MASTER",
+            "objects": 341,
+            "children": []
+          },
+          {
+            "name": "COLL_ROBOT_INSTANCES",
+            "objects": 0,
+            "children": [
+              {
+                "name": "LAYOUT_INSTALLATION_6",
+                "objects": 1340,
+                "children": []
+              },
+              {
+                "name": "LAYOUT_ACCESSIBLE_4",
+                "objects": 925,
+                "children": []
+              },
+              {
+                "name": "LAYOUT_PRIMARY_3",
+                "objects": 688,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_CABLES",
+            "objects": 0,
+            "children": [
+              {
+                "name": "CABLES_INSTALLATION_6",
+                "objects": 20,
+                "children": []
+              },
+              {
+                "name": "CABLES_ACCESSIBLE_4",
+                "objects": 14,
+                "children": []
+              },
+              {
+                "name": "CABLES_PRIMARY_3",
+                "objects": 11,
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "COLL_LIGHTS",
+            "objects": 15,
+            "children": []
+          },
+          {
+            "name": "COLL_CAMERAS",
+            "objects": 6,
+            "children": []
+          },
+          {
+            "name": "COLL_GUIDES_NONRENDER",
+            "objects": 10,
+            "children": []
+          }
+        ]
+      },
+      "removed_elements_visible": [],
+      "frame_range": [
+        1,
+        360
+      ],
+      "fps": 30
+    },
+    "SCENE_ROBOT_MASTER": {
+      "units": "METRIC",
+      "unit_scale": 1.0,
+      "camera": null,
+      "visible_object_count": 221,
+      "visible_triangles": 39824,
+      "audience_instances": [],
+      "collections": {
+        "name": "Scene Collection",
+        "objects": 0,
+        "children": [
+          {
+            "name": "COLL_ROBOT_MASTER",
+            "objects": 341,
+            "children": []
+          }
+        ]
+      },
+      "removed_elements_visible": [],
+      "frame_range": [
+        1,
+        24
+      ],
+      "fps": 30
+    }
+  },
+  "actions": {
+    "ACT_ANTICIPATE": {
+      "frame_range": [
+        1.0,
+        12.0
+      ],
+      "fake_user": true
+    },
+    "ACT_CLAP": {
+      "frame_range": [
+        1.0,
+        60.0
+      ],
+      "fake_user": true
+    },
+    "ACT_DROP_HAND": {
+      "frame_range": [
+        1.0,
+        14.0
+      ],
+      "fake_user": true
+    },
+    "ACT_GROUP_ROBOT_A01": {
+      "frame_range": [
+        1.0,
+        360.0
+      ],
+      "fake_user": false
+    },
+    "ACT_GROUP_ROBOT_A02": {
+      "frame_range": [
+        1.0,
+        360.0
+      ],
+      "fake_user": false
+    },
+    "ACT_GROUP_ROBOT_A03": {
+      "frame_range": [
+        1.0,
+        360.0
+      ],
+      "fake_user": false
+    },
+    "ACT_GROUP_ROBOT_ACCESS_A01": {
+      "frame_range": [
+        1.0,
+        360.0
+      ],
+      "fake_user": false
+    },
+    "ACT_GROUP_ROBOT_ACCESS_A02": {
+      "frame_range": [
+        1.0,
+        360.0
+      ],
+      "fake_user": false
+    },
+    "ACT_GROUP_ROBOT_ACCESS_B01": {
+      "frame_range": [
+        1.0,
+        360.0
+      ],
+      "fake_user": false
+    },
+    "ACT_GROUP_ROBOT_ACCESS_B02": {
+      "frame_range": [
+        1.0,
+        360.0
+      ],
+      "fake_user": false
+    },
+    "ACT_GROUP_ROBOT_B01": {
+      "frame_range": [
+        1.0,
+        360.0
+      ],
+      "fake_user": false
+    },
+    "ACT_GROUP_ROBOT_B02": {
+      "frame_range": [
+        1.0,
+        360.0
+      ],
+      "fake_user": false
+    },
+    "ACT_GROUP_ROBOT_B03": {
+      "frame_range": [
+        1.0,
+        360.0
+      ],
+      "fake_user": false
+    },
+    "ACT_GROUP_ROBOT_PRIMARY_A01": {
+      "frame_range": [
+        1.0,
+        360.0
+      ],
+      "fake_user": false
+    },
+    "ACT_GROUP_ROBOT_PRIMARY_A02": {
+      "frame_range": [
+        1.0,
+        360.0
+      ],
+      "fake_user": false
+    },
+    "ACT_GROUP_ROBOT_PRIMARY_B01": {
+      "frame_range": [
+        1.0,
+        360.0
+      ],
+      "fake_user": false
+    },
+    "ACT_HEAD_TURN": {
+      "frame_range": [
+        1.0,
+        28.0
+      ],
+      "fake_user": true
+    },
+    "ACT_HOLD_HAND": {
+      "frame_range": [
+        1.0,
+        90.0
+      ],
+      "fake_user": true
+    },
+    "ACT_IDLE": {
+      "frame_range": [
+        1.0,
+        60.0
+      ],
+      "fake_user": true
+    },
+    "ACT_LIGHT_SHOUT_FRONT": {
+      "frame_range": [
+        1.0,
+        300.0
+      ],
+      "fake_user": false
+    },
+    "ACT_LIGHT_SHOUT_FRONT.001": {
+      "frame_range": [
+        1.0,
+        300.0
+      ],
+      "fake_user": false
+    },
+    "ACT_LIGHT_SHOUT_REAR": {
+      "frame_range": [
+        1.0,
+        300.0
+      ],
+      "fake_user": false
+    },
+    "ACT_RAISE_HAND": {
+      "frame_range": [
+        1.0,
+        24.0
+      ],
+      "fake_user": true
+    },
+    "ACT_TREMBLE": {
+      "frame_range": [
+        1.0,
+        60.0
+      ],
+      "fake_user": true
+    }
+  },
+  "materials": [
+    {
+      "name": "MAT_AGED_BRONZE",
+      "users": 34,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_AGED_PAPER",
+      "users": 18,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_ART_CHARCOAL",
+      "users": 16,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_ART_OXIDIZED_COPPER",
+      "users": 5,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_ART_TRANSLUCENT_VEIL",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_CABLE_BLACK",
+      "users": 103,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_CABLE_DESATURATED_TEAL",
+      "users": 4,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_CHAIR_GREEN",
+      "users": 12,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_CINEMATIC_AIR",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_CLEAR_POLYCARBONATE",
+      "users": 6,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_COTTON_SEAM",
+      "users": 4,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_EXPOSED_COPPER",
+      "users": 15,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_FLOOR_DARK_GREY",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_FOAM_CUT_EDGE",
+      "users": 0,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_GLAZED_INSTITUTIONAL_GREEN",
+      "users": 0,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_GLOVE_WHITE",
+      "users": 23,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_GOWN_BLACK",
+      "users": 22,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_LEAF_VEIN",
+      "users": 18,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_LECTERN_WORN_WOOD",
+      "users": 3,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_LIGHT_DIFFUSER",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_LINKAGE_METAL",
+      "users": 273,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_LOD0_CLAY",
+      "users": 0,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_PARTICIPANT_SILHOUETTE",
+      "users": 14,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_PCB_PETROL_GREEN",
+      "users": 10,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_PLANT_DEEP_GREEN",
+      "users": 9,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_PROJECTION_COOL",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_PVC_OFFWHITE",
+      "users": 31,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_RESPONSE_SECTOR_0",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_RESPONSE_SECTOR_1",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_RESPONSE_SECTOR_2",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_ROOM_ACOUSTIC",
+      "users": 8,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_ROOM_AMBER_LENS",
+      "users": 15,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_ROOM_BLUE_STEEL",
+      "users": 16,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_ROOM_CAST_CONCRETE",
+      "users": 0,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_ROOM_FLOOR_STENCIL",
+      "users": 11,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_ROOM_POWDERCOAT",
+      "users": 92,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_ROOM_TEAL_LENS",
+      "users": 28,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_SERVO_BLACK",
+      "users": 45,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_SET_AMBER",
+      "users": 46,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_SET_BRUSHED_TITANIUM",
+      "users": 291,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_SET_CYAN",
+      "users": 147,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_SET_GRAPHITE",
+      "users": 135,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_SET_INSTRUMENT_GLASS",
+      "users": 5,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_SET_LEGEND",
+      "users": 29,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_SET_OLIVE_ENAMEL",
+      "users": 29,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_SET_RUBBER",
+      "users": 70,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_SET_SAFETY_OCHRE",
+      "users": 30,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_SET_SMOKED_GLASS",
+      "users": 10,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_TRANSLUCENT_ARCHIVE_CURTAIN",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_WALL_PLASTER",
+      "users": 0,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_WEBBING_CHARCOAL",
+      "users": 25,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_WHITE_EXTERIOR_PANEL",
+      "users": 40,
+      "uses_nodes": true
+    },
+    {
+      "name": "MAT_WIRE_ORANGE",
+      "users": 21,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_CINEMATIC_AIR",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_CINEMATIC_AIR.001",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_CINEMATIC_AIR.002",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_CINEMATIC_AIR.003",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_CINEMATIC_AIR.004",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_CINEMATIC_AIR.005",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_CINEMATIC_AIR.006",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_CINEMATIC_AIR.007",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_CINEMATIC_AIR.008",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_LIGHT_DIFFUSER",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_LIGHT_DIFFUSER.001",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_LIGHT_DIFFUSER.002",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_LIGHT_DIFFUSER.003",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_LIGHT_DIFFUSER.004",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_LIGHT_DIFFUSER.005",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_LIGHT_DIFFUSER.006",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_LIGHT_DIFFUSER.007",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_LIGHT_DIFFUSER.008",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_0",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_0.001",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_0.002",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_0.003",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_0.004",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_0.005",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_0.006",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_0.007",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_0.008",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_1",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_1.001",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_1.002",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_1.003",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_1.004",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_1.005",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_1.006",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_1.007",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_1.008",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_2",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_2.001",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_2.002",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_2.003",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_2.004",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_2.005",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_2.006",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_2.007",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_RESPONSE_SECTOR_2.008",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_AMBER_LENS",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_AMBER_LENS.001",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_AMBER_LENS.002",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_AMBER_LENS.003",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_AMBER_LENS.004",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_AMBER_LENS.005",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_AMBER_LENS.006",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_AMBER_LENS.007",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_AMBER_LENS.008",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_TEAL_LENS",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_TEAL_LENS.001",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_TEAL_LENS.002",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_TEAL_LENS.003",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_ROOM_TEAL_LENS.004",
+      "users": 1,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_AMBER",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_AMBER.001",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_AMBER.002",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_AMBER.003",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_AMBER.004",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_AMBER.005",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_AMBER.006",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_AMBER.007",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_AMBER.008",
+      "users": 2,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_CYAN",
+      "users": 4,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_CYAN.001",
+      "users": 4,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_CYAN.002",
+      "users": 4,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_CYAN.003",
+      "users": 4,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_CYAN.004",
+      "users": 4,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_CYAN.005",
+      "users": 4,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_CYAN.006",
+      "users": 4,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_CYAN.007",
+      "users": 4,
+      "uses_nodes": true
+    },
+    {
+      "name": "RED_MAT_SET_CYAN.008",
+      "users": 4,
+      "uses_nodes": true
+    }
+  ],
+  "cameras": {
+    "CAM_ARCHITECTURAL_CUTAWAY": {
+      "type": "ORTHO",
+      "lens_mm": 50.0,
+      "location_m": [
+        -4.650000095367432,
+        -6.599999904632568,
+        4.550000190734863
+      ]
+    },
+    "CAM_CINEMATIC_35MM": {
+      "type": "PERSP",
+      "lens_mm": 32.0,
+      "location_m": [
+        -0.18000000715255737,
+        -4.380000114440918,
+        2.240000009536743
+      ]
+    },
+    "CAM_MECHANISM_CLOSEUP": {
+      "type": "PERSP",
+      "lens_mm": 62.0,
+      "location_m": [
+        0.800000011920929,
+        -0.38999998569488525,
+        1.7799999713897705
+      ]
+    },
+    "CAM_OVER_SHOULDER_SHOUT": {
+      "type": "PERSP",
+      "lens_mm": 29.0,
+      "location_m": [
+        0.14000000059604645,
+        1.465000033378601,
+        1.649999976158142
+      ]
+    },
+    "CAM_WIDE_INSTALLATION": {
+      "type": "PERSP",
+      "lens_mm": 24.0,
+      "location_m": [
+        0.3499999940395355,
+        -3.9000000953674316,
+        1.6399999856948853
+      ]
+    },
+    "RED_CAM_ARCHITECTURAL_CUTAWAY": {
+      "type": "ORTHO",
+      "lens_mm": 50.0,
+      "location_m": [
+        -4.650000095367432,
+        -6.599999904632568,
+        4.550000190734863
+      ]
+    },
+    "RED_CAM_CINEMATIC_35MM": {
+      "type": "PERSP",
+      "lens_mm": 32.0,
+      "location_m": [
+        -0.18000000715255737,
+        -4.380000114440918,
+        2.240000009536743
+      ]
+    },
+    "RED_CAM_MECHANISM_CLOSEUP": {
+      "type": "PERSP",
+      "lens_mm": 62.0,
+      "location_m": [
+        0.800000011920929,
+        -0.38999998569488525,
+        1.7799999713897705
+      ]
+    },
+    "RED_CAM_OVER_SHOULDER_SHOUT": {
+      "type": "PERSP",
+      "lens_mm": 29.0,
+      "location_m": [
+        0.14000000059604645,
+        1.465000033378601,
+        1.649999976158142
+      ]
+    },
+    "RED_CAM_WIDE_INSTALLATION": {
+      "type": "PERSP",
+      "lens_mm": 24.0,
+      "location_m": [
+        0.3499999940395355,
+        -3.9000000953674316,
+        1.6399999856948853
+      ]
+    }
+  },
+  "native_blend_sha256": "0482008199ce6a8dd2278a666f7a8246cab63b3109bdd5f669d00697c2867d6d",
+  "packed_images": [
+    {
+      "name": "BLUE_METAL_PLATE_DIFF",
+      "packed": true,
+      "filepath": "//assets/polyhaven/blue_metal_plate_diff_2k.jpg"
+    },
+    {
+      "name": "BLUE_METAL_PLATE_DISP",
+      "packed": true,
+      "filepath": "//assets/polyhaven/blue_metal_plate_disp_2k.jpg"
+    },
+    {
+      "name": "BLUE_METAL_PLATE_ROUGH",
+      "packed": true,
+      "filepath": "//assets/polyhaven/blue_metal_plate_rough_2k.jpg"
+    },
+    {
+      "name": "CONCRETE_WALL_009_DIFF",
+      "packed": true,
+      "filepath": "//assets/polyhaven/concrete_wall_009_diff_2k.jpg"
+    },
+    {
+      "name": "CONCRETE_WALL_009_DISP",
+      "packed": true,
+      "filepath": "//assets/polyhaven/concrete_wall_009_disp_2k.jpg"
+    },
+    {
+      "name": "CONCRETE_WALL_009_ROUGH",
+      "packed": true,
+      "filepath": "//assets/polyhaven/concrete_wall_009_rough_2k.jpg"
+    }
+  ],
+  "validation_reports": [
+    "validation/scene_geometry_audit.json",
+    "validation/motion_clearance.json",
+    "validation/glb_export.json",
+    "validation/glb_reimport.json",
+    "printing/print_manifest.json",
+    "validation/interface_board_drc.json",
+    "validation/harness_erc.json",
+    "validation/firmware_build.json",
+    "validation/light_cues.json",
+    "validation/animation.json",
+    "validation/rebuild.json"
+  ],
+  "limitations": [
+    "Fabrication prototype; servo fit, load, padding contact and standing stability need physical validation.",
+    "Animation light cues need a separate venue controller.",
+    "Four and six layouts are comparisons; the primary harness serves three robots.",
+    "Retired historical objects and materials are retained but hidden in the editable Blender source."
+  ]
+}

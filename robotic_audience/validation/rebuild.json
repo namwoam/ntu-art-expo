@@ -1,0 +1,38 @@
+{
+  "fresh_rebuild_completed": true,
+  "scene_triangle_comparison": {
+    "SCENE_CINEMATIC": {
+      "rebuilt": 201058,
+      "delivered": 201058
+    },
+    "SCENE_RESISTANCE_RED": {
+      "rebuilt": 201058,
+      "delivered": 201058
+    },
+    "SCENE_PRESENTATION_CUTAWAY": {
+      "rebuilt": 189686,
+      "delivered": 189686
+    },
+    "SCENE_INSTALLATION_3": {
+      "rebuilt": 201046,
+      "delivered": 201046
+    },
+    "SCENE_ACCESSIBLE_4": {
+      "rebuilt": 240234,
+      "delivered": 240234
+    },
+    "SCENE_INSTALLATION_6": {
+      "rebuilt": 328174,
+      "delivered": 328174
+    },
+    "SCENE_ROBOT_MASTER": {
+      "rebuilt": 39824,
+      "delivered": 39824
+    }
+  },
+  "same_visible_topology": true,
+  "all_removals_hidden": true,
+  "temporary_output": "/private/tmp/audience-rebuild-s5l8oml6",
+  "scope": "Fresh geometry rebuild before the final light-curve normalization; final cue values are verified separately in light_cues.json.",
+  "later_full_rebuild_attempt": "MCP background command reached its 120-second tool timeout while animation was rendering. The saved delivered scene and isolated cue checks passed."
+}

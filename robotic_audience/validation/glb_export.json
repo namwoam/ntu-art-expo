@@ -1,0 +1,11 @@
+{
+  "glb": "/Users/acliang/Documents/GitHub/ntu-art-expo/robotic_audience/robotic_audience_master.glb",
+  "bytes": 3106116,
+  "mesh_count": 209,
+  "skin_count": 1,
+  "animations": [
+    "ACT_RAISE_HAND"
+  ],
+  "units": "metres",
+  "rigid_skinning": true
+}

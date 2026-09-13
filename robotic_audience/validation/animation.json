@@ -1,0 +1,29 @@
+{
+  "file": "animation_group_raise.mp4",
+  "engine": "BLENDER_EEVEE",
+  "render_samples": 32,
+  "shadow_pool_mb": 1024,
+  "frame_range": [
+    1,
+    360
+  ],
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "duration_s": 12.0,
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "bytes": 1688529,
+  "sha256": "86440c6cbf6846578c658d00b7a3cd70f13bd26f4f486599c274169e62bbee2a",
+  "source_blend_sha256": "0482008199ce6a8dd2278a666f7a8246cab63b3109bdd5f669d00697c2867d6d",
+  "source_brief_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17",
+  "render_elapsed_s": 986.7518908977509,
+  "visual_checks": [
+    "Rest pose",
+    "Raised group at frame 125",
+    "Physical clap at frame 290"
+  ],
+  "audio": "No audio track; motion demonstration."
+}

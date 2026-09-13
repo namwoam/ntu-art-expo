@@ -1,0 +1,183 @@
+{
+  "units": "mm",
+  "material": "PETG",
+  "parts": [
+    {
+      "id": "P01_SERVO_PVC_CARRIER",
+      "dimensions_mm": [
+        76.0,
+        88.0,
+        16.0
+      ],
+      "triangles": 4172,
+      "volume_cm3": 39.31116207950428,
+      "watertight": true,
+      "connected_components": 1,
+      "quantity_per_robot": 2,
+      "quantity_for_primary_3": 6,
+      "quantity_for_comparison_4": 8,
+      "design_min_wall_mm": 2.5,
+      "print_orientation": "As exported; flat bottom at Z=0",
+      "note": "25.4 mm split PVC bore; 41 x 21 servo window. Slotted lug screws fit a measured 270-degree positional servo. Confirm actual lug and shaft offsets.",
+      "stl_sha256": "2308e6f2bddeb7df0c1161362a6fb30028acc0b0c8b991e70a2e3b68744aed27"
+    },
+    {
+      "id": "P02_BEARING_BRIDGE",
+      "dimensions_mm": [
+        76.0,
+        62.0,
+        10.0
+      ],
+      "triangles": 5006,
+      "volume_cm3": 14.182991224039007,
+      "watertight": true,
+      "connected_components": 1,
+      "quantity_per_robot": 2,
+      "quantity_for_primary_3": 6,
+      "quantity_for_comparison_4": 8,
+      "design_min_wall_mm": 3,
+      "print_orientation": "As exported; flat bottom at Z=0",
+      "note": "608 bearing pocket 22.2 x 7 mm, 3 mm retaining floor, 8.6 mm axle clearance. Nominal shaft centre +10 mm from servo aperture centre: measure purchased servo and edit SHAFT_OFFSET_X before printing. Use M3 retaining tabs/washers and measured M4 spacer lengths.",
+      "stl_sha256": "9f6cac484da8239d77bb2d09e78ef02e94e1def1b3e35d7ee15bd0320468b259"
+    },
+    {
+      "id": "P03_ARM_AXLE_HUB",
+      "dimensions_mm": [
+        35.98035430908203,
+        72.0,
+        12.0
+      ],
+      "triangles": 2854,
+      "volume_cm3": 16.296606639954142,
+      "watertight": true,
+      "connected_components": 1,
+      "quantity_per_robot": 2,
+      "quantity_for_primary_3": 6,
+      "quantity_for_comparison_4": 8,
+      "design_min_wall_mm": 3,
+      "print_orientation": "As exported; flat bottom at Z=0",
+      "note": "8.2 mm axle clamp; metal horn adapter fastens at 12 mm radius. M3 through bolts fix a lightweight upper arm to the 24 mm tang. Use an M3 steel pinch bolt; never print the servo spline.",
+      "stl_sha256": "a13aa950e9eb92c7c0ca677cf32637cddac0f705a0c2b13143bd61ad4d278ad1"
+    },
+    {
+      "id": "P04_FIXED_ELBOW_SPLINT",
+      "dimensions_mm": [
+        76.2890853881836,
+        52.73627853393555,
+        5.0
+      ],
+      "triangles": 1340,
+      "volume_cm3": 9.272262074257865,
+      "watertight": true,
+      "connected_components": 1,
+      "quantity_per_robot": 4,
+      "quantity_for_primary_3": 12,
+      "quantity_for_comparison_4": 16,
+      "design_min_wall_mm": 5,
+      "print_orientation": "As exported; flat bottom at Z=0",
+      "note": "Two plates per arm sandwich the fixed 55.758-degree inward elbow with M3 bolts/spacers. Flip plates for the opposite arm; fixed cant enables both palms to share a clap arc.",
+      "stl_sha256": "f2048679798f18d1d4775b6a9fd954a302c0d24c5e5bbde0ca96e10f1e10f876"
+    },
+    {
+      "id": "P05_GLOVE_WRIST_SOCKET",
+      "dimensions_mm": [
+        56.400001525878906,
+        36.400001525878906,
+        30.0
+      ],
+      "triangles": 1440,
+      "volume_cm3": 19.982045071222878,
+      "watertight": true,
+      "connected_components": 1,
+      "quantity_per_robot": 2,
+      "quantity_for_primary_3": 6,
+      "quantity_for_comparison_4": 8,
+      "design_min_wall_mm": 3,
+      "print_orientation": "As exported; flat bottom at Z=0",
+      "note": "50.4 x 30.4 mm rectangular wrist socket; shim thinner arm variants. M3 transverse pins retain the arm. Use P09 to realign the cotton glove with the sagittal plane; sew cuff through base slots.",
+      "stl_sha256": "431dc8fdda63d8d1b221ef82bf0c0b3b9d66be5567f20e6903a04676f512ca04"
+    },
+    {
+      "id": "P06_PVC_CABLE_CLIP",
+      "dimensions_mm": [
+        48.0,
+        31.859954833984375,
+        10.0
+      ],
+      "triangles": 644,
+      "volume_cm3": 4.997491834397534,
+      "watertight": true,
+      "connected_components": 1,
+      "quantity_per_robot": 3,
+      "quantity_for_primary_3": 9,
+      "quantity_for_comparison_4": 12,
+      "design_min_wall_mm": 3,
+      "print_orientation": "As exported; flat bottom at Z=0",
+      "note": "25.4 mm PVC cable clip with 4 x 9 mm tie slot. Cable management only; do not use as a structural clamp.",
+      "stl_sha256": "4ad60ae741fc082208a19d34c840634019defefa56cb85736565bd0ae7937ccb"
+    },
+    {
+      "id": "P07_BRANCH_BOX_BASE",
+      "dimensions_mm": [
+        146.0,
+        96.0,
+        45.0
+      ],
+      "triangles": 5192,
+      "volume_cm3": 106.93364599616811,
+      "watertight": true,
+      "connected_components": 1,
+      "quantity_per_robot": 1,
+      "quantity_for_primary_3": 3,
+      "quantity_for_comparison_4": 4,
+      "design_min_wall_mm": 3,
+      "print_orientation": "As exported; flat bottom at Z=0",
+      "note": "Chair-mounted fused 6 V branch enclosure. 10 mm cable grommets, M4 mounting holes, M3 pilot bosses. Use cable glands and insulated terminals; PSU remains in its purchased enclosure.",
+      "stl_sha256": "a2f97b8eabb70397d9703a6094138495fa8b735dc8cb505e833b3b9b07ced16b"
+    },
+    {
+      "id": "P08_BRANCH_BOX_LID",
+      "dimensions_mm": [
+        146.0,
+        96.0,
+        4.0
+      ],
+      "triangles": 1408,
+      "volume_cm3": 53.318882101569386,
+      "watertight": true,
+      "connected_components": 1,
+      "quantity_per_robot": 1,
+      "quantity_for_primary_3": 3,
+      "quantity_for_comparison_4": 4,
+      "design_min_wall_mm": 4,
+      "print_orientation": "As exported; flat bottom at Z=0",
+      "note": "M3 lid screws into P07 pilot holes. Five 2 mm ventilation slots; no mains components inside this printed enclosure.",
+      "stl_sha256": "524adaad1e21f5fefba0a6bede47272121a4428beab850d69dd5a34cff954c29"
+    },
+    {
+      "id": "P09_FIXED_WRIST_ALIGNMENT",
+      "dimensions_mm": [
+        55.147422790527344,
+        40.426918029785156,
+        5.0
+      ],
+      "triangles": 1348,
+      "volume_cm3": 5.802873139868838,
+      "watertight": true,
+      "connected_components": 1,
+      "quantity_per_robot": 2,
+      "quantity_for_primary_3": 6,
+      "quantity_for_comparison_4": 8,
+      "design_min_wall_mm": 5,
+      "print_orientation": "As exported; flat bottom at Z=0",
+      "note": "Fixed reverse 55.758-degree wrist bracket keeps the glove parallel to +Y at neutral shoulder elevation. Flip for left arm. Use padded cloth contact surfaces, not exposed printed plastic.",
+      "stl_sha256": "aaccce3fa9b978d4ff78bf829db0f241a40a5445d1bfb1e9f00532a84369c01d"
+    }
+  ],
+  "not_yet_verified": [
+    "Physical servo fit",
+    "Bearing press/slip fit",
+    "Strength and fatigue",
+    "Thermal duty cycle"
+  ]
+}

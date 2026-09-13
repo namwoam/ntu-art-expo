@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="950" viewBox="0 0 1200 950">
+<rect width="100%" height="100%" fill="#f6f4ee"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M8,4 L0,0 L0,8Z" fill="#a7491a"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#282822} .small{font-size:15px} .dim{stroke:#a7491a;stroke-width:1.5;marker-start:url(#a);marker-end:url(#a)}</style>
+<text x="55" y="60" font-size="29" font-weight="bold">SHOULDER / FIXED CLAP GEOMETRY</text>
+<text x="55" y="91" font-size="16">Prototype assembly reference · dimensions in mm unless marked · no powered elbow or wrist</text>
+<text x="55" y="150" font-size="19" text-anchor="start">AXIS ASSEMBLY / ORDER OF COMPONENTS</text>
+<line x1="70" y1="292" x2="1100" y2="292" stroke="#a7491a" stroke-width="2" stroke-dasharray="9 6"/>
+<rect x="95" y="227.0" width="78" height="130" rx="3" fill="#d4cabb" stroke="#282822" stroke-width="2"/>
+<text x="134.0" y="405" font-size="15" text-anchor="middle">P01 carrier</text>
+<rect x="215" y="248.0" width="115" height="88" rx="3" fill="#34322c" stroke="#282822" stroke-width="2"/>
+<text x="272.5" y="405" font-size="15" text-anchor="middle">Servo</text>
+<rect x="375" y="250.0" width="28" height="84" rx="3" fill="#a7a397" stroke="#282822" stroke-width="2"/>
+<text x="389.0" y="405" font-size="15" text-anchor="middle">Metal horn</text>
+<rect x="470" y="219.5" width="72" height="145" rx="3" fill="#d4cabb" stroke="#282822" stroke-width="2"/>
+<text x="506.0" y="405" font-size="15" text-anchor="middle">P02 bridge</text>
+<rect x="585" y="260.0" width="34" height="64" rx="3" fill="#a7a397" stroke="#282822" stroke-width="2"/>
+<text x="602.0" y="405" font-size="15" text-anchor="middle">608 bearing</text>
+<rect x="725" y="233.0" width="90" height="118" rx="3" fill="#d4cabb" stroke="#282822" stroke-width="2"/>
+<text x="770.0" y="405" font-size="15" text-anchor="middle">P03 hub</text>
+<rect x="890" y="264.5" width="175" height="55" rx="3" fill="#b58e6b" stroke="#282822" stroke-width="2"/>
+<text x="977.5" y="405" font-size="15" text-anchor="middle">Upper arm</text>
+<line x1="385" y1="292" x2="803" y2="292" stroke="#6a6459" stroke-width="9" />
+<text x="605" y="455" font-size="17" text-anchor="middle">Purchased 8 mm steel axle; bearing carries the arm bending load.</text>
+<text x="605" y="482" font-size="16" text-anchor="middle">Measure shaft offset, spacer lengths and horn adapter before printing the batch.</text>
+<text x="55" y="555" font-size="19" text-anchor="start">NEUTRAL PLAN / FIXED INWARD ELBOWS</text>
+<line x1="155" y1="795" x2="155" y2="645" stroke="#826e57" stroke-width="13" />
+<line x1="155" y1="645" x2="330" y2="600" stroke="#826e57" stroke-width="13" />
+<line x1="505" y1="795" x2="505" y2="645" stroke="#826e57" stroke-width="13" />
+<line x1="505" y1="645" x2="330" y2="600" stroke="#826e57" stroke-width="13" />
+<circle cx="155" cy="795" r="12" fill="#a7491a"/>
+<circle cx="505" cy="795" r="12" fill="#a7491a"/>
+<circle cx="155" cy="645" r="12" fill="#a7491a"/>
+<circle cx="505" cy="645" r="12" fill="#a7491a"/>
+<text x="125" y="738" font-size="16" text-anchor="end">300</text>
+<text x="195" y="610" font-size="16" text-anchor="start">300</text>
+<text x="330" y="850" font-size="17" text-anchor="middle">Shoulder axis separation: 496</text>
+<text x="330" y="878" font-size="16" text-anchor="middle">P04: 55.758° fixed inward cant</text>
+<text x="660" y="555" font-size="19" text-anchor="start">CONTROL / PHYSICAL ELEVATION</text>
+<text x="660" y="592" font-size="16" text-anchor="start">Physical elevation = 2 × control − 90°</text>
+<text x="660" y="619" font-size="16" text-anchor="start">Control 5…85 → elevation −80°…+80°</text>
+<text x="660" y="646" font-size="16" text-anchor="start"></text>
+<text x="660" y="673" font-size="16" text-anchor="start">Right rest: 12 → −66°</text>
+<text x="660" y="700" font-size="16" text-anchor="start">Left park: 6 → −78°</text>
+<text x="660" y="727" font-size="16" text-anchor="start">Clap open: R 54 / L 36 → +18° / −18°</text>
+<text x="660" y="754" font-size="16" text-anchor="start">Clap close: R 45.95 / L 44.05 → ±1.9°</text>
+<text x="660" y="781" font-size="16" text-anchor="start"></text>
+<text x="660" y="808" font-size="16" text-anchor="start">P09 reverses the fixed elbow cant at the wrist.</text>
+<text x="660" y="835" font-size="16" text-anchor="start">The two gloves share a 468.808 mm wrist arc.</text>
+<text x="660" y="862" font-size="16" text-anchor="start">Glove padding and contact angles need a bench test.</text>
+<text x="55" y="931" font-size="14" text-anchor="start">Schematic assembly order, not a shop drawing. Consult print_manifest.json and BUILD_NOTES.md for fits and limitations.</text>
+</svg>

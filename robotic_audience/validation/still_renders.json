@@ -1,0 +1,80 @@
+[
+  {
+    "file": "render_presentation_cutaway.png",
+    "scene": "SCENE_PRESENTATION_CUTAWAY",
+    "camera": "CAM_ARCHITECTURAL_CUTAWAY",
+    "frame": 125,
+    "resolution": [
+      1600,
+      1600
+    ],
+    "samples": 96,
+    "seconds": 16.3,
+    "source_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17"
+  },
+  {
+    "file": "render_installation_3.png",
+    "scene": "SCENE_CINEMATIC",
+    "camera": "CAM_CINEMATIC_35MM",
+    "frame": 125,
+    "resolution": [
+      2400,
+      1350
+    ],
+    "samples": 96,
+    "seconds": 79.31,
+    "source_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17"
+  },
+  {
+    "file": "render_resistance_red.png",
+    "scene": "SCENE_RESISTANCE_RED",
+    "camera": "RED_CAM_CINEMATIC_35MM",
+    "frame": 185,
+    "resolution": [
+      2400,
+      1350
+    ],
+    "samples": 96,
+    "seconds": 77.03,
+    "source_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17"
+  },
+  {
+    "file": "render_accessible_4.png",
+    "scene": "SCENE_ACCESSIBLE_4",
+    "camera": "CAM_WIDE_INSTALLATION",
+    "frame": 125,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 96,
+    "seconds": 28.48,
+    "source_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17"
+  },
+  {
+    "file": "render_installation_6.png",
+    "scene": "SCENE_INSTALLATION_6",
+    "camera": "CAM_WIDE_INSTALLATION",
+    "frame": 125,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 96,
+    "seconds": 28.53,
+    "source_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17"
+  },
+  {
+    "file": "render_mechanism_closeup.png",
+    "scene": "SCENE_CINEMATIC",
+    "camera": "CAM_MECHANISM_CLOSEUP",
+    "frame": 125,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "samples": 96,
+    "seconds": 1298.29,
+    "source_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17"
+  }
+]

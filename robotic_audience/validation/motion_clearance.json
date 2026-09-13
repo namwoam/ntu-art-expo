@@ -1,0 +1,12 @@
+{
+  "scene": "SCENE_INSTALLATION_3",
+  "sample_count": 133,
+  "moving_objects": 126,
+  "obstacle_objects": 337,
+  "rigid_intersection_pairs": [],
+  "limits": [
+    "Sampled triangle intersections, not continuous swept-volume certification.",
+    "Own soft sleeves, cuffs and elastic excluded; intentional mounting contacts excluded.",
+    "Physical tolerances, cloth motion and actual servo behavior require a bench prototype."
+  ]
+}
