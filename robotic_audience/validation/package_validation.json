@@ -1,0 +1,81 @@
+{
+  "created_utc": "2026-09-13T09:38:42.074702+00:00",
+  "required_files": [
+    "robotic_audience_installation.blend",
+    "robotic_audience_master.glb",
+    "render_installation_3.png",
+    "render_resistance_red.png",
+    "render_presentation_cutaway.png",
+    "render_installation_6.png",
+    "render_accessible_4.png",
+    "render_mechanism_closeup.png",
+    "animation_group_raise.mp4",
+    "scene_manifest.json",
+    "README.md",
+    "printing/robotic_audience_print_parts.blend",
+    "printing/print_manifest.json",
+    "circuit/interface_board.kicad_pcb",
+    "circuit/robotic_audience.kicad_sch",
+    "circuit/render_pcb_kicad_3d.png",
+    "circuit/render_pcb_kicad_top.png",
+    "circuit/wiring_schematic_kicad.pdf",
+    "circuit/bom_electrical.csv",
+    "arduino/robotic_audience/robotic_audience.ino",
+    "arduino/robotic_audience/MotionCore.h",
+    "arduino/compiled/robotic_audience.ino.hex",
+    "design/BUILD_NOTES.md",
+    "animation_group_raise_pov.mp4",
+    "robotic_audience_pov.blend",
+    "validation/animation_pov.json"
+  ],
+  "verified": true,
+  "print_parts": 9,
+  "native_kicad_drc_violations": 0,
+  "native_kicad_erc_violations": 0,
+  "sampled_rigid_intersection_pairs": 0,
+  "firmware_compile_passed": true,
+  "render_dimensions": {
+    "render_presentation_cutaway.png": [
+      1600,
+      1600
+    ],
+    "render_installation_6.png": [
+      1920,
+      1080
+    ],
+    "render_installation_3.png": [
+      2400,
+      1350
+    ],
+    "render_resistance_red.png": [
+      2400,
+      1350
+    ],
+    "render_accessible_4.png": [
+      1920,
+      1080
+    ],
+    "render_mechanism_closeup.png": [
+      1920,
+      1080
+    ]
+  },
+  "video": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "30/1",
+    "nb_frames": "360",
+    "duration": "12.000000",
+    "pix_fmt": "yuv420p"
+  },
+  "video_pov": {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "avg_frame_rate": "30/1",
+    "nb_frames": "360",
+    "duration": "12.000000",
+    "pix_fmt": "yuv420p"
+  }
+}
