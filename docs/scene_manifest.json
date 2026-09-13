@@ -1,0 +1,44 @@
+{
+  "validation": "PASS",
+  "blender_version": "5.2.1 LTS",
+  "room_interior_m": [
+    2.8,
+    2.4,
+    2.8
+  ],
+  "objects": 1485,
+  "mesh_objects": 865,
+  "curve_objects": 527,
+  "materials": 33,
+  "display_count": 11,
+  "cctv_count": 2,
+  "speaker_enclosures": 4,
+  "cinema_seats": 2,
+  "seating_world_min_m": [
+    -0.5775,
+    -0.947,
+    0.003
+  ],
+  "seating_world_max_m": [
+    0.7775,
+    -0.2825,
+    1.1616
+  ],
+  "seating_dimensions_m": [
+    1.355,
+    0.6645,
+    1.1586
+  ],
+  "cameras": [
+    "CAM 01 | Architectural cutaway",
+    "CAM 02 | Observer approach",
+    "CAM 03 | Signal apparatus",
+    "CAM 04 | Cinema seating"
+  ],
+  "packed_images": 12,
+  "packed_fonts": 3,
+  "render_engine": "Cycles",
+  "samples": 128,
+  "denoising": true,
+  "external_dependencies": "None required to open/render the packed blend"
+}

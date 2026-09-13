@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M8 4 0 0 0 8Z" fill="#505a58"/></marker><pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="8" stroke="#d5d5cb" stroke-width="2"/></pattern></defs>
+<rect width="1600" height="1120" fill="#f4f1e9"/>
+<g font-family="Arial,Helvetica,sans-serif" fill="#263732">
+<text x="80" y="91" font-size="46" letter-spacing="11">AFTERIMAGE</text>
+<text x="82" y="128" font-size="14" letter-spacing="3">TWO OBSERVERS / ELEVEN CHANNELS</text>
+<text x="1518" y="89" text-anchor="end" font-size="15" letter-spacing="2">EXHIBITION LAYOUT</text>
+<text x="1518" y="124" text-anchor="end" font-size="13">01 / PLAN     ·     Dimensions in millimetres</text>
+<line x1="80" y1="154" x2="1520" y2="154" stroke="#b7beb5"/>
+
+<rect x="245.00" y="270.00" width="756.00" height="648.00" rx="0" fill="#e6e4db" stroke="#53615a" />
+<rect x="201.80" y="226.80" width="842.40" height="43.20" rx="0" fill="url(#hatch)" stroke="#53615a" />
+<rect x="201.80" y="270.00" width="43.20" height="648.00" rx="0" fill="url(#hatch)" stroke="#53615a" />
+<rect x="1001.00" y="270.00" width="43.20" height="648.00" rx="0" fill="url(#hatch)" stroke="#53615a" />
+<line x1="434.0" y1="270.0" x2="434.0" y2="918.0" stroke="#d1d2c9" />
+<line x1="623.0" y1="270.0" x2="623.0" y2="918.0" stroke="#d1d2c9" />
+<line x1="811.9999999999999" y1="270.0" x2="811.9999999999999" y2="918.0" stroke="#d1d2c9" />
+<line x1="245.0" y1="702.0" x2="1001.0" y2="702.0" stroke="#d1d2c9" />
+<line x1="245.0" y1="486.0" x2="1001.0" y2="486.0" stroke="#d1d2c9" />
+<rect x="274.70" y="288.90" width="696.60" height="197.10" rx="8" fill="#a9bfbc" stroke="#65827e" fill-opacity=".36" stroke-dasharray="6 5"/>
+<text x="623.00" y="437.40" font-size="14" fill="#263732" text-anchor="middle" letter-spacing="1.6">SCREEN + SIGNAL APPARATUS</text>
+<text x="623.00" y="467.10" font-size="11" fill="#263732" text-anchor="middle">Projected equipment zone · mixed mounting heights</text>
+<line x1="277.4" y1="342.9" x2="968.5999999999999" y2="342.9" stroke="#6e8883" stroke-width="6"/>
+<circle cx="320.59999999999997" cy="357.75" r="18.360000000000003" fill="#f4f1e9" stroke="#526b66"/>
+<circle cx="320.59999999999997" cy="357.75" r="5" fill="#526b66" stroke="none"/>
+<text x="320.60" y="395.75" font-size="10" fill="#263732" text-anchor="middle">P1</text>
+<circle cx="455.59999999999997" cy="357.75" r="18.360000000000003" fill="#f4f1e9" stroke="#526b66"/>
+<circle cx="455.59999999999997" cy="357.75" r="5" fill="#526b66" stroke="none"/>
+<text x="455.60" y="395.75" font-size="10" fill="#263732" text-anchor="middle">P2</text>
+<circle cx="623.0" cy="357.75" r="18.360000000000003" fill="#f4f1e9" stroke="#526b66"/>
+<circle cx="623.0" cy="357.75" r="5" fill="#526b66" stroke="none"/>
+<text x="623.00" y="395.75" font-size="10" fill="#263732" text-anchor="middle">P3</text>
+<circle cx="785.0" cy="357.75" r="18.360000000000003" fill="#f4f1e9" stroke="#526b66"/>
+<circle cx="785.0" cy="357.75" r="5" fill="#526b66" stroke="none"/>
+<text x="785.00" y="395.75" font-size="10" fill="#263732" text-anchor="middle">P4</text>
+<circle cx="925.4" cy="357.75" r="18.360000000000003" fill="#f4f1e9" stroke="#526b66"/>
+<circle cx="925.4" cy="357.75" r="5" fill="#526b66" stroke="none"/>
+<text x="925.40" y="395.75" font-size="10" fill="#263732" text-anchor="middle">P5</text>
+<rect x="279.42" y="394.88" width="71.55" height="85.05" rx="3" fill="#c5c5b9" stroke="#64716a" />
+<text x="315.20" y="441.40" font-size="13" fill="#263732" text-anchor="middle">S</text>
+<rect x="851.82" y="308.47" width="71.55" height="85.05" rx="3" fill="#c5c5b9" stroke="#64716a" />
+<text x="887.60" y="355.00" font-size="13" fill="#263732" text-anchor="middle">S</text>
+<rect x="277.40" y="276.75" width="691.20" height="35.10" rx="3" fill="#344b44" stroke="none" />
+<rect x="493.67" y="672.30" width="145.26" height="167.40" rx="22" fill="#253a33" stroke="none" />
+<rect x="498.53" y="676.35" width="135.54" height="129.60" rx="20" fill="#8c303e" stroke="none" />
+<rect x="494.21" y="815.40" width="144.18" height="31.32" rx="14" fill="#722633" stroke="none" />
+<text x="566.30" y="839.10" font-size="14" fill="#f3dbc0" text-anchor="middle">A 01</text>
+<line x1="566.3" y1="726.3" x2="566.3" y2="648.0" stroke="#8c303e" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="661.07" y="672.30" width="145.26" height="167.40" rx="22" fill="#253a33" stroke="none" />
+<rect x="665.93" y="676.35" width="135.54" height="129.60" rx="20" fill="#8c303e" stroke="none" />
+<rect x="661.61" y="815.40" width="144.18" height="31.32" rx="14" fill="#722633" stroke="none" />
+<text x="733.70" y="839.10" font-size="14" fill="#f3dbc0" text-anchor="middle">A 02</text>
+<line x1="733.6999999999999" y1="726.3" x2="733.6999999999999" y2="648.0" stroke="#8c303e" stroke-width="1.5" marker-end="url(#arrow)"/>
+<rect x="468.56" y="708.75" width="28.08" height="110.70" rx="10" fill="#263b34" stroke="none" />
+<circle cx="482.59999999999997" cy="696.6" r="15.120000000000001" fill="#263b34" stroke="none"/>
+<circle cx="482.59999999999997" cy="696.6" r="11.61" fill="#b8bbae" stroke="#263b34"/>
+<rect x="635.96" y="708.75" width="28.08" height="110.70" rx="10" fill="#263b34" stroke="none" />
+<circle cx="650.0" cy="696.6" r="15.120000000000001" fill="#263b34" stroke="none"/>
+<circle cx="650.0" cy="696.6" r="11.61" fill="#b8bbae" stroke="#263b34"/>
+<rect x="803.36" y="708.75" width="28.08" height="110.70" rx="10" fill="#263b34" stroke="none" />
+<circle cx="817.4" cy="696.6" r="15.120000000000001" fill="#263b34" stroke="none"/>
+<circle cx="817.4" cy="696.6" r="11.61" fill="#b8bbae" stroke="#263b34"/>
+<line x1="245.0" y1="265.0" x2="245.0" y2="202" stroke="#89978d" />
+<line x1="1001.0" y1="265.0" x2="1001.0" y2="202" stroke="#89978d" />
+<line x1="245.0" y1="213" x2="1001.0" y2="213" stroke="#53615a" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="623.00" y="201.00" font-size="16" fill="#263732" text-anchor="middle">2 800</text>
+<line x1="147" y1="918.0" x2="241.0" y2="918.0" stroke="#89978d" />
+<line x1="147" y1="270.0" x2="241.0" y2="270.0" stroke="#89978d" />
+<line x1="158" y1="270.0" x2="158" y2="918.0" stroke="#53615a" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="141.00" y="594.00" font-size="16" fill="#263732" text-anchor="middle" transform="rotate(-90 141 594.0)">2 400</text>
+<line x1="467.07499999999993" y1="873.4499999999999" x2="832.925" y2="873.4499999999999" stroke="#53615a" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="650.00" y="863.45" font-size="16" fill="#263732" text-anchor="middle">1 355</text>
+<line x1="248.0" y1="737.1" x2="464.07499999999993" y2="737.1" stroke="#53615a" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="355.70" y="725.10" font-size="16" fill="#263732" text-anchor="middle">≈ 823</text>
+<line x1="835.925" y1="737.1" x2="998.0" y2="737.1" stroke="#53615a" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="917.30" y="725.10" font-size="16" fill="#263732" text-anchor="middle">≈ 623</text>
+<line x1="245.0" y1="918.0" x2="1001.0" y2="918.0" stroke="#8c303e" stroke-width="2" stroke-dasharray="9 6"/>
+<text x="623.00" y="957.00" font-size="13" fill="#263732" text-anchor="middle" letter-spacing="2">OPEN ENTRY / CUTAWAY FRONT</text>
+<line x1="1112" y1="205" x2="1112" y2="953" stroke="#b7beb5" />
+<text x="1160.00" y="238.00" font-size="16" fill="#263732" letter-spacing="2">01  /  ROOM</text>
+<text x="1160.00" y="278.00" font-size="16" fill="#263732" >Clear interior: 2.8 × 2.4 m</text>
+<text x="1160.00" y="306.00" font-size="16" fill="#263732" >Clear height: 2.8 m</text>
+<text x="1160.00" y="334.00" font-size="16" fill="#263732" >Floor area: 6.72 m²</text>
+<text x="1160.00" y="362.00" font-size="16" fill="#263732" >Front open for entry</text>
+<text x="1160.00" y="432.00" font-size="16" fill="#263732" letter-spacing="2">02  /  SEATING</text>
+<text x="1160.00" y="472.00" font-size="16" fill="#263732" >Two cinema seats, side by side</text>
+<text x="1160.00" y="500.00" font-size="16" fill="#263732" >620 mm centre-to-centre</text>
+<text x="1160.00" y="528.00" font-size="16" fill="#263732" >Measured row width: 1 355 mm</text>
+<text x="1160.00" y="556.00" font-size="16" fill="#263732" >Row depth: approximately 665 mm</text>
+<text x="1160.00" y="584.00" font-size="16" fill="#263732" >Both seats face the screens</text>
+<text x="1160.00" y="653.00" font-size="16" fill="#263732" letter-spacing="2">03  /  APPARATUS</text>
+<text x="1160.00" y="693.00" font-size="16" fill="#263732" >11 mixed-format screens</text>
+<text x="1160.00" y="721.00" font-size="16" fill="#263732" >5 floor-mounted support poles</text>
+<text x="1160.00" y="749.00" font-size="16" fill="#263732" >2 observation cameras</text>
+<text x="1160.00" y="777.00" font-size="16" fill="#263732" >4 concrete speaker enclosures</text>
+<text x="1160.00" y="805.00" font-size="16" fill="#263732" >Exposed signal and power wiring</text>
+<text x="1160.00" y="879.00" font-size="12" fill="#263732" letter-spacing="1.5">SPATIAL DESIGN REFERENCE</text>
+<text x="1160.00" y="906.00" font-size="13" fill="#263732" >Equipment zone is a plan projection.</text>
+<text x="1160.00" y="929.00" font-size="13" fill="#263732" >Read with the editable Blender model.</text>
+<line x1="80" y1="1011" x2="1520" y2="1011" stroke="#b7beb5" />
+<text x="80.00" y="1050.00" font-size="13" fill="#263732" letter-spacing="2">AFTERIMAGE   /   NTU ART EXPO</text>
+<text x="1520.00" y="1050.00" font-size="11" fill="#263732" text-anchor="end" letter-spacing="1">INTERIOR DIMENSIONS FROM SPEC.TXT   ·   SEATING REVISION: TWO CINEMA SEATS</text>
+</g></svg>
