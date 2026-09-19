@@ -1,8 +1,28 @@
 {
-  "created_utc": "2026-09-13T09:23:58.425Z",
-  "source_blend_sha256": "0482008199ce6a8dd2278a666f7a8246cab63b3109bdd5f669d00697c2867d6d",
-  "pov_blend_sha256": "3d2d2e1e2f62116d729d3e4bc3bcf51b5e9a27e5625276e63bdbfc46ea1be7ac",
-  "scope": "Read-only native-scene audit and existing preview review; encoding validation is separate.",
+  "created_utc": "2026-09-19T05:32:39.033503+00:00",
+  "source_blend_sha256": "3fe1d1af2f039a93b67d1cefce1c0183760de177bf7e5ec9d32e16347c9a62d3",
+  "pov_blend_sha256": "793b072006697cfc61fb2f12acce6830691c0ea42f44374b699362d410b5efb4",
+  "source_brief_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d",
+  "scope": "Read-only native-scene audit; projected bounds do not test occlusion. Image and encoded-video review are separate.",
+  "verified": true,
+  "checks": {
+    "expected_camera": true,
+    "expected_eye_position": true,
+    "expected_target_direction": true,
+    "perspective_22mm": true,
+    "sensor_36mm_horizontal": true,
+    "static_camera": true,
+    "depth_of_field_disabled": true,
+    "frames_1_to_360": true,
+    "fps_30": true,
+    "resolution_1080p": true,
+    "eevee_32_samples": true,
+    "source_action_keys_preserved": true,
+    "source_animation_bindings_preserved": true,
+    "raised_and_clapping_hands_inside_image": true,
+    "participant_head_hidden": true,
+    "input_files_unchanged": true
+  },
   "camera": {
     "name": "CAM_PARTICIPANT_POV",
     "position_m": [
@@ -10,8 +30,14 @@
       1.2999999523162842,
       1.600000023841858
     ],
-    "lens_mm": 22,
-    "sensor_width_mm": 36,
+    "target_m": [
+      0.0,
+      -0.3499999940395355,
+      1.340000033378601
+    ],
+    "target_aligned": true,
+    "lens_mm": 22.0,
+    "sensor_width_mm": 36.0,
     "static_all_360_frames": true,
     "no_constraints": true,
     "no_parent": true,
@@ -23,7 +49,7 @@
       1,
       360
     ],
-    "fps": 30,
+    "fps": 30.0,
     "resolution": [
       1920,
       1080
@@ -34,9 +60,28 @@
   },
   "animation_preservation": {
     "action_count": 24,
+    "source_action_count": 25,
+    "comparison_policy": "Only missing source actions with zero users and no fake user may be omitted; all other actions must retain identical keyframe and handle records.",
+    "exact_action_inventory_match": false,
     "all_action_keyframes_and_handles_match_source": true,
+    "removed_unused_actions": [
+      {
+        "name": "ACT_LIGHT_SHOUT_FRONT.001",
+        "sha256": "ba34807aba3f39e3c6bca2bc8263f24066bd54ad1f3a553d6bc0144e65e73a3c",
+        "source_users": 0,
+        "source_fake_user": false
+      }
+    ],
+    "missing_required_actions": [],
+    "unexpected_actions": [],
+    "changed_actions": [],
+    "source_action_records_sha256": "618eb601b4f59043ee7792275581d39049747b725a38718ad04d41f390d3fa94",
+    "source_preserved_action_records_sha256": "6b09f0513ed383ae109fa977ac49f46f1bde59e5c44ebd77f079f7904bcf1816",
+    "pov_action_records_sha256": "6b09f0513ed383ae109fa977ac49f46f1bde59e5c44ebd77f079f7904bcf1816",
     "animation_binding_count": 21,
-    "all_action_and_nla_bindings_match_source": true
+    "all_action_and_nla_bindings_match_source": true,
+    "source_binding_records_sha256": "df4363cc9977cd5f46dd6896a96a85aa60c7378ca3acd506e10c70e608e004ac",
+    "pov_binding_records_sha256": "df4363cc9977cd5f46dd6896a96a85aa60c7378ca3acd506e10c70e608e004ac"
   },
   "participant_head_hidden_render": true,
   "framing": {
@@ -164,14 +209,16 @@
   },
   "visual_review": [
     {
-      "file": "previews/pov/0125.png",
-      "frame": 125,
-      "observation": "All three raised right hands and all three distinct heads are fully visible."
+      "file": "animation_group_raise_pov.mp4",
+      "source_frame": 125,
+      "observation": "All three raised hands are visible; glass panels and support frames are absent."
     },
     {
-      "file": "previews/pov/0290.png",
-      "frame": 290,
-      "observation": "Both clapping hands are visible for all three robots, including the lower seated hands."
+      "file": "animation_group_raise_pov.mp4",
+      "source_frame": 290,
+      "observation": "Both clapping hands are visible on each robot."
     }
-  ]
+  ],
+  "visual_review_status": "Decoded MP4 frames 125 and 290 reviewed; full video decode passed.",
+  "reviewed_video_sha256": "c3395aba49d7f50d3029a7b5c03cfbb1ab6611b8ed9c9a776fbb69301b22c88a"
 }

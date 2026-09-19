@@ -1,6 +1,6 @@
 # 未來校友演講 · Robotic audience
 
-Three mechanical audience members in a 3 × 3 × 3 m installation: one standing near the entrance, two seated farther forward, and a participant at the reversed podium. The latest design uses dark orange light, a suspended segmented fixture, bowed metal ribs, and a transparent corner with two 1.5 m sides. Other exterior panels are smooth white. Curtains, glass-side bar lighting, background and floor rings, plants, surface text, and freestanding floor equipment boxes are removed.
+Three mechanical audience members in a 3 × 3 × 3 m installation: one standing near the entrance, two seated farther forward, and a participant at the reversed podium. The latest design uses dark orange light, a suspended segmented fixture, bowed metal ribs, and an open corner behind the robot audience. The full 3 m entrance side (−Y) and the adjacent 1.5 m left-side segment are open. The former transparent panels and all their support frames are removed. Remaining exterior panels are smooth white. Curtains, side bar lighting, background and floor rings, plants, surface text, and freestanding floor equipment boxes are removed.
 
 ![Approved cutaway](render_presentation_cutaway.png)
 
@@ -11,6 +11,7 @@ The source of truth is [the design brief](../robotic_audience_blender_design_bri
 | Orange cinematic view | [PNG](render_installation_3.png) |
 | Red resistance state | [PNG](render_resistance_red.png) |
 | Architectural cutaway | [PNG](render_presentation_cutaway.png) |
+| Participant perspective | [PNG](render_participant_pov.png) |
 | Four / six audience comparisons | [Four](render_accessible_4.png) · [Six](render_installation_6.png) |
 | Shoulder mechanism detail | [PNG](render_mechanism_closeup.png) |
 | 12-second group motion, 1080p / 30 fps | [MP4](animation_group_raise.mp4) |

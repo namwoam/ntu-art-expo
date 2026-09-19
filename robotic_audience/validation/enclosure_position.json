@@ -1,0 +1,182 @@
+{
+  "created_utc": "2026-09-19T05:16:30.197994+00:00",
+  "source_blend_sha256": "3fe1d1af2f039a93b67d1cefce1c0183760de177bf7e5ec9d32e16347c9a62d3",
+  "source_brief_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d",
+  "scene": "SCENE_INSTALLATION_3",
+  "panels": {
+    "ROOM_WALL_NEG_X": {
+      "center_m": [
+        -1.524999976158142,
+        0.75,
+        1.5
+      ],
+      "dimensions_m": [
+        0.05000000074505806,
+        1.5,
+        3.0
+      ],
+      "evaluated_bounds_m": [
+        [
+          -1.5499999523162842,
+          0.0,
+          0.0
+        ],
+        [
+          -1.5,
+          1.5,
+          3.0
+        ]
+      ],
+      "materials": [
+        "MAT_WHITE_EXTERIOR_PANEL",
+        "MAT_ART_CHARCOAL"
+      ],
+      "material_transmission_weights": {
+        "MAT_WHITE_EXTERIOR_PANEL": 0.0,
+        "MAT_ART_CHARCOAL": 0.0
+      }
+    },
+    "ROOM_WALL_POS_Y": {
+      "center_m": [
+        0.0,
+        1.524999976158142,
+        1.5
+      ],
+      "dimensions_m": [
+        3.0,
+        0.05000000074505806,
+        3.0
+      ],
+      "evaluated_bounds_m": [
+        [
+          -1.5,
+          1.5,
+          0.0
+        ],
+        [
+          1.5,
+          1.5499999523162842,
+          3.0
+        ]
+      ],
+      "materials": [
+        "MAT_WHITE_EXTERIOR_PANEL",
+        "MAT_ART_CHARCOAL"
+      ],
+      "material_transmission_weights": {
+        "MAT_WHITE_EXTERIOR_PANEL": 0.0,
+        "MAT_ART_CHARCOAL": 0.0
+      }
+    },
+    "ROOM_WALL_POS_X": {
+      "center_m": [
+        1.5299999713897705,
+        0.0,
+        1.5
+      ],
+      "dimensions_m": [
+        0.05999999865889549,
+        3.0,
+        3.0
+      ],
+      "evaluated_bounds_m": [
+        [
+          1.5,
+          -1.5,
+          0.0
+        ],
+        [
+          1.559999942779541,
+          1.5,
+          3.0
+        ]
+      ],
+      "materials": [
+        "MAT_WHITE_EXTERIOR_PANEL",
+        "MAT_ART_CHARCOAL"
+      ],
+      "material_transmission_weights": {
+        "MAT_WHITE_EXTERIOR_PANEL": 0.0,
+        "MAT_ART_CHARCOAL": 0.0
+      }
+    }
+  },
+  "transparent_L_and_support_frames_removed": true,
+  "remaining_glass_frame_objects": [],
+  "render_scene_checks": {
+    "SCENE_CINEMATIC": {
+      "visible_glass_or_support_frames": []
+    },
+    "SCENE_RESISTANCE_RED": {
+      "visible_glass_or_support_frames": []
+    },
+    "SCENE_PRESENTATION_CUTAWAY": {
+      "visible_glass_or_support_frames": []
+    },
+    "SCENE_INSTALLATION_3": {
+      "visible_glass_or_support_frames": []
+    },
+    "SCENE_ACCESSIBLE_4": {
+      "visible_glass_or_support_frames": []
+    },
+    "SCENE_INSTALLATION_6": {
+      "visible_glass_or_support_frames": []
+    },
+    "SCENE_ROBOT_MASTER": {
+      "visible_glass_or_support_frames": []
+    }
+  },
+  "audience_root_positions_m": {
+    "ROBOT_PRIMARY_A01": [
+      0.0,
+      -1.0399999618530273,
+      0.0
+    ],
+    "ROBOT_PRIMARY_A02": [
+      -0.6100000143051147,
+      -0.30000001192092896,
+      0.0
+    ],
+    "ROBOT_PRIMARY_B01": [
+      0.6100000143051147,
+      -0.30000001192092896,
+      0.0
+    ]
+  },
+  "entrance": {
+    "side": "-Y, full width",
+    "design_boundary_y_m": -1.5,
+    "nominal_width_m": 3.0,
+    "left_design_boundary_x_m": -1.5,
+    "right_wall_inner_x_m": 1.5,
+    "open_boundary_width_m": 3.0,
+    "left_side_open_length_m": 1.5,
+    "note": "The full front boundary and adjacent left half are open; dimensions describe the enclosure boundary, not a certified route through audience footprints."
+  },
+  "audience_enclosure_intersections": {
+    "sampled_frames": [
+      1,
+      125,
+      185,
+      290,
+      360
+    ],
+    "audience_mesh_curve_objects": 624,
+    "enclosure_objects": [
+      "ROOM_WALL_NEG_X",
+      "ROOM_WALL_POS_X",
+      "ROOM_WALL_POS_Y"
+    ],
+    "broad_phase_pairs_needing_triangle_checks": 0,
+    "intersection_events": [],
+    "minimum_audience_y_m": -1.4163234233856201,
+    "minimum_distance_to_negative_y_design_boundary_m": 0.08367657661437988,
+    "moving_rigid_sweep_report": "motion_clearance.json"
+  },
+  "limits": [
+    "Five sampled poses for all audience geometry; the separate rigid-arm report samples the motion more densely.",
+    "The -Y distance is measured to the open design boundary at Y=-1.5 m; the floor slab extends beyond this boundary.",
+    "Triangle intersections and digital clearances do not certify construction, continuous motion or public access."
+  ],
+  "passed": true
+}

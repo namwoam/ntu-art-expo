@@ -16,6 +16,7 @@ source_hash = hashlib.sha256((OUT / 'robotic_audience_installation.blend').read_
 pov_hash = hashlib.sha256((OUT / 'robotic_audience_pov.blend').read_bytes()).hexdigest()
 assert source_hash == progress['source_blend_sha256'], 'Source blend changed during rendering.'
 assert pov_hash == progress['pov_blend_sha256'], 'POV blend changed during rendering.'
+assert progress['source_brief_sha256'] == hashlib.sha256((ROOT / 'robotic_audience_blender_design_brief.md').read_bytes()).hexdigest(), 'Source brief changed during rendering.'
 video = OUT / 'animation_group_raise_pov.mp4'
 subprocess.run([
     'ffmpeg', '-y', '-hide_banner', '-loglevel', 'error', '-framerate', '30',

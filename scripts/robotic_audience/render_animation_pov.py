@@ -7,6 +7,7 @@ The original blend and cinematic animation are never overwritten.
 """
 import hashlib
 import json
+import shutil
 import sys
 import time
 from pathlib import Path
@@ -22,7 +23,8 @@ SOURCE = OUT / 'robotic_audience_installation.blend'
 POV_BLEND = OUT / 'robotic_audience_pov.blend'
 args = sys.argv[sys.argv.index('--') + 1:] if '--' in sys.argv else []
 preview = '--preview' in args
-assert Path(bpy.data.filepath).resolve() == SOURCE.resolve(), 'Open the original installation blend first.'
+if not preview:
+    assert Path(bpy.data.filepath).resolve() == SOURCE.resolve(), 'Open the original installation blend first.'
 
 s = bpy.data.scenes['SCENE_CINEMATIC']
 bpy.context.window.scene = s
@@ -61,6 +63,7 @@ s['POV_DESCRIPTION'] = 'Static participant eye point behind the podium, facing t
 s['POV_SOURCE_BLEND'] = SOURCE.name
 metadata = {
     'source_blend_sha256': hashlib.sha256(SOURCE.read_bytes()).hexdigest(),
+    'source_brief_sha256': hashlib.sha256((ROOT / 'robotic_audience_blender_design_brief.md').read_bytes()).hexdigest(),
     'camera': {
         'name': camera.name,
         'position_m': list(camera.location),
@@ -92,6 +95,17 @@ for frame in frames:
     s.frame_set(frame)
     s.render.filepath = str(destination / f'{frame:04}.png')
     bpy.ops.render.render(write_still=True)
+    if not preview and frame == 125:
+        shutil.copyfile(destination / f'{frame:04}.png', OUT / 'render_participant_pov.png')
+        still_report = OUT / 'validation' / 'still_renders.json'
+        stills = json.loads(still_report.read_text()) if still_report.exists() else []
+        stills = [item for item in stills if item['file'] != 'render_participant_pov.png']
+        stills.append({'file': 'render_participant_pov.png', 'scene': s.name,
+                       'camera': camera.name, 'frame': frame, 'resolution': [1920, 1080],
+                       'engine': s.render.engine, 'samples': s.eevee.taa_render_samples,
+                       'source_sha256': metadata['source_brief_sha256'],
+                       'source_blend_sha256': metadata['source_blend_sha256']})
+        still_report.write_text(json.dumps(stills, indent=2))
     progress = dict(metadata, frame=frame, range=[1, 360] if not preview else [1, 125, 290],
                     elapsed_s=time.time() - started)
     (destination / 'progress.json').write_text(json.dumps(progress, indent=2))

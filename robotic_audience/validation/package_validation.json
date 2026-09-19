@@ -1,5 +1,5 @@
 {
-  "created_utc": "2026-09-13T09:38:42.074702+00:00",
+  "created_utc": "2026-09-19T05:50:11.747691+00:00",
   "required_files": [
     "robotic_audience_installation.blend",
     "robotic_audience_master.glb",
@@ -12,6 +12,7 @@
     "animation_group_raise.mp4",
     "scene_manifest.json",
     "README.md",
+    "validation/enclosure_position.json",
     "printing/robotic_audience_print_parts.blend",
     "printing/print_manifest.json",
     "circuit/interface_board.kicad_pcb",
@@ -26,7 +27,9 @@
     "design/BUILD_NOTES.md",
     "animation_group_raise_pov.mp4",
     "robotic_audience_pov.blend",
-    "validation/animation_pov.json"
+    "render_participant_pov.png",
+    "validation/animation_pov.json",
+    "validation/pov_camera.json"
   ],
   "verified": true,
   "print_parts": 9,
@@ -38,6 +41,10 @@
     "render_presentation_cutaway.png": [
       1600,
       1600
+    ],
+    "render_participant_pov.png": [
+      1920,
+      1080
     ],
     "render_installation_6.png": [
       1920,

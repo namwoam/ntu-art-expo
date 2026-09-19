@@ -1,6 +1,6 @@
 {
   "blender_version": "5.2.1 LTS",
-  "brief_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17",
+  "brief_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d",
   "layouts": {
     "SCENE_INSTALLATION_3": {
       "audience_count": 3,
@@ -646,7 +646,7 @@
       ],
       "ROOM_WALL_NEG_X": [
         [
-          -1.50600004196167,
+          -1.5499999523162842,
           0.0,
           0.0
         ],
@@ -670,7 +670,7 @@
       ],
       "ROOM_WALL_POS_Y": [
         [
-          0.0,
+          -1.5,
           1.5,
           0.0
         ],
@@ -766,5 +766,7 @@
     "Geometry checks do not certify public access, egress, structure, pinch protection or electrical safety.",
     "Cloth/foam contact and small fastener joints are intentional; a complete collision sweep is a separate requirement.",
     "Servo horn geometry and printed fits require the actual purchased servo and physical trial assembly."
-  ]
+  ],
+  "source_blend_sha256": "3fe1d1af2f039a93b67d1cefce1c0183760de177bf7e5ec9d32e16347c9a62d3",
+  "source_brief_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d"
 }

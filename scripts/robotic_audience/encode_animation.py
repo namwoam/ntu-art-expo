@@ -4,6 +4,8 @@ from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2];OUT=ROOT/'robotic_audience'
 progress=json.loads((OUT/'animation_frames/progress.json').read_text())
 assert progress['frame']==360 and progress['range']==[1,360],progress
+assert progress['source_blend_sha256']==hashlib.sha256((OUT/'robotic_audience_installation.blend').read_bytes()).hexdigest(),'Source blend changed during rendering.'
+assert progress['source_brief_sha256']==hashlib.sha256((ROOT/'robotic_audience_blender_design_brief.md').read_bytes()).hexdigest(),'Source brief changed during rendering.'
 for frame in range(1,361):
     p=OUT/'animation_frames'/f'{frame:04}.png'
     assert p.is_file() and p.stat().st_size>0,frame

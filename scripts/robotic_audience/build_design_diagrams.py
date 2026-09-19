@@ -17,19 +17,16 @@ def rect(svg,x,y,w,h,fill='#ddd8cb',stroke='#282822',r=0):
     svg.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{fill}" stroke="{stroke}" stroke-width="2"/>')
 def save(svg,name): (OUT/name).write_text('\n'.join(svg+['</svg>']))
 
-s=start(1150,930,'ROBOTIC AUDIENCE / FLOOR PLAN','Primary three-robot arrangement · metres · revision 1.7 · 12 September 2026')
+s=start(1150,970,'ROBOTIC AUDIENCE / FLOOR PLAN','Primary three-robot arrangement · metres · revision 1.9 · 19 September 2026')
 # 200 drawing pixels = 1 metre. +Y is toward the podium (top of drawing).
 def p(x,y):return 420+200*x,480-200*y
 rect(s,120,180,600,600,'#e9e4d8','#b9b3a6')
-line(s,420,180,720,180,width=11);line(s,720,180,720,780,width=11);line(s,120,480,120,780,width=11)
-for delta in [-3,3]:
-    line(s,120+delta,180,120+delta,480,'#b57947',2)
-    line(s,120,180+delta,420,180+delta,'#b57947',2)
-line(s,120,140,420,140,extra='class="dim"');label(s,270,129,'1.50 m clear',17,'middle')
-line(s,80,180,80,480,extra='class="dim"');label(s,65,340,'1.50 m',16,'end')
-line(s,120,830,720,830,extra='class="dim"');label(s,420,859,'3.00 m internal',17,'middle')
+line(s,120,180,720,180,width=11);line(s,720,180,720,780,width=11);line(s,120,180,120,480,width=11)
+line(s,80,480,80,780,extra='class="dim"');label(s,65,640,'1.50 m',16,'end')
+label(s,145,640,'OPEN',15)
+line(s,120,878,720,878,extra='class="dim"');label(s,420,907,'3.00 m internal',17,'middle')
 line(s,758,180,758,780,extra='class="dim"');s.append('<text transform="translate(785,480) rotate(-90)" font-size="17" text-anchor="middle">3.00 m internal</text>')
-label(s,410,810,'OPEN ENTRANCE / −Y',17,'middle')
+label(s,420,820,'3.00 m OPEN ENTRANCE / −Y',17,'middle')
 # Existing right-side cable trunk and low cover terminate at the podium cavity.
 line(s,*p(.98,-1.2),*p(.98,1.05),'#8f806b',3)
 line(s,*p(.98,1.05),*p(-.17,1.05),'#8f806b',3)
@@ -41,15 +38,15 @@ for name,x,y,yaw,standing in [('A01',0,-1.04,14,True),('A02',-.61,-.30,-11,False
     rect(s,-30,-20,60,52,'#3c3832','#26241f',8)
     s.append('<circle cx="0" cy="2" r="15" fill="#c5926a" stroke="#282822" stroke-width="2"/>')
     line(s,0,-26,0,-57,'#a7491a',2,'marker-end="url(#a)"');s.append('</g>')
-    label(s,xx,yy+93,name+' / '+('standing' if standing else 'seated'),15,'middle')
+    label(s,xx,yy+(79 if standing else 93),name+' / '+('standing' if standing else 'seated'),15,'middle')
 xx,yy=p(-.17,1.045);rect(s,xx-65,yy-30,130,60,'#b9ab98','#282822',3)
 label(s,xx,yy+5,'PODIUM',14,'middle')
 xx,yy=p(-.17,1.35);s.append(f'<circle cx="{xx}" cy="{yy}" r="23" fill="#bdac93" stroke="#282822" stroke-width="2"/>')
 label(s,xx,yy-32,'Participant',15,'middle')
 label(s,420,393,'OPEN PARTICIPANT AREA',16,'middle')
-for i,t in enumerate(['ROOM / MATERIALS','3.00 m ceiling height','Clear L: 1.50 + 1.50 m','Nominal 6 mm clear infill','Other exterior faces: white','Interior: charcoal / orange','','RETAINED ELEMENTS','Overhead segmented light','Bowed ribs at right wall','Operator podium + microphone','','REMOVED','Curtains and side light bar','Floor and background rings','Freestanding floor control box','','Drawing shows static footprints.','Motion bounds: validation JSON.','Check actual site access and','fabricated assemblies separately.']):
+for i,t in enumerate(['ROOM / MATERIALS','3.00 m ceiling height','Open front: 3.00 m','Open left segment: 1.50 m','Exterior panels: white','Interior: charcoal / orange','','RETAINED ELEMENTS','Overhead segmented light','Bowed ribs at right wall','Operator podium + microphone','','REMOVED','Glass panels and all frames','Curtains and side light bar','Floor and background rings','Freestanding floor control box','','Drawing shows static footprints.','Motion bounds: validation JSON.','Check actual site access and','fabricated assemblies separately.']):
     label(s,830,185+i*29,t,16 if i in [0,7,12] else 15)
-label(s,55,906,'Top view · floor footprints are schematic · do not scale for manufacturing; use the dimensioned native scene.',14)
+label(s,55,946,'Top view · floor footprints are schematic · do not scale for manufacturing; use the dimensioned native scene.',14)
 save(s,'floor_plan.svg')
 
 s=start(1200,950,'SHOULDER / FIXED CLAP GEOMETRY','Prototype assembly reference · dimensions in mm unless marked · no powered elbow or wrist')

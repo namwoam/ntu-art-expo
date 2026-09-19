@@ -1,38 +1,51 @@
 {
-  "fresh_rebuild_completed": true,
-  "scene_triangle_comparison": {
-    "SCENE_CINEMATIC": {
-      "rebuilt": 201058,
-      "delivered": 201058
+  "updated_utc": "2026-09-19T05:16:59.965165+00:00",
+  "current_revision": "1.9",
+  "current_revision_fresh_rebuild_completed": false,
+  "source_blend_sha256": "3fe1d1af2f039a93b67d1cefce1c0183760de177bf7e5ec9d32e16347c9a62d3",
+  "source_brief_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d",
+  "scope": "The 1.9 enclosure pass removes both transparent panels and all of their support frames, retains the opaque walls, and preserves the final exterior-camera placement with area-light glossy visibility restored. Enclosure geometry, current scene geometry and sampled rigid motion were audited on the final saved native file. A fresh rebuild of the complete scene from all source builders was not rerun for revision 1.9.",
+  "current_scene_validation_reports": [
+    "enclosure_position.json",
+    "scene_geometry_audit.json",
+    "motion_clearance.json"
+  ],
+  "historical_revision_1_7": {
+    "fresh_rebuild_completed": true,
+    "scene_triangle_comparison": {
+      "SCENE_CINEMATIC": {
+        "rebuilt": 201058,
+        "delivered": 201058
+      },
+      "SCENE_RESISTANCE_RED": {
+        "rebuilt": 201058,
+        "delivered": 201058
+      },
+      "SCENE_PRESENTATION_CUTAWAY": {
+        "rebuilt": 189686,
+        "delivered": 189686
+      },
+      "SCENE_INSTALLATION_3": {
+        "rebuilt": 201046,
+        "delivered": 201046
+      },
+      "SCENE_ACCESSIBLE_4": {
+        "rebuilt": 240234,
+        "delivered": 240234
+      },
+      "SCENE_INSTALLATION_6": {
+        "rebuilt": 328174,
+        "delivered": 328174
+      },
+      "SCENE_ROBOT_MASTER": {
+        "rebuilt": 39824,
+        "delivered": 39824
+      }
     },
-    "SCENE_RESISTANCE_RED": {
-      "rebuilt": 201058,
-      "delivered": 201058
-    },
-    "SCENE_PRESENTATION_CUTAWAY": {
-      "rebuilt": 189686,
-      "delivered": 189686
-    },
-    "SCENE_INSTALLATION_3": {
-      "rebuilt": 201046,
-      "delivered": 201046
-    },
-    "SCENE_ACCESSIBLE_4": {
-      "rebuilt": 240234,
-      "delivered": 240234
-    },
-    "SCENE_INSTALLATION_6": {
-      "rebuilt": 328174,
-      "delivered": 328174
-    },
-    "SCENE_ROBOT_MASTER": {
-      "rebuilt": 39824,
-      "delivered": 39824
-    }
-  },
-  "same_visible_topology": true,
-  "all_removals_hidden": true,
-  "temporary_output": "/private/tmp/audience-rebuild-s5l8oml6",
-  "scope": "Fresh geometry rebuild before the final light-curve normalization; final cue values are verified separately in light_cues.json.",
-  "later_full_rebuild_attempt": "MCP background command reached its 120-second tool timeout while animation was rendering. The saved delivered scene and isolated cue checks passed."
+    "same_visible_topology": true,
+    "all_removals_hidden": true,
+    "temporary_output": "/private/tmp/audience-rebuild-s5l8oml6",
+    "scope": "Fresh geometry rebuild before the final light-curve normalization; final cue values are verified separately in light_cues.json.",
+    "later_full_rebuild_attempt": "MCP background command reached its 120-second tool timeout while animation was rendering. The saved delivered scene and isolated cue checks passed."
+  }
 }

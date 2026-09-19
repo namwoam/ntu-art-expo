@@ -9,8 +9,8 @@
       1600
     ],
     "samples": 96,
-    "seconds": 16.3,
-    "source_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17"
+    "seconds": 16.02,
+    "source_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d"
   },
   {
     "file": "render_installation_3.png",
@@ -22,8 +22,8 @@
       1350
     ],
     "samples": 96,
-    "seconds": 79.31,
-    "source_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17"
+    "seconds": 66.18,
+    "source_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d"
   },
   {
     "file": "render_resistance_red.png",
@@ -35,8 +35,8 @@
       1350
     ],
     "samples": 96,
-    "seconds": 77.03,
-    "source_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17"
+    "seconds": 65.37,
+    "source_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d"
   },
   {
     "file": "render_accessible_4.png",
@@ -48,8 +48,8 @@
       1080
     ],
     "samples": 96,
-    "seconds": 28.48,
-    "source_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17"
+    "seconds": 18.88,
+    "source_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d"
   },
   {
     "file": "render_installation_6.png",
@@ -61,8 +61,8 @@
       1080
     ],
     "samples": 96,
-    "seconds": 28.53,
-    "source_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17"
+    "seconds": 19.39,
+    "source_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d"
   },
   {
     "file": "render_mechanism_closeup.png",
@@ -74,7 +74,21 @@
       1080
     ],
     "samples": 96,
-    "seconds": 1298.29,
-    "source_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17"
+    "seconds": 52.51,
+    "source_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d"
+  },
+  {
+    "file": "render_participant_pov.png",
+    "scene": "SCENE_CINEMATIC",
+    "camera": "CAM_PARTICIPANT_POV",
+    "frame": 125,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "engine": "BLENDER_EEVEE",
+    "samples": 32,
+    "source_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d",
+    "source_blend_sha256": "3fe1d1af2f039a93b67d1cefce1c0183760de177bf7e5ec9d32e16347c9a62d3"
   }
 ]

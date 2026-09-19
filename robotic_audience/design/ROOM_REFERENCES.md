@@ -1,6 +1,6 @@
 # Robotic audience — reference study
 
-Design review: 2026-09-12. The active direction is an abstract, cinematic installation with three mechanical audience members, clear corner panels, white exterior sheet panels, bowed side ribs and a suspended segmented light. These references inform original geometry and lighting; source artworks are not embedded as textures or distributed with the project.
+Design review: 2026-09-19. The active direction is an abstract, cinematic installation with three mechanical audience members, an open corner behind the audience, white exterior sheet panels, bowed side ribs and a suspended segmented light. These references inform original geometry and lighting; source artworks are not embedded as textures or distributed with the project.
 
 **Latest palette decision:** bold burnt orange and charcoal. Replace blue/cyan light with amber screens, hard orange backlight, copper highlights and low warm fill. Apply reference principles of spatial layering and believable machinery in this user-selected palette.
 
@@ -21,7 +21,7 @@ These are design interpretations, not claims that the artists designed or endors
 
 ## User-supplied quality reference
 
-`another-room-reference.png` supplies the target level of material richness, layering and diorama presentation. The final room uses its depth and controlled highlights. A folded podium and three distinct robotic figures remain within a largely open floor. The transparent L has two 1.5 m sides; the other exterior faces are smooth white. Floor and background rings, plants, side cabinets, machine columns, diagnostic screens, all curtains and the glass-side bar light are retired. The overhead segmented fixture and right-side bowed ribs remain.
+`another-room-reference.png` supplies the target level of material richness, layering and diorama presentation. The final room uses its depth and controlled highlights. A folded podium and three distinct robotic figures remain within a largely open floor. The former transparent L and its entire supporting frame are removed, leaving the full 3 m entrance side (−Y) and the adjacent 1.5 m left-side segment open. The wall behind the podium, the right wall and the rear half of the left wall remain opaque, with smooth white exterior faces. Floor and background rings, plants, side cabinets, machine columns, diagnostic screens, all curtains and the side bar light are retired. The overhead segmented fixture and right-side bowed ribs remain.
 
 ## Earlier material studies — inactive in the final design
 
@@ -30,7 +30,7 @@ These are design interpretations, not claims that the artists designed or endors
 | Concrete Wall 009 | Charlotte Baglioni | [Poly Haven](https://polyhaven.com/a/concrete_wall_009) | CC0 | 2K diffuse, roughness, displacement JPG |
 | Blue Metal Plate | Rob Tuytel | [Poly Haven](https://polyhaven.com/a/blue_metal_plate) | CC0 | 2K diffuse, roughness, displacement JPG |
 
-Maps and API metadata are retained in `assets/polyhaven/` as earlier studies; some images remain packed in the native file. The final visible enclosure uses clear polycarbonate and smooth painted panels. Concrete and blue plate textures are not active exterior finishes. Material source URLs and license strings are also stored on the Blender material datablocks. Public reference artworks remain external links; downloaded reference images in the ignored `.tooling/reference/` directory are excluded from the deliverable archive.
+Maps and API metadata are retained in `assets/polyhaven/` as earlier studies; some images remain packed in the native file. The remaining visible enclosure uses smooth painted panels; the former clear polycarbonate panels are removed. Concrete and blue plate textures are not active exterior finishes. Material source URLs and license strings are also stored on the Blender material datablocks. Public reference artworks remain external links; downloaded reference images in the ignored `.tooling/reference/` directory are excluded from the deliverable archive.
 
 ## Light as the spatial material
 

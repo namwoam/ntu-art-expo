@@ -5,9 +5,9 @@ Use the brief's final §15 revisions and the main three-person scene. Installati
 | Assembly | Current geometry |
 |---|---|
 | Room | 3.000 × 3.000 × 3.000 m internal design envelope |
-| Clear L | Left wall Y=0…1.5 and rear wall X=−1.5…0; each 1.5 m long, 3 m high |
-| Clear infill | Nominal 6 mm polycarbonate, slim perimeter frame; final support design by fabricator |
-| Other enclosure | White painted sheet exterior, charcoal interior; no concrete finish |
+| Open corner | Former transparent L and all support posts/rails removed; left side X=−1.5, Y=−1.5…0 has a 1.5 m opening |
+| Entrance | Entire −Y boundary, X=−1.5…1.5; nominal 3 m width, with no glass or perimeter frame |
+| Other enclosure | Full +Y wall behind the podium, left +Y half, right wall and ceiling: white painted sheet exterior, charcoal interior; no concrete finish |
 | A01, standing | (0, −1.04, 0), yaw +14°, shoulder axis Z=1.47 m |
 | A02, seated | (−0.61, −0.30, 0), yaw −11°, shoulder axis Z=1.04 m |
 | B01, seated | (+0.61, −0.30, 0), yaw +7°, shoulder axis Z=1.04 m |

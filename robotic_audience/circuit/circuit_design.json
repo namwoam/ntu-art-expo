@@ -954,6 +954,6 @@
       "url": "https://www.adafruit.com/product/1063"
     }
   ],
-  "reviewed_against_final_brief_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17",
-  "review_note": "Final enclosure/lighting revisions do not change the six-servo electrical design."
+  "reviewed_against_final_brief_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d",
+  "review_note": "Reviewed against brief 1.9 confirmation 26: removing the transparent enclosure and its frames does not change robot positions, the six-servo electrical design, or its existing validation. Original source_brief_sha256 preserves hardware generation provenance."
 }

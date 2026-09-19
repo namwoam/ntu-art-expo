@@ -15,15 +15,21 @@
   "duration_s": 12.0,
   "codec": "h264",
   "pixel_format": "yuv420p",
-  "bytes": 1688529,
-  "sha256": "86440c6cbf6846578c658d00b7a3cd70f13bd26f4f486599c274169e62bbee2a",
-  "source_blend_sha256": "0482008199ce6a8dd2278a666f7a8246cab63b3109bdd5f669d00697c2867d6d",
-  "source_brief_sha256": "ac94242beb601e51f80d10cc9c2687a640e299c3ca9c55da84711a2494f33c17",
-  "render_elapsed_s": 986.7518908977509,
+  "bytes": 1501370,
+  "sha256": "798ea0b5cc3346801a2feb0a65bd6b1a37ba72cbb9cdba749907ec3a53d0b517",
+  "source_blend_sha256": "3fe1d1af2f039a93b67d1cefce1c0183760de177bf7e5ec9d32e16347c9a62d3",
+  "source_brief_sha256": "ed55bd1658e1d3fbb1cafd89a26c9cc2faa4ce4f5d0a91924d9012c9a30ae52d",
+  "render_elapsed_s": 807.4353880882263,
   "visual_checks": [
-    "Rest pose",
-    "Raised group at frame 125",
-    "Physical clap at frame 290"
+    {
+      "source_frame": 125,
+      "observation": "All three raised hands are visible. Glass panels and support frames are absent."
+    },
+    {
+      "source_frame": 290,
+      "observation": "Three robots are in the clap pose; the outside camera views their backs, with some hands obscured by robot heads. The participant POV provides the frontal view."
+    }
   ],
-  "audio": "No audio track; motion demonstration."
+  "audio": "No audio track; motion demonstration.",
+  "full_video_decode_passed": true
 }

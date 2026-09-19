@@ -22,11 +22,15 @@ report={'blender_version':bpy.app.version_string,'installation_units':'metres','
         'source_brief':'../robotic_audience_blender_design_brief.md',
         'source_sha256':hashlib.sha256((ROOT/'robotic_audience_blender_design_brief.md').read_bytes()).hexdigest(),
         'default_scene':'SCENE_CINEMATIC','room_internal_dimensions_m':[3,3,3],
-        'transparent_L_lengths_m':[1.5,1.5],'scenes':{},'actions':{},'materials':[], 'cameras':{}}
+        'glass_enclosure_present':False,'scenes':{},'actions':{},'materials':[], 'cameras':{}}
+report['open_boundaries']='Full -Y entrance and left entrance-side half (Y=-1.5..0); glass panels and their perimeter frames are removed.'
+report['nominal_entrance_opening_m']=3.0
+report['left_side_opening_m']=1.5
 report['native_blend_sha256']=hashlib.sha256((OUT/'robotic_audience_installation.blend').read_bytes()).hexdigest()
 retired=('ART_SIGNAL_VEIL','ART_VEIL_','ART_RESPONSE_TRACE_','SET_FLOOR_ARC_',
          'ROOM_TEAL_','ROOM_CURTAIN','ENTRY_CURTAIN_','CENTRAL_CONTROL_ENCLOSURE','EXTERNAL_6V_SUPPLY',
          'LIGHT_ROOM_TEAL','LIGHT_ART_VEIL','LIGHT_CURTAIN_WARM')
+retired=retired+('ENCLOSURE_CLEAR_','ENCLOSURE_RETURN_')
 for name in ['SCENE_CINEMATIC','SCENE_RESISTANCE_RED','SCENE_PRESENTATION_CUTAWAY','SCENE_INSTALLATION_3','SCENE_ACCESSIBLE_4','SCENE_INSTALLATION_6','SCENE_ROBOT_MASTER']:
     s=bpy.data.scenes[name];bpy.context.window.scene=s;s.frame_set(185 if name=='SCENE_RESISTANCE_RED' else 125);bpy.context.view_layer.update()
     obs=visible(s)
@@ -46,7 +50,7 @@ for m in bpy.data.materials:report['materials'].append({'name':m.name,'users':m.
 for o in bpy.data.objects:
     if o.type=='CAMERA':report['cameras'][o.name]={'type':o.data.type,'lens_mm':o.data.lens,'location_m':list(o.location)}
 report['packed_images']=[{'name':i.name,'packed':bool(i.packed_file),'filepath':i.filepath} for i in bpy.data.images if i.type=='IMAGE']
-report['validation_reports']=['validation/scene_geometry_audit.json','validation/motion_clearance.json','validation/glb_export.json','validation/glb_reimport.json','printing/print_manifest.json','validation/interface_board_drc.json','validation/harness_erc.json','validation/firmware_build.json','validation/light_cues.json','validation/animation.json','validation/rebuild.json']
+report['validation_reports']=['validation/scene_geometry_audit.json','validation/motion_clearance.json','validation/enclosure_position.json','validation/glb_export.json','validation/glb_reimport.json','printing/print_manifest.json','validation/interface_board_drc.json','validation/harness_erc.json','validation/firmware_build.json','validation/light_cues.json','validation/animation.json','validation/animation_pov.json','validation/pov_camera.json','validation/rebuild.json']
 report['limitations']=['Fabrication prototype; servo fit, load, padding contact and standing stability need physical validation.','Animation light cues need a separate venue controller.','Four and six layouts are comparisons; the primary harness serves three robots.','Retired historical objects and materials are retained but hidden in the editable Blender source.']
 (OUT/'scene_manifest.json').write_text(json.dumps(report,indent=2))
 for s in bpy.data.scenes:s.frame_set(original_frames[s.name])

@@ -13,6 +13,7 @@ required=['robotic_audience_installation.blend','robotic_audience_master.glb',
           'render_installation_3.png','render_resistance_red.png','render_presentation_cutaway.png',
           'render_installation_6.png','render_accessible_4.png','render_mechanism_closeup.png',
           'animation_group_raise.mp4','scene_manifest.json','README.md',
+          'validation/enclosure_position.json',
           'printing/robotic_audience_print_parts.blend','printing/print_manifest.json',
           'circuit/interface_board.kicad_pcb','circuit/robotic_audience.kicad_sch',
           'circuit/render_pcb_kicad_3d.png','circuit/render_pcb_kicad_top.png',
@@ -22,7 +23,8 @@ required=['robotic_audience_installation.blend','robotic_audience_master.glb',
 pov_present=(OUT/'animation_group_raise_pov.mp4').is_file()
 if pov_present:
     required.extend(['animation_group_raise_pov.mp4','robotic_audience_pov.blend',
-                     'validation/animation_pov.json'])
+                     'render_participant_pov.png','validation/animation_pov.json',
+                     'validation/pov_camera.json'])
     for name in ['render_animation_pov.py','encode_animation_pov.py']:
         p=ROOT/'scripts/robotic_audience'/name
         assert p.is_file() and p.stat().st_size>0,name
@@ -32,6 +34,10 @@ for name in required:
 manifest=read_json(OUT/'scene_manifest.json')
 assert manifest['native_blend_sha256']==sha((OUT/'robotic_audience_installation.blend').read_bytes())
 assert manifest['source_sha256']==sha((ROOT/'robotic_audience_blender_design_brief.md').read_bytes())
+enclosure=read_json(OUT/'validation/enclosure_position.json')
+assert enclosure['passed']
+assert enclosure['source_blend_sha256']==manifest['native_blend_sha256']
+assert enclosure['source_brief_sha256']==manifest['source_sha256']
 prints=read_json(OUT/'printing/print_manifest.json')['parts']
 assert len(prints)==9
 for part in prints:
@@ -64,6 +70,10 @@ def verify_video(path):
     assert video['pix_fmt']=='yuv420p',path.name
     return {k:video[k] for k in ['codec_name','width','height','avg_frame_rate','nb_frames','duration','pix_fmt']}
 video=verify_video(OUT/'animation_group_raise.mp4')
+animation=read_json(OUT/'validation/animation.json')
+assert animation['sha256']==sha((OUT/'animation_group_raise.mp4').read_bytes())
+assert animation['source_blend_sha256']==sha((OUT/'robotic_audience_installation.blend').read_bytes())
+assert animation['source_brief_sha256']==sha((ROOT/'robotic_audience_blender_design_brief.md').read_bytes())
 report={'created_utc':datetime.now(timezone.utc).isoformat(),'required_files':required,
         'verified':True,'print_parts':9,'native_kicad_drc_violations':0,'native_kicad_erc_violations':0,
         'sampled_rigid_intersection_pairs':0,'firmware_compile_passed':True,
@@ -74,6 +84,11 @@ if pov_present:
     assert pov['sha256']==sha((OUT/'animation_group_raise_pov.mp4').read_bytes())
     assert pov['source_blend_sha256']==sha((OUT/'robotic_audience_installation.blend').read_bytes())
     assert pov['pov_blend_sha256']==sha((OUT/'robotic_audience_pov.blend').read_bytes())
+    assert pov['source_brief_sha256']==sha((ROOT/'robotic_audience_blender_design_brief.md').read_bytes())
+    camera=read_json(OUT/'validation/pov_camera.json')
+    assert camera['verified'],camera.get('checks')
+    assert camera['source_blend_sha256']==pov['source_blend_sha256']
+    assert camera['pov_blend_sha256']==pov['pov_blend_sha256']
 (OUT/'validation/package_validation.json').write_text(json.dumps(report,indent=2))
 files={}
 for p in OUT.rglob('*'):
