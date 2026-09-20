@@ -9,6 +9,12 @@ constexpr uint8_t MAX_ROBOTS=6;
 constexpr float REST_R=12.0f, REST_L=6.0f, OPEN_R=54.0f, OPEN_L=36.0f;
 constexpr float CLOSE_R=45.95f, CLOSE_L=44.05f;
 constexpr uint32_t frames(uint16_t n) { return (uint32_t(n)*1000u+15u)/30u; }
+// RAISE timing. Total length and the fraction of travel reached at each
+// breakpoint. Sized so the fastest segment stays well inside what an STS3215
+// tracks under load (0.222 s/60 deg unloaded, ~0.34 loaded).
+constexpr uint16_t RAISE_FRAMES=46;
+constexpr float RAISE_F1=10.0f, RAISE_F2=37.0f, RAISE_F3=42.0f;
+constexpr float RAISE_P1=0.10f, RAISE_P2=0.88f, RAISE_OVERSHOOT=1.5f;
 inline float clamp(float v,float lo,float hi) { return v<lo?lo:(v>hi?hi:v); }
 inline float lerp(float a,float b,float t) { return a+(b-a)*clamp(t,0,1); }
 inline bool due(uint32_t now,uint32_t when) { return int32_t(now-when)>=0; }
@@ -23,7 +29,7 @@ struct Robot {
 class Controller {
  public:
   Robot robot[MAX_ROBOTS];
-  uint8_t count=3,roundRobin=0;
+  uint8_t count=3,roundRobin=0,identity=0;
   bool armed=false;
   void reset(uint8_t n=3) {
     count=(n==3||n==4||n==6)?n:3;roundRobin=0;armed=false;
@@ -37,7 +43,7 @@ class Controller {
   void raise(uint8_t i,uint32_t now,uint8_t delayFrames=0) {
     if(!armed||i>=count)return;
     Robot &r=robot[i];r.when=now+frames(delayFrames);r.phase=WAIT_RAISE;r.trembleAfterRaise=false;
-    const float targets[6]={76,80,84,80,76,84};r.target=targets[i];
+    const float targets[6]={76,80,84,80,76,84};r.target=targets[(identity+i)%6];
   }
   void drop(uint8_t i,uint32_t now,uint8_t delayFrames=0) {
     if(!armed||i>=count)return;
@@ -58,7 +64,7 @@ class Controller {
   }
   void shout(uint32_t now) {
     const uint8_t offsets[6]={0,3,5,8,11,13};
-    for(uint8_t i=0;i<count;i++)raise(i,now,offsets[i]);
+    for(uint8_t i=0;i<count;i++)raise(i,now,offsets[(identity+i)%6]);
   }
   void tremble(uint32_t now) {
     if(!armed)return;
@@ -70,7 +76,7 @@ class Controller {
   }
   void quiet(uint32_t now) {
     const uint8_t offsets[6]={10,13,16,18,12,15};
-    for(uint8_t i=0;i<count;i++)drop(i,now,offsets[i]);
+    for(uint8_t i=0;i<count;i++)drop(i,now,offsets[(identity+i)%6]);
   }
   void clap(uint32_t now) {
     if(!armed)return;
@@ -94,14 +100,21 @@ class Controller {
         r.right=lerp(r.fromR,clamp(r.fromR-2.5f,5,85),float(t)/frames(9));
         if(t>=frames(12))begin(r,RAISE,now);break;
       case RAISE: {
+        // Breakpoints are fractions of travel, not absolute control units, so a
+        // short raise does not become a fast one. The old 24-frame profile put
+        // 86% of the travel into 37% of the time, commanding 0.154 s/60 deg in
+        // its middle segment; no affordable servo tracks that. See
+        // fabrication/sheet2_arm_mechanism.svg.
         float f=float(t)*30/1000;
-        float slow=r.fromR+3.5f;
-        if(f<=6)r.right=lerp(r.fromR,slow,f/6);
-        else if(f<=15)r.right=lerp(slow,r.target-6,(f-6)/9);
-        else if(f<=19)r.right=lerp(r.target-6,clamp(r.target+2,5,85),(f-15)/4);
-        else r.right=lerp(clamp(r.target+2,5,85),r.target,(f-19)/5);
+        float span=r.target-r.fromR;
+        float a=r.fromR+span*RAISE_P1,b=r.fromR+span*RAISE_P2;
+        float over=clamp(r.target+RAISE_OVERSHOOT,5,85);
+        if(f<=RAISE_F1)r.right=lerp(r.fromR,a,f/RAISE_F1);
+        else if(f<=RAISE_F2)r.right=lerp(a,b,(f-RAISE_F1)/(RAISE_F2-RAISE_F1));
+        else if(f<=RAISE_F3)r.right=lerp(b,over,(f-RAISE_F2)/(RAISE_F3-RAISE_F2));
+        else r.right=lerp(over,r.target,(f-RAISE_F3)/(RAISE_FRAMES-RAISE_F3));
         r.left=REST_L;
-        if(t>=frames(24))begin(r,r.trembleAfterRaise?TREMBLE:HOLD,now);
+        if(t>=frames(RAISE_FRAMES))begin(r,r.trembleAfterRaise?TREMBLE:HOLD,now);
         break; }
       case HOLD:
         r.right=r.target+jitter(t,i,.6f);r.left=REST_L;break;

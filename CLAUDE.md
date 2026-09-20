@@ -61,6 +61,7 @@ These constants are duplicated across the Blender scene, the firmware and the pr
 | Quantity | Value | Where |
 |---|---|---|
 | Shoulder axes | local X = ±0.248 m, Y = −0.070 m | `BUILD_NOTES.md` |
+| Shoulder height | **1.35 m standing** (corrected from 1.47), 1.04 m seated | `fabrication/sheet1` |
 | Upper / forearm | 300 / 300 mm | `BUILD_NOTES.md` |
 | Fixed elbow | 55.758° inward = `asin(248/300)` | brief §15.7 |
 | Wrist arc radius | 0.468808 m, both wrists on **X = 0** | brief §15.7 |
@@ -89,8 +90,8 @@ Decisions: 6 axes (3 robots × 2 arms, real clapping); **Feetech STS3215** 12 V 
 Known defects in the committed design:
 
 1. **No torque basis.** The sizing case is `CLAP`, not the raise — during `MotionCore.h` `CLAP` both arms sit near horizontal (+2°…+18°) for ~2.3 s at maximum gravity moment, whereas `HOLD` at +80° is nearly unloaded. A 356 g arm with COM at 357 mm needs ≈14.7 kg·cm sustained; the BOM's DS3218 (≈18 kg·cm @ 6 V) would run at 82% stall. A cos θ-proportional counterbalance spring (anchor directly above the shoulder axis, k ≈ 173 N/m) is required, not optional — the brief's §3.4 elastic cord was never given parameters.
-2. **Commanded motion exceeds any affordable servo.** `MotionCore.h:100` asks for 117° in 0.3 s (0.154 s/60°); DS3218 is 0.16 and STS3215 is 0.222 s/60° no-load. Stretch `RAISE` from 24 to 36 frames.
+2. **Commanded motion exceeds any affordable servo.** `MotionCore.h:100` asks for 117° in 0.3 s (0.154 s/60°); DS3218 is 0.16 and STS3215 is 0.222 s/60° no-load. **Fixed, but 36 frames was not enough** — at 36 the middle segment still commands 0.231 s/60°, i.e. 96% of *no-load* speed from a loaded arm, and the segment split matters as much as the total. `RAISE` is now **46 frames with a flattened split**; the peak is 0.465 s/60°. Note `ANTICIPATE` dips the arm 2.5 control units first, so the real travel is 149°, not 144°. Check with `scripts/robotic_audience/check_raise_profile.py`.
 3. **Rigid shoulder axle destroys the gearbox.** `BUILD_NOTES.md` steps 3–4 rigidly couple servo horn, 8 mm axle and 608 bearing; print tolerance guarantees misalignment and side-loads the gearbox. Fix: straddle the arm hub with **two** 608 bearings and insert a printed Oldham coupling to the servo, so the servo carries torque only.
 4. **The chair's U recess is unreachable.** `BUILD_NOTES.md` specifies a 130 × 235 mm front recess "for resting fingers", but the hand bottoms out at Z = 1040 − 468.8 = 571 mm against a 450 mm seat — 121 mm short, at any elevation. Add an EVA thigh platform at Z ≈ 570 and reuse the recess for cable egress.
 5. **25 mm PVC spine is too flexible.** Both arms at horizontal apply ≈2.5 N·m; a 590 mm PVC spine deflects ≈16 mm and visibly wobbles during clapping. Hence 2020 for spines.
-6. **A01 anti-tip is overstated.** A free-standing 1.47 m robot on a 700 × 600 mm base at 20 kg resists only ≈40 N. `BUILD_NOTES.md` already disclaims that its ballast plate is not a verified anti-tip assembly — treat it as a circulation-design problem, not a ballast problem.
+6. **A01 anti-tip is overstated.** A free-standing robot on a 700 × 600 mm base at ~19 kg resists only ≈42 N (independently recomputed). The standing shoulder is now **1.35 m**, not 1.47 — 1.47 implies a 180 cm subject while the seated 1.04 m already matched 165 cm. `BUILD_NOTES.md` already disclaims that its ballast plate is not a verified anti-tip assembly — treat it as a circulation-design problem, not a ballast problem.

@@ -46,90 +46,155 @@ def add_part(o,qty,note,orientation='As exported; flat bottom at Z=0',walls=3):
     o['PRINT_ORIENTATION']=orientation;o['MATERIAL']='PETG, 0.2 mm layers, 5 perimeters, 40% gyroid; test one before batch'
     PRINT.append(o);return o
 
-# Axis Z is the shaft/PVC axis in this print file. Install with Z pointing along
-# the robot's local X. The lower split collar clamps the end of a 25 mm PVC bar.
-p=box('P01_SERVO_PVC_CARRIER',(0,-10,3),(76,88,6))
-boolean(p,cylinder('P01_COLLAR_BOSS',(0,-31,8),21,16),'UNION')
-hole(p,0,-31,12.7)
-boolean(p,box('P01_CLAMP_SPLIT',(-19,-31,10),(38,1.2,30)))
-boolean(p,cylinder('P01_M4_PINCH',(-18,-31,10),2.2,50,'Y'))
-boolean(p,box('P01_SERVO_WINDOW',(0,0,6),(41,21,30)))
-for x in [-25,25]:
-    for y in [-5,5]:capsule(p,x,y,5.8,3.4)
-for x in [-31,31]:
-    for y in [-22,26]:hole(p,x,y,2.2)
-add_part(p,2,'25.4 mm split PVC bore; 41 x 21 servo window. Slotted lug screws fit a measured 270-degree positional servo. Confirm actual lug and shaft offsets.',walls=2.5)
+# Axis Z is the shoulder axis in this print file. Install with Z pointing along
+# the robot's local X. The 2020 shoulder crossbar runs along that same axis, so
+# square bores through Z clamp it. Hardware envelopes come from the datasheets
+# quoted in ../../robotic_audience/fabrication/README.md.
+SERVO_WIN_W, SERVO_WIN_H = 45.4, 24.9   # Feetech STS3215 body 45.2 x 24.7 plus 0.2
+EXT = 20.2                              # 2020 extrusion plus clamp clearance
+BEAR_R, BEAR_W = 11.1, 8.0              # 608 outer 22 -> 22.2 pocket, 7 wide
+BEAR_SPACING = 44.0                     # bearing centres, straddling the arm hub
+AXLE_R = 4.1                            # 8 mm shaft -> 8.2 bore
+TUBE_R = 8.1                            # 16 mm arm tube -> 16.2 bore
+CANT = math.asin(.248 / .300)
 
-# External 608 bearing takes arm bending load. An 8 mm metal axle is bought,
-# not printed; a metal horn drives its clamp through the short bolted link.
-SHAFT_OFFSET_X=10.0 # Nominal offset from the 41 x 21 mm servo aperture centre.
-p=cylinder('P02_BEARING_BRIDGE',(SHAFT_OFFSET_X,0,5),18,10)
-for x in [-31,31]:
-    for y in [-22,26]:
-        v=Vector((x-SHAFT_OFFSET_X,y,0));mid=Vector((SHAFT_OFFSET_X,0,0))+v/2
-        beam=box('P02_BRIDGE_WEB',(mid.x,mid.y,3),(v.length+9,10,6));beam.rotation_euler.z=math.atan2(v.y,v.x)
-        boolean(p,beam,'UNION')
-        boolean(p,cylinder('P02_MOUNT_FOOT',(x,y,3),7,6),'UNION')
-        hole(p,x,y,2.2)
-hole(p,SHAFT_OFFSET_X,0,4.3)
-boolean(p,cylinder('P02_608_POCKET',(SHAFT_OFFSET_X,0,7),11.1,8))
-for x in [-13.5,13.5]:hole(p,x+SHAFT_OFFSET_X,0,1.7)
-add_part(p,2,'608 bearing pocket 22.2 x 7 mm, 3 mm retaining floor, 8.6 mm axle clearance. Nominal shaft centre +10 mm from servo aperture centre: measure purchased servo and edit SHAFT_OFFSET_X before printing. Use M3 retaining tabs/washers and measured M4 spacer lengths.')
+p = box('P01_SERVO_CROSSBAR_CARRIER', (0, -12, 3), (84, 96, 6))
+boolean(p, box('P01_COLLAR_BOSS', (0, -40, 11), (46, 36, 22)), 'UNION')
+boolean(p, box('P01_EXT_BORE', (0, -40, 11), (EXT, EXT, 80)))
+boolean(p, box('P01_CLAMP_SPLIT', (-23, -40, 13), (46, 1.2, 80)))
+boolean(p, cylinder('P01_M4_PINCH', (-17, -40, 13), 2.2, 70, 'Y'))
+boolean(p, box('P01_SERVO_WINDOW', (0, 6, 6), (SERVO_WIN_W, SERVO_WIN_H, 80)))
+for x in [-29, 29]:
+    for y in [0, 12]: capsule(p, x, y, 6.0, 3.4)
+for x in [-36, 36]:
+    for y in [-28, 32]: hole(p, x, y, 2.2)
+add_part(p, 2, 'Clamps the 2020 shoulder crossbar through a split square collar and carries one STS3215. The 45.4 x 24.9 window is the STS3215 body plus 0.2 clearance; the old 41 x 21 window fits a DS3218 only. Measure the purchased servo lug pattern before printing six.', walls=2.5)
 
-p=cylinder('P03_ARM_AXLE_HUB',(0,0,6),18,12)
-boolean(p,box('P03_ARM_TANG',(0,31,3),(24,46,6)),'UNION')
-hole(p,0,0,4.1)
-boolean(p,box('P03_SHAFT_CLAMP_SPLIT',(-10,0,7),(20,1,30)))
-boolean(p,cylinder('P03_M3_PINCH',(-12.5,0,7),1.7,45,'Y'))
-for y in [27,44]:hole(p,0,y,1.7)
-for x in [-12,12]:hole(p,x,0,1.7)
-add_part(p,2,'8.2 mm axle clamp; metal horn adapter fastens at 12 mm radius. M3 through bolts fix a lightweight upper arm to the 24 mm tang. Use an M3 steel pinch bolt; never print the servo spline.')
+# Defect 3: a single bearing rigidly coupled to the servo horn side-loads the
+# gearbox. Two 608s straddle the arm hub and take all bending; the servo reaches
+# the axle only through the Oldham coupling below, so it transmits torque alone.
+p = box('P02_TWIN_BEARING_STRADDLE', (-38, 0, 44), (14, 70, 88))
+for z in (18, 18 + BEAR_SPACING):
+    boolean(p, box('P02_ARM_%d' % int(z), (-8, 0, z), (74, 70, 14)), 'UNION')
+for z in (18, 18 + BEAR_SPACING):
+    boolean(p, cylinder('P02_608_POCKET_%d' % int(z), (0, 0, z), BEAR_R, BEAR_W))
+boolean(p, cylinder('P02_AXLE_CLEAR', (0, 0, 44), AXLE_R + 0.4, 140))
+for y in [-28, 32]:
+    for z in [14, 74]:
+        boolean(p, cylinder('P02_FOOT_BOLT_%d_%d' % (int(y), int(z)), (-38, y, z), 2.2, 60, 'X'))
+add_part(p, 2, 'Two 608 pockets on 44 mm centres straddling P03, bolted to the P01 plate through the back web. The bearings carry the arm bending load; the printed part only locates them.')
 
-CANT=math.asin(.248/.300)
-p=box('P04_FIXED_ELBOW_SPLINT',(-19,0,2.5),(48,22,5))
-q=box('P04_INWARD_FORE_TANG',(19*math.cos(CANT),19*math.sin(CANT),2.5),(48,22,5));q.rotation_euler.z=CANT
-boolean(p,q,'UNION')
-for t in [-33,-13]:hole(p,t,0,1.7)
-for t in [13,33]:hole(p,t*math.cos(CANT),t*math.sin(CANT),1.7)
-add_part(p,4,'Two plates per arm sandwich the fixed 55.758-degree inward elbow with M3 bolts/spacers. Flip plates for the opposite arm; fixed cant enables both palms to share a clap arc.',walls=5)
+p = cylinder('P03_ARM_AXLE_HUB', (0, 0, 44), 15, BEAR_SPACING - 2 * BEAR_W - 2)
+boolean(p, cylinder('P03_TUBE_SOCKET', (0, 34, 44), TUBE_R + 4.5, 68, 'Y'), 'UNION')
+boolean(p, cylinder('P03_TUBE_BORE', (0, 42, 44), TUBE_R, 76, 'Y'))
+boolean(p, cylinder('P03_AXLE_BORE', (0, 0, 44), AXLE_R, 80))
+boolean(p, box('P03_CLAMP_SPLIT', (-11, 0, 44), (22, 1.0, 80)))
+boolean(p, cylinder('P03_M3_PINCH', (-12.5, 0, 44), 1.7, 60, 'Y'))
+for z in [36, 52]:
+    boolean(p, cylinder('P03_TUBE_PIN_%d' % z, (0, 48, z), 1.7, 60, 'X'))
+add_part(p, 2, 'Clamps the 8 mm axle between the two bearings and receives the 16 mm aluminium arm tube. Use a steel M3 pinch bolt plus two transverse pins through the tube; never print a load-bearing axle.')
 
-p=box('P05_GLOVE_WRIST_SOCKET',(0,0,15),(56.4,36.4,30))
-boolean(p,box('P05_ARM_RECT_SOCKET',(0,0,19),(50.4,30.4,32)))
-for x in [-23,23]:
-    for y in [-13,13]:boolean(p,box('P05_CUFF_LACING_SLOT',(x,y,2),(5,2,10)))
-for y in [-10,10]:boolean(p,cylinder('P05_RETAINING_PIN',(0,y,17),1.7,70,'X'))
-add_part(p,2,'50.4 x 30.4 mm rectangular wrist socket; shim thinner arm variants. M3 transverse pins retain the arm. Use P09 to realign the cotton glove with the sagittal plane; sew cuff through base slots.',walls=3)
+# Oldham coupling, three pieces. The floating disc lets the servo shaft and the
+# bearing axis sit slightly off-centre, which print tolerance guarantees.
+p = cylinder('P10A_OLDHAM_SERVO_HUB', (0, 0, 5), 18, 10)
+boolean(p, box('P10A_TENON', (0, 0, 13), (36, 7.6, 8)), 'UNION')
+boolean(p, cylinder('P10A_HORN_CLEAR', (0, 0, 3), 6.5, 30))
+for r in [12, -12]:
+    hole(p, r, 0, 1.7, z=5, depth=40)
+add_part(p, 2, 'Bolts to the purchased metal servo horn. The 7.6 mm tenon drives P10B. Do not print the servo spline itself.')
 
-p=cylinder('P06_PVC_CABLE_CLIP',(0,0,5),16.5,10)
-hole(p,0,0,12.7)
-boolean(p,box('P06_SNAP_OPENING',(0,16,5),(12,16,30)))
-boolean(p,box('P06_TIE_EAR',(22,0,5),(19,15,10)),'UNION')
-boolean(p,box('P06_TIE_SLOT',(23,0,5),(4,9,30)))
-add_part(p,3,'25.4 mm PVC cable clip with 4 x 9 mm tie slot. Cable management only; do not use as a structural clamp.')
+p = cylinder('P10B_OLDHAM_FLOATING_DISC', (0, 0, 6), 18, 12)
+boolean(p, box('P10B_SLOT_A', (0, 0, 10.6), (48, 8.0, 5)))
+boolean(p, box('P10B_SLOT_B', (0, 0, 1.4), (8.0, 48, 5)))
+add_part(p, 2, 'Slots at 90 degrees on opposite faces. It floats: do not bolt it to anything. Aim for 0.2 mm side clearance on each tenon and sand to fit.')
 
-p=box('P07_BRANCH_BOX_BASE',(0,0,22.5),(146,96,45))
-boolean(p,box('P07_CAVITY',(0,0,26),(140,90,46)))
-for x in [-64,64]:
-    for y in [-39,39]:
-        boolean(p,cylinder('P07_CORNER_BOSS',(x,y,10),5.5,20),'UNION')
-        boolean(p,cylinder('P07_LID_PILOT',(x,y,13),1.35,20))
-for x in [-52,52]:
-    for y in [-28,28]:hole(p,x,y,2.2,z=3,depth=20)
-for x in [-73,73]:boolean(p,cylinder('P07_GROMMET',(x,0,22),5,15,'X'))
-add_part(p,1,'Chair-mounted fused 6 V branch enclosure. 10 mm cable grommets, M4 mounting holes, M3 pilot bosses. Use cable glands and insulated terminals; PSU remains in its purchased enclosure.')
+p = cylinder('P10C_OLDHAM_AXLE_HUB', (0, 0, 5), 18, 10)
+boolean(p, box('P10C_TENON', (0, 0, 13), (7.6, 36, 8)), 'UNION')
+boolean(p, cylinder('P10C_AXLE_BORE', (0, 0, 7), AXLE_R, 40))
+boolean(p, box('P10C_CLAMP_SPLIT', (-11, 0, 5), (22, 1.0, 40)))
+boolean(p, cylinder('P10C_M3_PINCH', (-12.5, 0, 5), 1.7, 50, 'Y'))
+add_part(p, 2, 'Clamps the 8 mm axle. Its tenon sits 90 degrees from P10A so the pair cancels radial offset instead of fighting it.')
 
-p=box('P08_BRANCH_BOX_LID',(0,0,2),(146,96,4))
-for x in [-64,64]:
-    for y in [-39,39]:hole(p,x,y,1.7)
-for y in [-18,-9,0,9,18]:boolean(p,box('P08_VENT_SLOT',(0,y,2),(65,2,20)))
-add_part(p,1,'M3 lid screws into P07 pilot holes. Five 2 mm ventilation slots; no mains components inside this printed enclosure.',walls=4)
+p = box('P04_FIXED_ELBOW_SPLINT', (-19, 0, 2.5), (48, 24, 5))
+q = box('P04_INWARD_FORE_TANG', (19 * math.cos(CANT), 19 * math.sin(CANT), 2.5), (48, 24, 5))
+q.rotation_euler.z = CANT
+boolean(p, q, 'UNION')
+for u in [-33, -13]:
+    hole(p, u, 0, 1.7)
+for u in [13, 33]:
+    hole(p, u * math.cos(CANT), u * math.sin(CANT), 1.7)
+add_part(p, 4, 'Two plates per arm sandwich the fixed 55.758-degree inward elbow between the two 16 mm tubes. Flip for the opposite arm. This fold is what lets both palms reach the centreline from a single shoulder axis.', walls=5)
 
-p=box('P09_FIXED_WRIST_ALIGNMENT',(-13,0,2.5),(34,20,5))
-q=box('P09_COUNTER_CANT_TANG',(13*math.cos(CANT),-13*math.sin(CANT),2.5),(34,20,5));q.rotation_euler.z=-CANT
-boolean(p,q,'UNION')
-for t in [-23,-9]:hole(p,t,0,1.7)
-for t in [9,23]:hole(p,t*math.cos(CANT),-t*math.sin(CANT),1.7)
-add_part(p,2,'Fixed reverse 55.758-degree wrist bracket keeps the glove parallel to +Y at neutral shoulder elevation. Flip for left arm. Use padded cloth contact surfaces, not exposed printed plastic.',walls=5)
+p = box('P05_GLOVE_WRIST_SOCKET', (0, 0, 16), (52, 40, 32))
+boolean(p, cylinder('P05_TUBE_BORE', (0, 0, 22), TUBE_R, 44))
+for x in [-21, 21]:
+    for y in [-14, 14]:
+        boolean(p, box('P05_CUFF_LACING_SLOT', (x, y, 2), (5, 2, 14)))
+for y in [-11, 11]:
+    boolean(p, cylinder('P05_RETAINING_PIN', (0, y, 20), 1.7, 80, 'X'))
+add_part(p, 2, '16.2 mm bore for the arm tube, M3 transverse pins, and base slots to sew on the cotton glove cuff. Pad the palm with EVA; printed plastic must not be the clapping surface.', walls=3)
+
+p = box('P06_EXTRUSION_CABLE_CLIP', (0, 0, 6), (34, 30, 12))
+boolean(p, box('P06_EXT_BORE', (0, 0, 6), (EXT, EXT, 40)))
+boolean(p, box('P06_SNAP_OPENING', (0, 16, 6), (11, 18, 40)))
+boolean(p, box('P06_TIE_EAR', (23, 0, 6), (18, 15, 12)), 'UNION')
+boolean(p, box('P06_TIE_SLOT', (24, 0, 6), (4, 9, 40)))
+add_part(p, 3, 'Snaps onto 2020 with a 4 x 9 mm tie slot. Cable management only; not a structural clamp.')
+
+p = box('P07_BRANCH_BOX_BASE', (0, 0, 20), (118, 86, 40))
+boolean(p, box('P07_CAVITY', (0, 0, 24), (112, 80, 42)))
+for x in [-50, 50]:
+    for y in [-34, 34]:
+        boolean(p, cylinder('P07_CORNER_BOSS_%d_%d' % (x, y), (x, y, 10), 5.5, 20), 'UNION')
+for x in [-50, 50]:
+    for y in [-34, 34]:
+        boolean(p, cylinder('P07_LID_PILOT_%d_%d' % (x, y), (x, y, 14), 1.35, 26))
+for x in [-40, 40]:
+    for y in [-24, 24]:
+        hole(p, x, y, 2.2, z=3, depth=26)
+for x in [-59, 59]:
+    boolean(p, cylinder('P07_GROMMET_%d' % x, (x, 0, 20), 5, 24, 'X'))
+add_part(p, 1, 'Frame-mounted enclosure for one ATmega32U4 board and its 1 k half-duplex resistor. Extra-low-voltage only: the 12 V branch fuse and the PSU stay in their purchased enclosures.')
+
+p = box('P08_BRANCH_BOX_LID', (0, 0, 2), (118, 86, 4))
+for x in [-50, 50]:
+    for y in [-34, 34]:
+        hole(p, x, y, 1.7)
+for y in [-16, -8, 0, 8, 16]:
+    boolean(p, box('P08_VENT_SLOT_%d' % y, (0, y, 2), (56, 2, 24)))
+add_part(p, 1, 'M3 lid screws into the P07 pilot bosses. Five vent slots; no mains components inside a printed enclosure.', walls=4)
+
+p = box('P09_FIXED_WRIST_ALIGNMENT', (-13, 0, 2.5), (34, 22, 5))
+q = box('P09_COUNTER_CANT_TANG', (13 * math.cos(CANT), -13 * math.sin(CANT), 2.5), (34, 22, 5))
+q.rotation_euler.z = -CANT
+boolean(p, q, 'UNION')
+for u in [-23, -9]:
+    hole(p, u, 0, 1.7)
+for u in [9, 23]:
+    hole(p, u * math.cos(CANT), -u * math.sin(CANT), 1.7)
+add_part(p, 2, 'Reverses the fixed elbow cant at the wrist so the glove stays in the sagittal plane. Flip for the left arm.', walls=5)
+
+# Defect 1: the counterbalance is mandatory, not decorative. k*a*b = m*g*r with
+# a = b = 85 mm and k = 173 N/m balances a 356 g arm at every elevation. The
+# tension is carried by a 2020 anchor post, not by this printed hook.
+p = box('P11_SPRING_HOOK', (0, 0, 7), (40, 38, 14))
+boolean(p, box('P11_EXT_SADDLE', (0, -13, 7), (EXT, EXT, 40)))
+boolean(p, cylinder('P11_ANCHOR_EYE', (0, 12, 7), 2.6, 60, 'X'))
+for x in [-14, 14]:
+    hole(p, x, -13, 2.2, z=7, depth=40)
+add_part(p, 2, 'Saddles the 2020 anchor post 85 mm above the shoulder axis and takes the spring eye on a 5 mm steel pin. Set preload only after weighing the finished arm, and rescale k so k*a*b still equals m*g*r.', walls=4)
+
+# Defect 4: the hand bottoms out 121 mm above the seat, so the brief's finger
+# recess was never reachable at any elevation. The platform meets the hand instead.
+p = box('P12_THIGH_PLATFORM_BRACKET', (0, 0, 9), (60, 120, 18))
+boolean(p, box('P12_EXT_SADDLE', (0, -42, 9), (EXT, EXT, 50)))
+boolean(p, box('P12_SHELF', (0, 36, 15), (60, 52, 6)), 'UNION')
+for y in [-52, -32]:
+    hole(p, 0, y, 2.2, z=9, depth=50)
+for x in [-22, 22]:
+    for y in [22, 50]:
+        hole(p, x, y, 1.7, z=18, depth=30)
+add_part(p, 2, 'Two per seated robot. Clamps the 2020 chair rail and carries the platform so its top face lands at Z = 571; 10 mm of EVA on top puts the contact face at 581, the left park height.')
 
 # Evaluated mesh export, explicit millimetres, and measured topology checks.
 reports=[]

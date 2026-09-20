@@ -4,7 +4,9 @@ Three mechanical audience members in a 3 × 3 × 3 m installation: one standing 
 
 ![Approved cutaway](render_presentation_cutaway.png)
 
-The source of truth is [the design brief](../robotic_audience_blender_design_brief.md), including its final confirmed revisions in §15. Open [the editable installation](robotic_audience_installation.blend) in Blender 5.2 or newer. It opens on `SCENE_CINEMATIC`; no add-on is needed to view the saved scene.
+**Building it physically?** Go to [`fabrication/`](fabrication/README.md) — shop drawings, a NT$10,000 BOM and the corrections to this proposal. This README describes the Blender art proposal.
+
+The source of truth for the art proposal is [the design brief](../robotic_audience_blender_design_brief.md), including its final confirmed revisions in §15. Open [the editable installation](robotic_audience_installation.blend) in Blender 5.2 or newer. It opens on `SCENE_CINEMATIC`; no add-on is needed to view the saved scene.
 
 | Output | File |
 |---|---|
