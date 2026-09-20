@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1180" viewBox="0 0 1480 1180">
+<rect width="100%" height="100%" fill="#f6f4ee"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M8,4 L0,0 L0,8Z" fill="#a7491a"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#282822} .dim{stroke:#a7491a;stroke-width:1.4;marker-start:url(#a);marker-end:url(#a)} .ctr{stroke:#a7491a;stroke-width:1;stroke-dasharray:12 4 3 4}</style>
+<text x="55" y="58" font-size="27" font-weight="bold">ELECTRICAL / THREE INDEPENDENT BUS SEGMENTS</text>
+<text x="55" y="86" font-size="15">One ATmega32U4 board per robot - Feetech STS3215 on 1 Mbps half-duplex TTL - motor power never enters a board</text>
+<text x="1425" y="58" font-size="20" font-weight="bold" text-anchor="end">SHEET 4/4</text>
+<line x1="55" y1="100" x2="1425" y2="100" stroke="#282822" stroke-width="2"/>
+<text x="90.0" y="132.0" font-size="16" text-anchor="start" font-weight="bold" fill="#282822">A - POWER DISTRIBUTION</text>
+<rect x="100.0" y="160.0" width="150.0" height="56.0" rx="3" fill="#d4cabb" stroke="#282822" stroke-width="2"/>
+<text x="175.0" y="184.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">AC MAINS</text>
+<text x="175.0" y="202.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#282822">in its own enclosure</text>
+<rect x="290.0" y="160.0" width="175.0" height="56.0" rx="3" fill="#b9ab98" stroke="#282822" stroke-width="2"/>
+<text x="377.0" y="184.0" font-size="12" text-anchor="middle" font-weight="bold" fill="#282822">12 V 15 A PSU</text>
+<text x="377.0" y="202.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#282822">180 W, set 12.0 V first</text>
+<line x1="250.0" y1="188.0" x2="290.0" y2="188.0" stroke="#282822" stroke-width="3" />
+<rect x="505.0" y="160.0" width="118.0" height="56.0" rx="3" fill="#8a3d16" stroke="#282822" stroke-width="2"/>
+<text x="564.0" y="182.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#f6f4ee">DISCONNECT</text>
+<text x="564.0" y="200.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#f6f4ee">min 20 A DC</text>
+<line x1="465.0" y1="188.0" x2="505.0" y2="188.0" stroke="#282822" stroke-width="3" />
+<rect x="100.0" y="258.0" width="523.0" height="40.0" rx="2" fill="#cfc9bb" stroke="#282822" stroke-width="2"/>
+<text x="112.0" y="283.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">TB1  +12 V star   -   TB2  0 V star   -   crimped ferrules, covered</text>
+<line x1="564.0" y1="216.0" x2="564.0" y2="258.0" stroke="#282822" stroke-width="3" />
+<line x1="170.0" y1="298.0" x2="170.0" y2="340.0" stroke="#282822" stroke-width="3" />
+<rect x="110.0" y="340.0" width="120.0" height="34.0" rx="3" fill="#e0d6c3" stroke="#282822" stroke-width="2"/>
+<text x="170.0" y="362.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">F1  T5 A</text>
+<line x1="170.0" y1="374.0" x2="170.0" y2="410.0" stroke="#282822" stroke-width="3" />
+<rect x="110.0" y="410.0" width="120.0" height="54.0" rx="3" fill="#d4cabb" stroke="#282822" stroke-width="2"/>
+<text x="170.0" y="432.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#282822">A01</text>
+<text x="170.0" y="452.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#282822">BUS-A - 2 servos</text>
+<line x1="345.0" y1="298.0" x2="345.0" y2="340.0" stroke="#282822" stroke-width="3" />
+<rect x="285.0" y="340.0" width="120.0" height="34.0" rx="3" fill="#e0d6c3" stroke="#282822" stroke-width="2"/>
+<text x="345.0" y="362.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">F2  T5 A</text>
+<line x1="345.0" y1="374.0" x2="345.0" y2="410.0" stroke="#282822" stroke-width="3" />
+<rect x="285.0" y="410.0" width="120.0" height="54.0" rx="3" fill="#d4cabb" stroke="#282822" stroke-width="2"/>
+<text x="345.0" y="432.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#282822">A02</text>
+<text x="345.0" y="452.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#282822">BUS-B - 2 servos</text>
+<line x1="520.0" y1="298.0" x2="520.0" y2="340.0" stroke="#282822" stroke-width="3" />
+<rect x="460.0" y="340.0" width="120.0" height="34.0" rx="3" fill="#e0d6c3" stroke="#282822" stroke-width="2"/>
+<text x="520.0" y="362.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">F3  T5 A</text>
+<line x1="520.0" y1="374.0" x2="520.0" y2="410.0" stroke="#282822" stroke-width="3" />
+<rect x="460.0" y="410.0" width="120.0" height="54.0" rx="3" fill="#d4cabb" stroke="#282822" stroke-width="2"/>
+<text x="520.0" y="432.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#282822">B01</text>
+<text x="520.0" y="452.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#282822">BUS-C - 2 servos</text>
+<text x="100.0" y="500.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Servo bus power runs PSU to TB1 to branch fuse to the servo 3-pin connector.</text>
+<text x="100.0" y="521.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">It shares only 0 V with the boards. Nothing else is common.</text>
+<text x="100.0" y="542.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">The disconnect breaks 12 V mechanically; its auxiliary contact tells</text>
+<text x="100.0" y="563.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">the firmware to detach. Firmware detach alone is not isolation.</text>
+<text x="90.0" y="640.0" font-size="16" text-anchor="start" font-weight="bold" fill="#282822">B - ONE ROBOT BRANCH - half-duplex conversion</text>
+<rect x="90.0" y="676.0" width="140.0" height="92.0" rx="4" fill="#4a463e" stroke="#282822" stroke-width="2"/>
+<text x="160.0" y="706.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff">ATmega32U4</text>
+<text x="160.0" y="726.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#e6e0d2">Pro Micro / Leonardo</text>
+<text x="160.0" y="748.0" font-size="10" text-anchor="middle" font-weight="normal" fill="#e6e0d2">USB to host</text>
+<text x="234.0" y="700.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">D1 TX</text>
+<text x="234.0" y="752.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">D0 RX</text>
+<line x1="230.0" y1="694.0" x2="296.0" y2="694.0" stroke="#282822" stroke-width="2.5" />
+<rect x="296.0" y="680.0" width="50.0" height="28.0" rx="2" fill="#e9e4d8" stroke="#282822" stroke-width="2"/>
+<text x="321.0" y="699.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">1 k</text>
+<line x1="346.0" y1="694.0" x2="380.0" y2="694.0" stroke="#282822" stroke-width="2.5" />
+<line x1="230.0" y1="746.0" x2="380.0" y2="746.0" stroke="#282822" stroke-width="2.5" />
+<line x1="380.0" y1="694.0" x2="380.0" y2="746.0" stroke="#282822" stroke-width="2.5" />
+<circle cx="380.0" cy="746.0" r="4.0" fill="#282822" stroke="#282822" stroke-width="1"/>
+<line x1="380.0" y1="694.0" x2="430.0" y2="694.0" stroke="#a7491a" stroke-width="3" />
+<text x="380.0" y="668.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#a7491a">BUS DATA</text>
+<rect x="430.0" y="660.0" width="145.0" height="100.0" rx="4" fill="#6f6a5e" stroke="#282822" stroke-width="2"/>
+<text x="502.0" y="694.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff">STS3215</text>
+<text x="502.0" y="714.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#e6e0d2">ID 1 - right</text>
+<text x="502.0" y="736.0" font-size="9" text-anchor="middle" font-weight="normal" fill="#e6e0d2">0 V / 12 V / DATA</text>
+<rect x="600.0" y="660.0" width="145.0" height="100.0" rx="4" fill="#6f6a5e" stroke="#282822" stroke-width="2"/>
+<text x="672.0" y="694.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#ffffff">STS3215</text>
+<text x="672.0" y="714.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#e6e0d2">ID 2 - left</text>
+<text x="672.0" y="736.0" font-size="9" text-anchor="middle" font-weight="normal" fill="#e6e0d2">0 V / 12 V / DATA</text>
+<line x1="575.0" y1="694.0" x2="600.0" y2="694.0" stroke="#a7491a" stroke-width="3" />
+<line x1="380.0" y1="746.0" x2="430.0" y2="746.0" stroke="#282822" stroke-width="2.5" />
+<line x1="575.0" y1="746.0" x2="600.0" y2="746.0" stroke="#282822" stroke-width="2.5" />
+<text x="587.0" y="784.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#a7491a">daisy-chained</text>
+<text x="90.0" y="822.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">TX drives the single bus wire through 1 k; RX taps it directly, so a servo</text>
+<text x="90.0" y="843.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">can pull the line low against an idle-high TX. The board hears its own</text>
+<text x="90.0" y="864.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">transmission and the SCServo library discards that echo.</text>
+<text x="90.0" y="885.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822"></text>
+<text x="90.0" y="906.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">PSU 0 V must reach the board GND — without that reference the bus will</text>
+<text x="90.0" y="927.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">not read. A 74HC126 tri-state driver is the robust upgrade if it misreads.</text>
+<text x="760.0" y="132.0" font-size="16" text-anchor="start" font-weight="bold" fill="#282822">C - CONNECTIONS</text>
+<rect x="760.0" y="148.0" width="670.0" height="26.0" rx="0" fill="#ded8ca" stroke="#282822" stroke-width="1"/>
+<text x="770.0" y="166.0" font-size="11" text-anchor="start" font-weight="bold" fill="#282822">ROBOT</text>
+<text x="838.0" y="166.0" font-size="11" text-anchor="start" font-weight="bold" fill="#282822">BOARD</text>
+<text x="918.0" y="166.0" font-size="11" text-anchor="start" font-weight="bold" fill="#282822">BUS</text>
+<text x="990.0" y="166.0" font-size="11" text-anchor="start" font-weight="bold" fill="#282822">SERVO IDs</text>
+<text x="1104.0" y="166.0" font-size="11" text-anchor="start" font-weight="bold" fill="#282822">FUSE</text>
+<text x="1170.0" y="166.0" font-size="11" text-anchor="start" font-weight="bold" fill="#282822">SIGNAL PINS</text>
+<rect x="760.0" y="174.0" width="670.0" height="27.0" rx="0" fill="#e9e4d8" stroke="#c9c3b5" stroke-width="1"/>
+<text x="770.0" y="192.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">A01</text>
+<text x="838.0" y="192.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">U1 32U4</text>
+<text x="918.0" y="192.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">BUS-A</text>
+<text x="990.0" y="192.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">1 right / 2 left</text>
+<text x="1104.0" y="192.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">F1 T5A</text>
+<text x="1170.0" y="192.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">D1 TX / D0 RX</text>
+<rect x="760.0" y="201.0" width="670.0" height="27.0" rx="0" fill="#f2eee4" stroke="#c9c3b5" stroke-width="1"/>
+<text x="770.0" y="219.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">A02</text>
+<text x="838.0" y="219.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">U2 32U4</text>
+<text x="918.0" y="219.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">BUS-B</text>
+<text x="990.0" y="219.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">1 right / 2 left</text>
+<text x="1104.0" y="219.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">F2 T5A</text>
+<text x="1170.0" y="219.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">D1 TX / D0 RX</text>
+<rect x="760.0" y="228.0" width="670.0" height="27.0" rx="0" fill="#e9e4d8" stroke="#c9c3b5" stroke-width="1"/>
+<text x="770.0" y="246.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">B01</text>
+<text x="838.0" y="246.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">U3 32U4</text>
+<text x="918.0" y="246.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">BUS-C</text>
+<text x="990.0" y="246.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">1 right / 2 left</text>
+<text x="1104.0" y="246.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">F3 T5A</text>
+<text x="1170.0" y="246.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">D1 TX / D0 RX</text>
+<text x="760.0" y="288.0" font-size="14" text-anchor="start" font-weight="bold" fill="#282822">SHARED ON EVERY BOARD:</text>
+<text x="760.0" y="310.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">D2  STOP_NC   disconnect auxiliary, INPUT_PULLUP</text>
+<text x="760.0" y="332.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">D3  ARM_N     local arm button, INPUT_PULLUP</text>
+<text x="760.0" y="354.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">D5  WS2812B   lighting data, 330 ohm in series</text>
+<text x="760.0" y="376.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">A0  MIC       fitted on A01 only</text>
+<text x="760.0" y="398.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">USB           host heartbeat, 115200 baud console</text>
+<text x="760.0" y="420.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822"></text>
+<text x="760.0" y="442.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Serial1 runs at 1000000 baud, SERIAL_8N1.</text>
+<text x="760.0" y="464.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Each bus is electrically separate, so servo IDs</text>
+<text x="760.0" y="486.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">1 and 2 repeat on all three robots.</text>
+<text x="760.0" y="640.0" font-size="16" text-anchor="start" font-weight="bold" fill="#282822">D - BEFORE POWERING ANYTHING</text>
+<rect x="760.0" y="660.0" width="670.0" height="180.0" rx="4" fill="#f0e2d8" stroke="#8a3d16" stroke-width="2"/>
+<text x="776.0" y="686.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Never connect 12 V to a board VIN, VCC or RAW pin.</text>
+<text x="776.0" y="711.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Boards take power from host USB only.</text>
+<text x="776.0" y="736.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">PSU 0 V and board GND must be bonded, or the bus</text>
+<text x="776.0" y="761.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">will not read. This is the only shared conductor.</text>
+<text x="776.0" y="786.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Set a servo ID with only that servo on the bus.</text>
+<text x="776.0" y="811.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Two servos sharing an ID collide and neither answers.</text>
+<text x="760.0" y="878.0" font-size="14" text-anchor="start" font-weight="bold" fill="#282822">COMMISSIONING ORDER:</text>
+<text x="760.0" y="900.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">1  Set and label servo IDs one at a time.</text>
+<text x="760.0" y="922.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">2  Verify 12.0 V at the far connector, loaded.</text>
+<text x="760.0" y="944.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">3  Bench the shoulder with no arm fitted.</text>
+<text x="760.0" y="966.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">4  Fit the arm and the counterbalance spring.</text>
+<text x="760.0" y="988.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">5  Only then run CLAP, and watch servo temperature.</text>
+<text x="55.0" y="1150.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Prototype wiring intent. Conductor sizing, fault behaviour and enclosure ratings need checking against the parts actually purchased.</text>
+</svg>

@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1220" viewBox="0 0 1480 1220">
+<rect width="100%" height="100%" fill="#f6f4ee"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M8,4 L0,0 L0,8Z" fill="#a7491a"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#282822} .dim{stroke:#a7491a;stroke-width:1.4;marker-start:url(#a);marker-end:url(#a)} .ctr{stroke:#a7491a;stroke-width:1;stroke-dasharray:12 4 3 4}</style>
+<text x="55" y="58" font-size="27" font-weight="bold">ARM MECHANISM / SINGLE-AXIS SHOULDER WITH FIXED INWARD FOLD</text>
+<text x="55" y="86" font-size="15">One servo per arm drives both the wave and the clap · mm unless marked · Feetech STS3215 bus servo</text>
+<text x="1425" y="58" font-size="20" font-weight="bold" text-anchor="end">SHEET 2/4</text>
+<line x1="55" y1="100" x2="1425" y2="100" stroke="#282822" stroke-width="2"/>
+<text x="90.0" y="132.0" font-size="16" text-anchor="start" font-weight="bold" fill="#282822">A · FRONT VIEW, ARMS AT REST</text>
+<line x1="280.0" y1="165.0" x2="280.0" y2="470.0" stroke="#282822" stroke-width="2" class="ctr"/>
+<rect x="131.5" y="202.3" width="297.0" height="14.3" rx="0" fill="#d4cabb" stroke="#282822" stroke-width="2"/>
+<text x="280.0" y="191.3" font-size="11" text-anchor="middle" font-weight="normal" fill="#282822">2020 shoulder crossbar, 536 long</text>
+<line x1="416.4" y1="210.0" x2="416.4" y2="360.7" stroke="#826e57" stroke-width="10" />
+<line x1="416.4" y1="360.7" x2="280.0" y2="445.6" stroke="#9c8466" stroke-width="10" />
+<circle cx="416.4" cy="210.0" r="6.0" fill="#a7491a" stroke="#282822" stroke-width="2"/>
+<circle cx="416.4" cy="360.7" r="5.0" fill="#6a6459" stroke="#282822" stroke-width="2"/>
+<circle cx="280.0" cy="445.6" r="8.0" fill="#efe9dd" stroke="#282822" stroke-width="2"/>
+<text x="432.4" y="198.0" font-size="11" text-anchor="start" font-weight="normal" fill="#282822">R rest 12</text>
+<line x1="143.6" y1="210.0" x2="143.6" y2="371.4" stroke="#826e57" stroke-width="10" />
+<line x1="143.6" y1="371.4" x2="280.0" y2="462.2" stroke="#9c8466" stroke-width="10" />
+<circle cx="143.6" cy="210.0" r="6.0" fill="#a7491a" stroke="#282822" stroke-width="2"/>
+<circle cx="143.6" cy="371.4" r="5.0" fill="#6a6459" stroke="#282822" stroke-width="2"/>
+<circle cx="280.0" cy="462.2" r="8.0" fill="#efe9dd" stroke="#282822" stroke-width="2"/>
+<text x="127.6" y="198.0" font-size="11" text-anchor="end" font-weight="normal" fill="#282822">L park 6</text>
+<line x1="143.6" y1="485.0" x2="280.0" y2="485.0" stroke="#282822" stroke-width="2" class="dim"/>
+<text x="211.8" y="502.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#a7491a">248</text>
+<line x1="280.0" y1="485.0" x2="416.4" y2="485.0" stroke="#282822" stroke-width="2" class="dim"/>
+<text x="348.2" y="502.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#a7491a">248</text>
+<text x="280.0" y="518.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#282822">Both palms land on X = 0</text>
+<text x="90.0" y="640.0" font-size="16" text-anchor="start" font-weight="bold" fill="#282822">B · FIXED FOLD, TRUE SHAPE</text>
+<line x1="115.0" y1="700.0" x2="280.0" y2="700.0" stroke="#826e57" stroke-width="10" />
+<line x1="280.0" y1="700.0" x2="372.8" y2="836.4" stroke="#9c8466" stroke-width="10" />
+<line x1="280.0" y1="700.0" x2="372.8" y2="700.0" stroke="#8b8578" stroke-width="1.4" stroke-dasharray="6 4"/>
+<line x1="372.8" y1="700.0" x2="372.8" y2="836.4" stroke="#8b8578" stroke-width="1.4" stroke-dasharray="6 4"/>
+<circle cx="115.0" cy="700.0" r="6.0" fill="#a7491a" stroke="#282822" stroke-width="2"/>
+<circle cx="280.0" cy="700.0" r="5.0" fill="#6a6459" stroke="#282822" stroke-width="2"/>
+<circle cx="372.8" cy="836.4" r="8.0" fill="#efe9dd" stroke="#282822" stroke-width="2"/>
+<polyline points="326.0,700.0 326.0,701.1 325.9,702.2 325.9,703.4 325.8,704.5 325.7,705.6 325.5,706.7 325.3,707.8 325.1,708.9 324.9,710.0 324.6,711.1 324.4,712.2 324.1,713.2 323.7,714.3 323.4,715.4 323.0,716.4 322.6,717.5 322.1,718.5 321.7,719.5 321.2,720.5 320.7,721.5 320.1,722.5 319.6,723.5 319.0,724.4 318.4,725.4 317.8,726.3 317.1,727.2 316.4,728.1 315.7,729.0 315.0,729.8 314.3,730.7 313.5,731.5 312.7,732.3 312.0,733.1 311.1,733.9 310.3,734.6 309.5,735.3 308.6,736.0 307.7,736.7 306.8,737.4 305.9,738.0" fill="none" stroke="#a7491a" stroke-width="1.4" stroke-dasharray="5 4"/>
+<text x="336.0" y="726.0" font-size="13" text-anchor="start" font-weight="normal" fill="#a7491a">55.758°</text>
+<text x="197.5" y="686.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">300 upper</text>
+<text x="312.4" y="772.2" font-size="12" text-anchor="end" font-weight="normal" fill="#282822">300 forearm</text>
+<line x1="280.0" y1="660.0" x2="372.8" y2="660.0" stroke="#282822" stroke-width="2" class="dim"/>
+<text x="326.4" y="653.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#a7491a">168.808 along axis</text>
+<line x1="406.8" y1="700.0" x2="406.8" y2="836.4" stroke="#282822" stroke-width="2" class="dim"/>
+<text transform="translate(399.8,768.2) rotate(-90)" font-size="14" text-anchor="middle" fill="#a7491a">248 across</text>
+<text x="90.0" y="878.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">fold = asin(248 / 300) = 55.758°   ·   R = 300 + 300·cos(fold) = 468.808</text>
+<text x="90.0" y="900.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">The fold is out of the swing plane, so the 248 inward offset is</text>
+<text x="90.0" y="922.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">identical at every elevation — rotation about X never changes arm X.</text>
+<text x="520.0" y="132.0" font-size="16" text-anchor="start" font-weight="bold" fill="#282822">C · SIDE VIEW, SWING ARC ABOUT LOCAL X</text>
+<polyline points="620.0,677.8 628.7,677.7 637.5,677.3 646.2,676.5 654.9,675.5 663.5,674.1 672.1,672.5 680.7,670.6 689.1,668.4 697.5,665.9 705.8,663.1 714.0,660.1 722.1,656.8 730.1,653.2 737.9,649.3 745.7,645.2 753.2,640.8 760.6,636.1 767.9,631.2 775.0,626.1 781.9,620.7 788.6,615.1 795.1,609.3 801.4,603.2 807.5,596.9 813.4,590.5 819.1,583.8 824.6,577.0 829.8,569.9 834.7,562.7 839.5,555.4 843.9,547.8 848.1,540.2 852.1,532.4 855.8,524.4 859.2,516.4 862.3,508.2 865.1,499.9 867.7,491.6 870.0,483.1 872.0,474.6 873.7,466.0 875.1,457.4 876.2,448.7 877.1,440.0 877.6,431.2 877.8,422.5 877.8,413.8 877.4,405.0 876.8,396.3 875.8,387.6 874.6,378.9 873.0,370.3 871.2,361.8 869.1,353.3 866.7,344.9 864.0,336.5 861.0,328.3 857.7,320.2 854.2,312.2 850.4,304.3 846.4,296.5 842.0,288.9 837.5,281.5 832.6,274.2 827.6,267.0 822.3,260.1 816.7,253.3 810.9,246.7 805.0,240.3 798.8,234.2 792.3,228.2 785.7,222.5 778.9,217.0 772.0,211.7 764.8,206.7 757.5,201.9 750.0,197.3 742.4,193.0 734.6,189.0 726.7,185.3 718.7,181.8 710.5,178.6 702.3,175.6 694.0,173.0 685.5,170.6 677.0,168.5 668.5,166.8 659.8,165.3 651.2,164.0 642.5,163.1" fill="none" stroke="#a7491a" stroke-width="1.6" stroke-dasharray="6 5"/>
+<line x1="580.0" y1="420.0" x2="937.8" y2="420.0" stroke="#a7491a" stroke-width="1" stroke-dasharray="12 4 3 4"/>
+<text x="770.0" y="440.0" font-size="12" text-anchor="start" font-weight="normal" fill="#a7491a">0° datum</text>
+<line x1="620.0" y1="420.0" x2="708.2" y2="177.7" stroke="#2f6b4f" stroke-width="7" />
+<text x="713.0" y="168.6" font-size="12" text-anchor="start" font-weight="normal" fill="#2f6b4f">RAISE  80 → +70°</text>
+<line x1="620.0" y1="420.0" x2="865.2" y2="340.3" stroke="#a7491a" stroke-width="5" />
+<text x="878.5" y="340.0" font-size="12" text-anchor="start" font-weight="normal" fill="#a7491a">CLAP open 54 → +18°</text>
+<line x1="620.0" y1="420.0" x2="877.7" y2="411.5" stroke="#8a3d16" stroke-width="5" />
+<text x="891.7" y="415.0" font-size="12" text-anchor="start" font-weight="normal" fill="#8a3d16">CLAP close 45.95 → +1.9°</text>
+<line x1="620.0" y1="420.0" x2="724.9" y2="655.6" stroke="#826e57" stroke-width="7" />
+<text x="730.6" y="672.3" font-size="12" text-anchor="start" font-weight="normal" fill="#826e57">REST 12 → −66°</text>
+<line x1="620.0" y1="420.0" x2="673.6" y2="672.2" stroke="#5d5145" stroke-width="5" />
+<text x="676.5" y="689.9" font-size="12" text-anchor="start" font-weight="normal" fill="#5d5145">PARK 6 → −78°</text>
+<line x1="620.0" y1="420.0" x2="620.0" y2="677.8" stroke="#b9b3a6" stroke-width="2" />
+<text x="606.0" y="697.8" font-size="12" text-anchor="end" font-weight="normal" fill="#b9b3a6">hard limit −90°</text>
+<circle cx="620.0" cy="420.0" r="8.0" fill="#a7491a" stroke="#282822" stroke-width="2"/>
+<circle cx="687.1" cy="570.7" r="6.0" fill="#6a6459" stroke="#282822" stroke-width="2"/>
+<text x="574.0" y="406.0" font-size="12" text-anchor="end" font-weight="normal" fill="#282822">shoulder</text>
+<text x="520.0" y="734.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Elbow at 300; wrist at 468.808 on the same ray — straight in this view.</text>
+<text x="520.0" y="756.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Palms meet when both arms reach ±1.9°; the 0.066 mm digital</text>
+<text x="520.0" y="778.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">clearance is a pose marker, not a production tolerance.</text>
+<text x="1050.0" y="132.0" font-size="16" text-anchor="start" font-weight="bold" fill="#282822">D · CONTROL SCALE</text>
+<text x="1050.0" y="162.0" font-size="14" text-anchor="start" font-weight="bold" fill="#a7491a">elevation = 2 × control − 90</text>
+<rect x="1050.0" y="178.0" width="380.0" height="26.0" rx="0" fill="#ded8ca" stroke="#282822" stroke-width="1"/>
+<text x="1062.0" y="196.0" font-size="12" text-anchor="start" font-weight="bold" fill="#282822">ACTION</text>
+<text x="1225.0" y="196.0" font-size="12" text-anchor="start" font-weight="bold" fill="#282822">CONTROL</text>
+<text x="1330.0" y="196.0" font-size="12" text-anchor="start" font-weight="bold" fill="#282822">ELEVATION</text>
+<rect x="1050.0" y="204.0" width="380.0" height="27.0" rx="0" fill="#e9e4d8" stroke="#c9c3b5" stroke-width="1"/>
+<text x="1062.0" y="222.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">Right rest</text>
+<text x="1225.0" y="222.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">12</text>
+<text x="1330.0" y="222.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">−66°</text>
+<rect x="1050.0" y="231.0" width="380.0" height="27.0" rx="0" fill="#f2eee4" stroke="#c9c3b5" stroke-width="1"/>
+<text x="1062.0" y="249.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">Left park</text>
+<text x="1225.0" y="249.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">6</text>
+<text x="1330.0" y="249.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">−78°</text>
+<rect x="1050.0" y="258.0" width="380.0" height="27.0" rx="0" fill="#e9e4d8" stroke="#c9c3b5" stroke-width="1"/>
+<text x="1062.0" y="276.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">Raise (wave)</text>
+<text x="1225.0" y="276.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">76 … 84</text>
+<text x="1330.0" y="276.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">+62 … +78°</text>
+<rect x="1050.0" y="285.0" width="380.0" height="27.0" rx="0" fill="#f2eee4" stroke="#c9c3b5" stroke-width="1"/>
+<text x="1062.0" y="303.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">Clap open R / L</text>
+<text x="1225.0" y="303.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">54 / 36</text>
+<text x="1330.0" y="303.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">+18 / −18°</text>
+<rect x="1050.0" y="312.0" width="380.0" height="27.0" rx="0" fill="#e9e4d8" stroke="#c9c3b5" stroke-width="1"/>
+<text x="1062.0" y="330.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">Clap close R / L</text>
+<text x="1225.0" y="330.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">45.95 / 44.05</text>
+<text x="1330.0" y="330.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">+1.9 / −1.9°</text>
+<rect x="1050.0" y="339.0" width="380.0" height="27.0" rx="0" fill="#f2eee4" stroke="#c9c3b5" stroke-width="1"/>
+<text x="1062.0" y="357.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">Software clamp</text>
+<text x="1225.0" y="357.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">5 … 85</text>
+<text x="1330.0" y="357.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">−80 … +80°</text>
+<rect x="1050.0" y="366.0" width="380.0" height="27.0" rx="0" fill="#e9e4d8" stroke="#c9c3b5" stroke-width="1"/>
+<text x="1062.0" y="384.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">Hard limit</text>
+<text x="1225.0" y="384.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">0 / 88</text>
+<text x="1330.0" y="384.0" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">−90 / +86°</text>
+<text x="1050.0" y="421.0" font-size="14" text-anchor="start" font-weight="bold" fill="#282822">SERVO — Feetech STS3215:</text>
+<text x="1050.0" y="443.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">45.2 × 24.7 × 35, 55 g, 12 V</text>
+<text x="1050.0" y="465.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">30 kg·cm stall, 0.222 s/60° no load</text>
+<text x="1050.0" y="487.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">1 Mbps half-duplex TTL bus, 12-bit encoder</text>
+<text x="1050.0" y="509.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822"></text>
+<text x="1050.0" y="531.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Carrier window is 45.4 × 24.9 (0.2 clearance).</text>
+<text x="1050.0" y="553.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">The old 41 × 21 window fits a DS3218 only.</text>
+<text x="1050.0" y="575.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822"></text>
+<text x="1050.0" y="597.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">CLAP is the torque case, not the raise: both</text>
+<text x="1050.0" y="619.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">arms hold near horizontal ~2.3 s at full gravity</text>
+<text x="1050.0" y="641.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">moment; HOLD at +80° is nearly unloaded.</text>
+<text x="1050.0" y="679.0" font-size="16" text-anchor="start" font-weight="bold" fill="#282822">E · COUNTERBALANCE SPRING</text>
+<line x1="1120.0" y1="790.0" x2="1196.6" y2="854.3" stroke="#826e57" stroke-width="9" />
+<line x1="1120.0" y1="790.0" x2="1120.0" y2="713.5" stroke="#b9b3a6" stroke-width="3" stroke-dasharray="5 4"/>
+<polyline points="1113.0,713.5 1132.9,726.1 1124.7,738.6 1144.6,751.2 1136.4,763.8 1156.3,776.3 1148.2,788.9 1168.0,801.5 1159.9,814.0 1179.7,826.6 1171.6,839.2" fill="none" stroke="#2f6b4f" stroke-width="2.5"/>
+<circle cx="1120.0" cy="790.0" r="7.0" fill="#a7491a" stroke="#282822" stroke-width="2"/>
+<circle cx="1120.0" cy="713.5" r="5.0" fill="#2f6b4f" stroke="#282822" stroke-width="2"/>
+<circle cx="1178.6" cy="839.2" r="5.0" fill="#2f6b4f" stroke="#282822" stroke-width="2"/>
+<text x="1108.0" y="703.5" font-size="12" text-anchor="end" font-weight="normal" fill="#282822">anchor 85 above axis, on C12 post</text>
+<text x="1190.6" y="855.2" font-size="12" text-anchor="start" font-weight="normal" fill="#282822">b = 85 along arm</text>
+<text x="1050.0" y="894.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">k·a·b = m·g·r  balances gravity at every angle</text>
+<text x="1050.0" y="915.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">173 × 0.085 × 0.085 = 1.250 N·m  ≈  m·g·r</text>
+<text x="1050.0" y="936.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Mandatory, not optional: without it the servo</text>
+<text x="1050.0" y="957.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">holds ~14.7 kg·cm through the whole clap.</text>
+<text x="90.0" y="950.0" font-size="16" text-anchor="start" font-weight="bold" fill="#282822">F · SHOULDER ASSEMBLY ORDER  (axis horizontal = robot local X)</text>
+<line x1="120.0" y1="1060.0" x2="1420.0" y2="1060.0" stroke="#a7491a" stroke-width="1.2" stroke-dasharray="12 4 3 4"/>
+<rect x="150.0" y="1001.0" width="70.0" height="118.0" rx="3" fill="#d4cabb" stroke="#282822" stroke-width="2"/>
+<text x="185.0" y="1141.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">P01 carrier</text>
+<rect x="254.0" y="1014.0" width="100.0" height="92.0" rx="3" fill="#34322c" stroke="#282822" stroke-width="2"/>
+<text x="304.0" y="1128.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#f6f4ee">STS3215</text>
+<rect x="388.0" y="1025.0" width="26.0" height="70.0" rx="3" fill="#c2b49c" stroke="#282822" stroke-width="2"/>
+<text x="401.0" y="1117.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">P10a hub</text>
+<rect x="448.0" y="1018.0" width="26.0" height="84.0" rx="3" fill="#e0d6c3" stroke="#282822" stroke-width="2"/>
+<text x="461.0" y="1124.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">P10b disc</text>
+<rect x="508.0" y="1025.0" width="26.0" height="70.0" rx="3" fill="#c2b49c" stroke="#282822" stroke-width="2"/>
+<text x="521.0" y="1117.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">P10c hub</text>
+<rect x="568.0" y="1029.0" width="30.0" height="62.0" rx="3" fill="#a7a397" stroke="#282822" stroke-width="2"/>
+<text x="583.0" y="1113.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">608</text>
+<rect x="632.0" y="1005.0" width="84.0" height="110.0" rx="3" fill="#d4cabb" stroke="#282822" stroke-width="2"/>
+<text x="674.0" y="1137.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">P03 arm hub</text>
+<rect x="750.0" y="1029.0" width="30.0" height="62.0" rx="3" fill="#a7a397" stroke="#282822" stroke-width="2"/>
+<text x="765.0" y="1113.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">608</text>
+<rect x="814.0" y="1043.0" width="210.0" height="34.0" rx="3" fill="#b58e6b" stroke="#282822" stroke-width="2"/>
+<text x="919.0" y="1099.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">Ø16×1 alu tube</text>
+<rect x="738.0" y="928.0" width="54.0" height="34.0" rx="3" fill="#e9e4d8" stroke="#282822" stroke-width="2"/>
+<text x="765.0" y="950.0" font-size="13" text-anchor="middle" font-weight="normal" fill="#282822">P02 twin-bearing housing</text>
+<line x1="738.0" y1="962.0" x2="738.0" y2="1024.0" stroke="#282822" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="792.0" y1="962.0" x2="792.0" y2="1024.0" stroke="#282822" stroke-width="1.4" stroke-dasharray="5 4"/>
+<line x1="750.0" y1="908.0" x2="780.0" y2="908.0" stroke="#282822" stroke-width="2" class="dim"/>
+<text x="765.0" y="901.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#a7491a">bearing centres ≥ 30 apart</text>
+<line x1="380.0" y1="1060.0" x2="814.0" y2="1060.0" stroke="#6a6459" stroke-width="7" />
+<text x="150.0" y="1176.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Oldham coupling absorbs print-tolerance misalignment so the servo carries torque only; the twin 608 pair takes all arm bending.</text>
+</svg>

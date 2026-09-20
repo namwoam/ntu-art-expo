@@ -1,4 +1,5 @@
 references,quantity,description,selection_note
+"NOTE","This BOM belongs to the Blender art proposal (DS3218 PWM + custom PCB). The physical build uses Feetech STS3215 bus servos and no PCB — see ../fabrication/bom_budget.csv.",,
 PS1,1,Enclosed regulated 6.0 V 25 A DC supply,Set and measure 6.0 V before connecting servos
 U1,1,Arduino Mega 2560 Rev3,USB logic power
 M1-M6,6,DS3218-class 270-degree positional servo,Manufacturer class envelope 40 x 20 x 40.5 mm; verify purchased item
