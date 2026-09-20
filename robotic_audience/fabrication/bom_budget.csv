@@ -1,0 +1,18 @@
+category,item,qty,unit_ntd,subtotal_ntd,price_basis
+Actuation,Feetech STS3215 12V 30kg.cm bus servo,6,530,3180,"USD 14.99 at 5+ qty, ~32 TWD/USD, plus freight"
+Control,ATmega32U4 board (Pro Micro / Leonardo clone),3,180,540,"needs a free Serial1; an Uno will NOT work at 1 Mbps"
+Power,12V 15A 180W enclosed switching PSU,1,650,650,"6 servos, staggered motion; 10A is too tight"
+Power,"Terminal blocks, fuse holders, 3x T5A, main switch, DC disconnect",1,500,500,hardware store
+Bus,"1k resistors, 3-pin JST bus leads and extensions",1,400,400,half-duplex conversion per sheet 4
+Wiring,"18AWG wire, Dupont leads, 3x USB cable",1,500,500,
+Structure,"2020 corner brackets, T-nuts, end caps",1,700,700,extrusion itself already owned
+Structure,Dia 16 x 1mm aluminium tube,3,100,300,"3 m; arm bone, hacksaw cuttable"
+Structure,608 bearings,12,20,240,two per shoulder (defect 3)
+Structure,Dia 8 shaft,1,150,150,1 m stock
+Structure,Extension springs ~173 N/m + anchor hardware,6,58,348,counterbalance; mandatory
+Structure,M3 / M4 fasteners assorted,1,400,400,
+Structure,Ballast block 15 kg,1,150,150,cement block or plate
+Consumable,PETG filament,1,600,600,1 kg covers P01-P12 for three robots
+Consumable,EVA foam sheet 10mm,1,200,200,thigh platform + glove padding
+Finish,WS2812B strip 5m + braided sleeve,1,300,300,exposed-loom cyberpunk lighting
+Finish,White cotton gloves,3,33,99,

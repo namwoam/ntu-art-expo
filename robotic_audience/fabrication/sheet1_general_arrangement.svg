@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1120" viewBox="0 0 1480 1120">
+<rect width="100%" height="100%" fill="#f6f4ee"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto-start-reverse"><path d="M8,4 L0,0 L0,8Z" fill="#a7491a"/></marker></defs>
+<style>text{font-family:Arial,sans-serif;fill:#282822} .dim{stroke:#a7491a;stroke-width:1.4;marker-start:url(#a);marker-end:url(#a)} .ctr{stroke:#a7491a;stroke-width:1;stroke-dasharray:12 4 3 4}</style>
+<text x="55" y="58" font-size="27" font-weight="bold">GENERAL ARRANGEMENT / THREE ROBOTIC AUDIENCE MEMBERS</text>
+<text x="55" y="86" font-size="15">Physical build revision A · 165 cm subject · mm unless marked · standing shoulder corrected 1470 to 1350</text>
+<text x="1425" y="58" font-size="20" font-weight="bold" text-anchor="end">SHEET 1/4</text>
+<line x1="55" y1="100" x2="1425" y2="100" stroke="#282822" stroke-width="2"/>
+<text x="270.0" y="132.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#282822">A01  STANDING  (front elevation)</text>
+<line x1="270.0" y1="150.0" x2="270.0" y2="978.0" stroke="#282822" stroke-width="2" class="ctr"/>
+<rect x="180.0" y="948.0" width="180.0" height="12.0" rx="2" fill="#8b8578" stroke="#282822" stroke-width="2"/>
+<rect x="267.0" y="555.0" width="6.0" height="393.0" rx="0" fill="#b9b3a6" stroke="#282822" stroke-width="2"/>
+<rect x="189.6" y="551.1" width="160.8" height="7.5" rx="0" fill="#d4cabb" stroke="#282822" stroke-width="2"/>
+<rect x="244.5" y="474.0" width="51.0" height="66.0" rx="4" fill="#3c3832" stroke="#26241f" stroke-width="2"/>
+<text x="270.0" y="511.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#f6f4ee">HEAD</text>
+<rect x="213.0" y="903.0" width="114.0" height="45.0" rx="2" fill="#6f6a5e" stroke="#282822" stroke-width="2"/>
+<text x="270.0" y="936.5" font-size="11" text-anchor="middle" font-weight="normal" fill="#f6f4ee">BALLAST 15 kg</text>
+<line x1="344.4" y1="555.0" x2="344.4" y2="637.2" stroke="#826e57" stroke-width="9" />
+<line x1="344.4" y1="637.2" x2="270.0" y2="683.5" stroke="#826e57" stroke-width="9" />
+<circle cx="344.4" cy="555.0" r="6.0" fill="#a7491a" stroke="#282822" stroke-width="2"/>
+<circle cx="344.4" cy="637.2" r="4.5" fill="#6a6459" stroke="#282822" stroke-width="2"/>
+<circle cx="270.0" cy="683.5" r="7.0" fill="#efe9dd" stroke="#282822" stroke-width="2"/>
+<line x1="195.6" y1="555.0" x2="195.6" y2="643.0" stroke="#826e57" stroke-width="9" />
+<line x1="195.6" y1="643.0" x2="270.0" y2="692.6" stroke="#826e57" stroke-width="9" />
+<circle cx="195.6" cy="555.0" r="6.0" fill="#a7491a" stroke="#282822" stroke-width="2"/>
+<circle cx="195.6" cy="643.0" r="4.5" fill="#6a6459" stroke="#282822" stroke-width="2"/>
+<circle cx="270.0" cy="692.6" r="7.0" fill="#efe9dd" stroke="#282822" stroke-width="2"/>
+<line x1="171.0" y1="960.0" x2="369.0" y2="960.0" stroke="#282822" stroke-width="3" />
+<line x1="141.0" y1="555.0" x2="141.0" y2="960.0" stroke="#282822" stroke-width="2" class="dim"/>
+<text transform="translate(134.0,757.5) rotate(-90)" font-size="14" text-anchor="middle" fill="#a7491a">1350 = 165 cm shoulder</text>
+<line x1="401.0" y1="474.0" x2="401.0" y2="960.0" stroke="#282822" stroke-width="2" class="dim"/>
+<text transform="translate(394.0,717.0) rotate(-90)" font-size="14" text-anchor="middle" fill="#a7491a">1620 overall</text>
+<line x1="180.0" y1="1000.0" x2="360.0" y2="1000.0" stroke="#282822" stroke-width="2" class="dim"/>
+<text x="270.0" y="993.0" font-size="14" text-anchor="middle" font-weight="normal" fill="#a7491a">600 base</text>
+<text x="640.0" y="132.0" font-size="17" text-anchor="middle" font-weight="bold" fill="#282822">A02 / B01  SEATED  (front elevation)</text>
+<line x1="640.0" y1="150.0" x2="640.0" y2="978.0" stroke="#282822" stroke-width="2" class="ctr"/>
+<rect x="574.0" y="825.0" width="132.0" height="18.0" rx="2" fill="#8b8578" stroke="#282822" stroke-width="2"/>
+<rect x="583.0" y="843.0" width="12.0" height="117.0" rx="0" fill="#6f6a5e" stroke="#282822" stroke-width="2"/>
+<rect x="685.0" y="843.0" width="12.0" height="117.0" rx="0" fill="#6f6a5e" stroke="#282822" stroke-width="2"/>
+<rect x="574.0" y="690.0" width="12.0" height="135.0" rx="0" fill="#6f6a5e" stroke="#282822" stroke-width="2"/>
+<rect x="637.0" y="648.0" width="6.0" height="177.0" rx="0" fill="#b9b3a6" stroke="#282822" stroke-width="2"/>
+<rect x="559.6" y="644.1" width="160.8" height="7.5" rx="0" fill="#d4cabb" stroke="#282822" stroke-width="2"/>
+<rect x="614.5" y="567.0" width="51.0" height="66.0" rx="4" fill="#3c3832" stroke="#26241f" stroke-width="2"/>
+<text x="640.0" y="604.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#f6f4ee">HEAD</text>
+<rect x="571.0" y="788.6" width="138.0" height="5.4" rx="2" fill="#9a9385" stroke="#282822" stroke-width="2"/>
+<rect x="571.0" y="785.6" width="138.0" height="3.0" rx="1" fill="#c9b9a0" stroke="#282822" stroke-width="2"/>
+<line x1="714.4" y1="648.0" x2="714.4" y2="730.2" stroke="#826e57" stroke-width="9" />
+<line x1="714.4" y1="730.2" x2="640.0" y2="776.5" stroke="#826e57" stroke-width="9" />
+<circle cx="714.4" cy="648.0" r="6.0" fill="#a7491a" stroke="#282822" stroke-width="2"/>
+<circle cx="714.4" cy="730.2" r="4.5" fill="#6a6459" stroke="#282822" stroke-width="2"/>
+<circle cx="640.0" cy="776.5" r="7.0" fill="#efe9dd" stroke="#282822" stroke-width="2"/>
+<line x1="565.6" y1="648.0" x2="565.6" y2="736.0" stroke="#826e57" stroke-width="9" />
+<line x1="565.6" y1="736.0" x2="640.0" y2="785.6" stroke="#826e57" stroke-width="9" />
+<circle cx="565.6" cy="648.0" r="6.0" fill="#a7491a" stroke="#282822" stroke-width="2"/>
+<circle cx="565.6" cy="736.0" r="4.5" fill="#6a6459" stroke="#282822" stroke-width="2"/>
+<circle cx="640.0" cy="785.6" r="7.0" fill="#efe9dd" stroke="#282822" stroke-width="2"/>
+<line x1="541.0" y1="960.0" x2="739.0" y2="960.0" stroke="#282822" stroke-width="3" />
+<line x1="511.0" y1="648.0" x2="511.0" y2="960.0" stroke="#282822" stroke-width="2" class="dim"/>
+<text transform="translate(504.0,804.0) rotate(-90)" font-size="14" text-anchor="middle" fill="#a7491a">1040 = seated shoulder</text>
+<line x1="771.0" y1="825.0" x2="771.0" y2="960.0" stroke="#282822" stroke-width="2" class="dim"/>
+<text transform="translate(764.0,892.5) rotate(-90)" font-size="14" text-anchor="middle" fill="#a7491a">450 seat</text>
+<line x1="720.4" y1="785.6" x2="720.4" y2="825.0" stroke="#282822" stroke-width="2" class="dim"/>
+<text transform="translate(713.4,805.3) rotate(-90)" font-size="14" text-anchor="middle" fill="#a7491a">131 clear</text>
+<text x="640.0" y="830.6" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">P12 + 10 mm EVA</text>
+<text x="915.0" y="690.0" font-size="15" text-anchor="start" font-weight="bold" fill="#282822">FLOOR PLAN  (m, +Y toward podium)</text>
+<rect x="945.0" y="700.0" width="270.0" height="270.0" rx="0" fill="#e9e4d8" stroke="#b9b3a6" stroke-width="2"/>
+<line x1="945.0" y1="700.0" x2="1215.0" y2="700.0" stroke="#282822" stroke-width="7" />
+<line x1="1215.0" y1="700.0" x2="1215.0" y2="970.0" stroke="#282822" stroke-width="7" />
+<line x1="945.0" y1="700.0" x2="945.0" y2="835.0" stroke="#282822" stroke-width="7" />
+<rect x="1058.0" y="912.6" width="44.0" height="36.0" rx="4" fill="#d4cabb" stroke="#6e675b" stroke-width="2"/>
+<circle cx="1080.0" cy="930.6" r="7.0" fill="#c5926a" stroke="#282822" stroke-width="2"/>
+<text x="1080.0" y="962.6" font-size="11" text-anchor="middle" font-weight="normal" fill="#282822">A01</text>
+<rect x="1003.1" y="846.0" width="44.0" height="36.0" rx="4" fill="#c3bbab" stroke="#6e675b" stroke-width="2"/>
+<circle cx="1025.1" cy="864.0" r="7.0" fill="#c5926a" stroke="#282822" stroke-width="2"/>
+<text x="1025.1" y="896.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#282822">A02</text>
+<rect x="1112.9" y="846.0" width="44.0" height="36.0" rx="4" fill="#c3bbab" stroke="#6e675b" stroke-width="2"/>
+<circle cx="1134.9" cy="864.0" r="7.0" fill="#c5926a" stroke="#282822" stroke-width="2"/>
+<text x="1134.9" y="896.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#282822">B01</text>
+<rect x="1034.7" y="729.0" width="60.0" height="24.0" rx="2" fill="#b9ab98" stroke="#282822" stroke-width="2"/>
+<text x="1064.7" y="746.0" font-size="9" text-anchor="middle" font-weight="normal" fill="#282822">PODIUM</text>
+<text x="1080.0" y="992.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#282822">3.00 m OPEN ENTRANCE</text>
+<text x="900.0" y="140.0" font-size="15" text-anchor="start" font-weight="bold" fill="#282822">CORRECTED FOR THIS BUILD:</text>
+<text x="900.0" y="163.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">Standing shoulder axis 1470 -&gt; 1350.</text>
+<text x="900.0" y="186.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">1470 implies a 180 cm subject; the seated</text>
+<text x="900.0" y="209.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">1040 already matches 165 cm, so the two</text>
+<text x="900.0" y="232.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">no longer disagree.</text>
+<text x="900.0" y="255.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822"></text>
+<text x="900.0" y="278.0" font-size="15" text-anchor="start" font-weight="bold" fill="#282822">HAND / SEAT CLEARANCE (defect 4):</text>
+<text x="900.0" y="301.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">Lowest reachable hand, -90 deg hard limit,</text>
+<text x="900.0" y="324.0" font-size="15" text-anchor="start" font-weight="bold" fill="#282822">Z = 1040 - 468.808 = 571.2.</text>
+<text x="900.0" y="347.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">Seat is 450, so the hand never reaches it.</text>
+<text x="900.0" y="370.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">P12 structure top sits at 571; 10 mm EVA</text>
+<text x="900.0" y="393.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">lifts the contact face to 581, which is</text>
+<text x="900.0" y="416.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">exactly the left park height (control 6,</text>
+<text x="900.0" y="439.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">-78 deg). The right arm rests at 612 and</text>
+<text x="900.0" y="462.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">keeps 31 mm for the idle breathing motion.</text>
+<text x="900.0" y="485.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822"></text>
+<text x="900.0" y="508.0" font-size="15" text-anchor="start" font-weight="bold" fill="#282822">ARMS SHOWN AT REST:</text>
+<text x="900.0" y="531.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">Right control 12 = -66 deg.</text>
+<text x="900.0" y="554.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">Left park control 6 = -78 deg.</text>
+<text x="900.0" y="577.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822"></text>
+<text x="900.0" y="600.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">The upper arm points forward, so it appears</text>
+<text x="900.0" y="623.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">vertical here. The forearm carries the whole</text>
+<text x="900.0" y="646.0" font-size="14" text-anchor="start" font-weight="normal" fill="#282822">248 inward offset. See sheet 2 for true shape.</text>
+<text x="55.0" y="1085.0" font-size="13" text-anchor="start" font-weight="normal" fill="#282822">Prototype design. Structural load, tipping, electrical construction and site safety are not certified by this drawing.</text>
+</svg>
