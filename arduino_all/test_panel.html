@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>arduino_all 測試面板</title>
+<style>
+  :root {
+    --bg: #f6f5f2; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a66; --line: #e2e0da;
+    --accent: #2f5d8a; --ok: #2e7d4f; --err: #b3261e; --warn: #9a6400; --stop: #c62828;
+    font-family: -apple-system, "PingFang TC", "Noto Sans TC", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161615; --panel: #1f1f1d; --ink: #ecebe7; --muted: #9a988f; --line: #33322f;
+            --accent: #7fa8d1; --ok: #6cc28d; --err: #ff8a80; --warn: #e0b050; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-size: 14px; }
+  header { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; padding: 12px 16px;
+           border-bottom: 1px solid var(--line); background: var(--panel); position: sticky; top: 0; z-index: 2; }
+  header h1 { font-size: 15px; margin: 0 12px 0 0; font-weight: 600; }
+  main { display: grid; grid-template-columns: minmax(0, 1fr) minmax(320px, 420px); gap: 16px; padding: 16px; }
+  @media (max-width: 900px) { main { grid-template-columns: 1fr; } }
+  section { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px; margin-bottom: 16px; }
+  section h2 { font-size: 13px; margin: 0 0 10px; color: var(--muted); font-weight: 600; letter-spacing: .02em; }
+  button { font: inherit; padding: 6px 12px; border-radius: 6px; border: 1px solid var(--line);
+           background: var(--bg); color: var(--ink); cursor: pointer; }
+  button:hover:not(:disabled) { border-color: var(--accent); }
+  button:disabled { opacity: .45; cursor: not-allowed; }
+  button.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  button.stop { background: var(--stop); border-color: var(--stop); color: #fff; font-weight: 700; padding: 8px 18px; }
+  input[type=number], input[type=text], select { font: inherit; padding: 5px 8px; border-radius: 6px;
+           border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+  input[type=number] { width: 72px; }
+  .row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .spacer { flex: 1; }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--muted); display: inline-block; }
+  .dot.on { background: var(--ok); }
+  .pill { font-size: 12px; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); }
+  .robots { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; }
+  .robot { border: 1px solid var(--line); border-radius: 8px; padding: 10px; }
+  .robot h3 { margin: 0 0 8px; font-size: 13px; font-weight: 600; }
+  .servo { display: grid; grid-template-columns: 52px 1fr 64px; gap: 6px; align-items: center; margin-bottom: 6px; }
+  .servo input[type=range] { width: 100%; }
+  .servo .val { font-variant-numeric: tabular-nums; text-align: right; }
+  .servo .read { grid-column: 2 / 4; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; min-height: 1em; }
+  .lock { padding: 8px 10px; border-radius: 6px; background: color-mix(in srgb, var(--warn) 12%, transparent); color: var(--warn); }
+  .lock.unlocked { background: color-mix(in srgb, var(--ok) 12%, transparent); color: var(--ok); }
+  #log { height: 520px; overflow-y: auto; font: 12px/1.5 ui-monospace, Menlo, monospace; background: var(--bg);
+         border: 1px solid var(--line); border-radius: 6px; padding: 8px; white-space: pre-wrap; }
+  #log .tx { color: var(--accent); } #log .ok { color: var(--ok); } #log .err { color: var(--err); }
+  #log .sys { color: var(--muted); font-style: italic; }
+  .hint { color: var(--muted); font-size: 12px; margin: 6px 0 0; }
+  kbd { font: 11px ui-monospace, Menlo, monospace; border: 1px solid var(--line); border-bottom-width: 2px; border-radius: 4px; padding: 0 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>arduino_all 測試面板</h1>
+  <span class="dot" id="dot"></span><span id="connState">未連線</span>
+  <button class="primary" id="btnConnect">連線 Arduino</button>
+  <label class="row" style="gap:4px"><input type="checkbox" id="simulate"> 模擬模式（不接硬體）</label>
+  <span class="spacer"></span>
+  <span class="pill" id="statusPill">手 – · 眼睛 – · 燈管 –</span>
+  <button class="stop" id="btnStop" title="Esc">STOP（Esc）</button>
+</header>
+
+<main>
+  <div>
+    <section>
+      <h2>安全鎖</h2>
+      <div class="row">
+        <div class="lock" id="lockBox">🔒 馬達動作已鎖住：只能讀取、開關燈。</div>
+        <button id="btnLock">解鎖馬達動作</button>
+        <button id="btnTorqueOff">扭力全關</button>
+        <button id="btnTorqueOn" data-motion>扭力全開</button>
+      </div>
+      <p class="hint">STOP 和「扭力全關」隨時可用。扭力關掉後，手臂會因重力往下掉，裝了手臂時要先用手扶著。</p>
+    </section>
+
+    <section>
+      <h2>動作</h2>
+      <div class="row">
+        <button data-motion data-cmd="raise_hand">raise_hand 舉手</button>
+        <button data-motion data-cmd="down_hand">down_hand 放下</button>
+        <button data-motion data-cmd="clap">clap 拍 4 下</button>
+      </div>
+      <div class="row" style="margin-top:8px">
+        <button data-cmd="ack">ack</button>
+        <span style="width:12px"></span>
+        <button data-cmd="eye_on">eye_on</button>
+        <button data-cmd="eye_off">eye_off</button>
+        <button data-cmd="eye_flash">eye_flash</button>
+        <span style="width:12px"></span>
+        <button data-cmd="light_on">light_on</button>
+        <button data-cmd="light_off">light_off</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>單顆馬達（α：0° = 下垂，往前抬為正）</h2>
+      <div class="robots" id="robots"></div>
+      <div class="row" style="margin-top:10px">
+        <button id="btnReadAll">全部 READ</button>
+        <label class="row" style="gap:4px"><input type="checkbox" id="autoRead"> 每 2 秒自動讀取</label>
+      </div>
+      <p class="hint">拉桿放開才送出 POS。同一台的右手必須比左手高至少 <span id="gapText"></span>°，不然會擋下來，避免兩掌相撞。</p>
+    </section>
+  </div>
+
+  <div>
+    <section>
+      <h2>指令列</h2>
+      <div class="row">
+        <input type="text" id="raw" placeholder="例：raise_hand、pos 2 30、read 1、status" style="flex:1" autocomplete="off">
+        <button id="btnSend">送出</button>
+      </div>
+      <p class="hint"><kbd>↑</kbd><kbd>↓</kbd> 叫出歷史指令。輸入的指令會原樣送出，不經過安全鎖。</p>
+    </section>
+    <section>
+      <div class="row"><h2 style="margin:0">記錄</h2><span class="spacer"></span><button id="btnClear">清除</button></div>
+      <div id="log" style="margin-top:8px"></div>
+    </section>
+  </div>
+</main>
+
+<script>
+// ===== 設定：要和燒進去的 boards/<名稱>/<名稱>.ino 的「校正設定」一致 =====
+const PAIRS = [[2, 1]];                         // 每台 {右手 ID, 左手 ID}
+const DIR = { right: +1, left: +1 };            // DIR_RIGHT、DIR_LEFT
+const RANGE = { right: [-90, 135], left: [-90, 90] };
+const REST = { right: -6.9, left: -9.1 };
+const RAISE = { right: 135, left: 0.1 };
+const MIN_GAP = 2.2;                            // 右手 α − 左手 α 至少要這麼多
+const BAUD = 115200;
+// ===============================================
+
+const $ = (id) => document.getElementById(id);
+const logBox = $("log");
+let port = null, writer = null, reader = null, sim = null;
+let unlocked = false;
+const commanded = {};                          // 最後送出的 α
+const history = []; let historyIndex = 0;
+
+function log(text, kind = "") {
+  const line = document.createElement("div");
+  line.className = kind;
+  line.textContent = `${new Date().toLocaleTimeString("zh-TW", { hour12: false })}  ${text}`;
+  logBox.appendChild(line);
+  if (logBox.childElementCount > 1000) logBox.firstChild.remove();
+  logBox.scrollTop = logBox.scrollHeight;
+}
+
+function setConnected(state) {
+  $("dot").classList.toggle("on", state);
+  $("connState").textContent = state ? (sim ? "模擬中" : "已連線") : "未連線";
+  $("btnConnect").textContent = state ? "中斷連線" : "連線 Arduino";
+  $("simulate").disabled = state;
+}
+
+// ---- 傳送與接收 ----
+async function send(cmd) {
+  cmd = cmd.trim();
+  if (!cmd) return;
+  if (!port && !sim) { log("尚未連線", "err"); return; }
+  log(`→ ${cmd}`, "tx");
+  if (sim) { sim.receive(cmd); return; }
+  await writer.write(cmd + "\n");
+}
+
+function onLine(line) {
+  line = line.trim();
+  if (!line) return;
+  log(`← ${line}`, line.startsWith("error") ? "err" : /_ok\b/.test(line) || line === "ready" ? "ok" : "");
+  let m;
+  if ((m = line.match(/^read_ok (\d+) pos=(-?\d+) load=(-?\d+) temp=(-?\d+)/))) {
+    const id = +m[1], pos = +m[2];
+    const el = document.querySelector(`[data-read="${id}"]`);
+    if (el) el.textContent = `pos ${pos}（α ${posToDeg(id, pos).toFixed(1)}°）· load ${m[3]} · ${m[4]} °C`;
+  } else if ((m = line.match(/^status_ok hand=(\w+) job=(\w+) eye=(\d) light=(\d)/))) {
+    const hand = { down: "放下", up: "舉起", unknown: "不明" }[m[1]] ?? m[1];
+    $("statusPill").textContent = `手 ${hand}${m[2] !== "none" ? `（${m[2]} 中）` : ""} · 眼睛 ${m[3] === "1" ? "開" : "關"} · 燈管 ${m[4] === "1" ? "開" : "關"}`;
+  }
+}
+
+async function readLoop() {
+  const decoder = new TextDecoderStream();
+  port.readable.pipeTo(decoder.writable).catch(() => {});
+  reader = decoder.readable.getReader();
+  let buffer = "";
+  try {
+    while (true) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      buffer += value;
+      let i;
+      while ((i = buffer.indexOf("\n")) >= 0) { onLine(buffer.slice(0, i)); buffer = buffer.slice(i + 1); }
+    }
+  } catch (e) { log(`讀取中斷：${e.message}`, "err"); }
+}
+
+async function connect() {
+  if (port || sim) return disconnect();
+  if ($("simulate").checked) {
+    sim = new FakeArduino(onLine);
+    setConnected(true);
+    log("模擬模式：回應來自瀏覽器內的假 Arduino。", "sys");
+    return;
+  }
+  if (!("serial" in navigator)) { log("這個瀏覽器不支援 Web Serial，請用 Chrome 或 Edge。", "err"); return; }
+  try {
+    port = await navigator.serial.requestPort();
+    await port.open({ baudRate: BAUD });
+  } catch (e) { port = null; log(`無法連線：${e.message}`, "err"); return; }
+  const encoder = new TextEncoderStream();
+  encoder.readable.pipeTo(port.writable).catch(() => {});
+  writer = encoder.writable.getWriter();
+  setConnected(true);
+  log("已開啟序列埠。Mega 會重開機，等 ready……（之後手臂會慢慢回休息）", "sys");
+  readLoop();
+}
+
+async function disconnect() {
+  if (sim) { sim = null; setConnected(false); log("結束模擬。", "sys"); return; }
+  try { await reader?.cancel(); await writer?.close(); await port?.close(); } catch (e) { /* 已關閉 */ }
+  port = writer = reader = null;
+  setConnected(false);
+  log("已中斷連線。注意：匯流排馬達仍維持最後的位置與扭力。", "sys");
+}
+
+// ---- 角度換算（只用來顯示 READ 結果）----
+function sideOf(id) {
+  for (const [r, l] of PAIRS) { if (id === r) return "right"; if (id === l) return "left"; }
+  return null;
+}
+function dirOf(id) { const side = sideOf(id); return side ? DIR[side] : 0; }
+function posToDeg(id, pos) { return (pos - 2048) * 360 / 4096 * dirOf(id); }
+
+// ---- 安全鎖 ----
+function setLock(open) {
+  unlocked = open;
+  $("lockBox").textContent = open ? "🔓 馬達動作已解鎖。" : "🔒 馬達動作已鎖住：只能讀取、開關燈。";
+  $("lockBox").classList.toggle("unlocked", open);
+  $("btnLock").textContent = open ? "鎖住" : "解鎖馬達動作";
+  document.querySelectorAll("[data-motion]").forEach((el) => (el.disabled = !open));
+}
+
+function checkPair(id, deg) {
+  for (const [r, l] of PAIRS) {
+    const right = id === r ? deg : commanded[r];
+    const left = id === l ? deg : commanded[l];
+    if ((id === r || id === l) && right !== undefined && left !== undefined && right - left < MIN_GAP) {
+      return `擋下：右手 ID ${r} = ${right}°，左手 ID ${l} = ${left}°，右手必須比左手高至少 ${MIN_GAP}°。`;
+    }
+  }
+  return null;
+}
+
+// ---- 介面 ----
+function buildServos() {
+  const host = $("robots");
+  PAIRS.forEach(([r, l], i) => {
+    const box = document.createElement("div");
+    box.className = "robot";
+    box.innerHTML = `<h3>機器人 ${i + 1}</h3>`;
+    for (const [id, name] of [[r, "右手"], [l, "左手"]]) {
+      const row = document.createElement("div");
+      row.className = "servo";
+      row.innerHTML = `<span>${name} ${id}</span>
+        <input type="range" min="${RANGE[sideOf(id)][0]}" max="${RANGE[sideOf(id)][1]}" step="0.5" value="${REST[sideOf(id)]}" data-motion data-id="${id}">
+        <span class="val"><span data-val="${id}">${REST[sideOf(id)]}</span>°
+          <button data-readone="${id}" style="padding:1px 6px;font-size:11px">READ</button></span>
+        <span class="read" data-read="${id}"></span>`;
+      box.appendChild(row);
+    }
+    host.appendChild(box);
+  });
+  host.addEventListener("input", (e) => {
+    if (e.target.dataset.id) document.querySelector(`[data-val="${e.target.dataset.id}"]`).textContent = e.target.value;
+  });
+  host.addEventListener("change", (e) => {
+    const id = +e.target.dataset.id;
+    if (!id) return;
+    const deg = +e.target.value;
+    const problem = checkPair(id, deg);
+    if (problem) {
+      log(problem, "err");
+      const back = commanded[id] ?? REST[sideOf(id)];
+      e.target.value = back;
+      document.querySelector(`[data-val="${id}"]`).textContent = back;
+      return;
+    }
+    commanded[id] = deg;
+    send(`pos ${id} ${deg}`);
+  });
+  host.addEventListener("click", (e) => { if (e.target.dataset.readone) send(`read ${e.target.dataset.readone}`); });
+}
+
+function setAllSliders(right, left) {
+  for (const [r, l] of PAIRS) {
+    for (const [id, deg] of [[r, right], [l, left]]) {
+      commanded[id] = deg;
+      document.querySelector(`[data-id="${id}"]`).value = deg;
+      document.querySelector(`[data-val="${id}"]`).textContent = deg;
+    }
+  }
+}
+
+$("gapText").textContent = MIN_GAP;
+buildServos();
+setLock(false);
+$("btnConnect").onclick = connect;
+$("btnLock").onclick = () => setLock(!unlocked);
+$("btnStop").onclick = () => send("stop");
+$("btnTorqueOff").onclick = () => send("torque off");
+$("btnTorqueOn").onclick = () => send("torque on");
+$("btnClear").onclick = () => (logBox.innerHTML = "");
+$("btnReadAll").onclick = async () => { for (const id of PAIRS.flat()) await send(`read ${id}`); };
+document.querySelectorAll("[data-cmd]").forEach((b) => (b.onclick = () => {
+  if (b.dataset.cmd === "down_hand" || b.dataset.cmd === "clap") setAllSliders(REST.right, REST.left);
+  if (b.dataset.cmd === "raise_hand") setAllSliders(RAISE.right, RAISE.left);
+  send(b.dataset.cmd);
+}));
+$("btnSend").onclick = () => {
+  const cmd = $("raw").value;
+  if (!cmd.trim()) return;
+  history.push(cmd); historyIndex = history.length;
+  $("raw").value = "";
+  send(cmd);
+};
+$("raw").addEventListener("keydown", (e) => {
+  if (e.key === "Enter") $("btnSend").click();
+  else if (e.key === "ArrowUp" && historyIndex > 0) { $("raw").value = history[--historyIndex]; e.preventDefault(); }
+  else if (e.key === "ArrowDown") { historyIndex = Math.min(history.length, historyIndex + 1); $("raw").value = history[historyIndex] ?? ""; }
+});
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") { e.preventDefault(); send("stop"); } });
+let autoTimer = null;
+$("autoRead").onchange = (e) => {
+  clearInterval(autoTimer);
+  if (e.target.checked) autoTimer = setInterval(() => { if (port || sim) { send("status"); } }, 2000);
+};
+
+// ---- 模擬 Arduino：照 arduino_all.ino 的指令表回應（動作時間是大約值）----
+class FakeArduino {
+  constructor(emit) {
+    this.emit = (text) => setTimeout(() => emit(text), 15);
+    this.eye = false; this.light = false; this.flashing = false;
+    this.hand = "unknown"; this.job = "boot"; this.pos = {};
+    for (const [r, l] of PAIRS) { this.pos[r] = this.toPos(r, 0); this.pos[l] = this.toPos(l, 0); }
+    this.emit("ready");
+    this.run(1500, () => { this.setPose(REST); this.hand = "down"; });
+  }
+  toPos(id, deg) { return 2048 + Math.round(dirOf(id) * deg * 4096 / 360); }
+  setPose(pose) { for (const [r, l] of PAIRS) { this.pos[r] = this.toPos(r, pose.right); this.pos[l] = this.toPos(l, pose.left); } }
+  run(ms, done) { this.timer = setTimeout(() => { this.job = "none"; done(); }, ms); }
+  busy(cmd) { if (this.job === "none") return false; this.emit(`error ${cmd} busy_${this.job}`); return true; }
+  receive(line) {
+    const [cmd, a1, a2] = line.toLowerCase().split(/\s+/);
+    const id = parseInt(a1, 10);
+    switch (cmd) {
+      case "ack": return this.emit("ack_ok");
+      case "eye_on": case "eye_off":
+        if (this.flashing) return this.emit(`error ${cmd} busy_eye_flash`);
+        this.eye = cmd === "eye_on"; return this.emit(`${cmd}_ok`);
+      case "eye_flash": case "eye_flask":
+        if (this.flashing) return this.emit("error eye_flash busy_eye_flash");
+        this.flashing = true;
+        return setTimeout(() => { this.flashing = false; this.emit("eye_flash_ok"); }, 1000);
+      case "light_on": case "light_off":
+        this.light = cmd === "light_on"; return this.emit(`${cmd}_ok`);
+      case "raise_hand":
+        if (this.busy(cmd)) return;
+        if (this.hand === "up") return this.emit("error raise_hand already_up");
+        this.job = "raise_hand";
+        return this.run(2800, () => { this.setPose(RAISE); this.hand = "up"; this.emit("raise_hand_ok"); });
+      case "down_hand":
+        if (this.busy(cmd)) return;
+        if (this.hand === "down") return this.emit("error down_hand already_down");
+        this.job = "down_hand";
+        return this.run(2800, () => { this.setPose(REST); this.hand = "down"; this.emit("down_hand_ok"); });
+      case "clap":
+        if (this.busy(cmd)) return;
+        if (this.hand !== "down") return this.emit(`error clap ${this.hand === "up" ? "hand_up" : "not_at_rest"}`);
+        this.job = "clap";
+        return this.run(7000, () => { this.setPose(REST); this.emit("clap_ok"); });
+      case "stop":
+        clearTimeout(this.timer); this.job = "none"; this.hand = "unknown"; return this.emit("stop_ok");
+      case "torque":
+        if (a1 !== "on" && a1 !== "off") return this.emit(`error unknown ${line}`);
+        if (a1 === "off") { clearTimeout(this.timer); this.job = "none"; }
+        this.hand = "unknown"; return this.emit(`torque_${a1}_ok`);
+      case "pos": {
+        const deg = parseFloat(a2), side = sideOf(id);
+        if (this.busy(cmd)) return;
+        if (!side) return this.emit("error pos bad_id");
+        if (!(deg >= RANGE[side][0] && deg <= RANGE[side][1])) return this.emit("error pos range");
+        this.pos[id] = this.toPos(id, deg); this.hand = "unknown";
+        return this.emit(`pos_ok ${id} ${a2}`);
+      }
+      case "read":
+        if (!sideOf(id)) return this.emit("error read bad_id");
+        return this.emit(`read_ok ${id} pos=${this.pos[id]} load=${Math.round(Math.random() * 40)} temp=${30 + (id % 3)}`);
+      case "status":
+        return this.emit(`status_ok hand=${this.hand} job=${this.job} eye=${this.eye ? 1 : 0} light=${this.light ? 1 : 0}`);
+      default: return this.emit(`error unknown ${line.toLowerCase()}`);
+    }
+  }
+}
+</script>
+</body>
+</html>
